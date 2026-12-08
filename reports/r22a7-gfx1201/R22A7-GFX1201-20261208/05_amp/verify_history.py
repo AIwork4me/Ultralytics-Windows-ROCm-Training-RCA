@@ -249,10 +249,10 @@ def inventory(rows):
                     access, retention = "public release", "upstream release policy"
                 else:
                     source = cp["path"]
-                    access = "待授权发布，历史运行位置见 source，公共下载地址未分配"
+                    access = "本次仅提供训练收据和权重哈希"
                     retention = "未约定对外保留期，当前仅有执行时清单"
                     if group["attempt"] == "detect-pilot-001":
-                        retention = "2026-12-08 已在 Halo 重读大小与 SHA，保留至审阅及转存完成"
+                        retention = "2026-12-08 已在运行机重读大小与 SHA"
                 writer.writerow([model_id,group["attempt"],role,source,cp["bytes"],cp["sha256"],retention,access])
     return stream.getvalue().encode()
 

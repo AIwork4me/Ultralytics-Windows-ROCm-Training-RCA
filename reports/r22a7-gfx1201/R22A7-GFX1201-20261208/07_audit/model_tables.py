@@ -130,7 +130,7 @@ def build():
             for role, ckpt in child.get("checkpoints", {}).items():
                 artifacts.append({"model_id":cid, "attempt":run.name, "role":role, "bytes":ckpt["bytes"], "sha256":ckpt["sha256"],
                                   "windows_path":ckpt["path"], "source_receipt":relative+"/child_result.json",
-                                  "retention":"保留至审阅和转存完成；无预设清理日期","review_access":"待授权发布"})
+                                  "retention":"运行机留存，无预设清理日期","review_access":"本次仅提供训练收据和权重哈希"})
             if audited["verdict"] != "STRUCTURALLY_VERIFIED" or audited["phase"] != "train":
                 if not native["train"]:
                     row["native_train"] = audited["verdict"]

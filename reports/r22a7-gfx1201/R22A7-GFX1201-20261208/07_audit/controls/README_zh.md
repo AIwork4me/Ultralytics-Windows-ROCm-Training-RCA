@@ -23,7 +23,7 @@
 | 限额 OOM · [pr24-controls-001](pr24-controls-001/original/limited-oom/result.json) | 128 MiB 进程限额触发分配失败 | 1 | 0 | 0 |
 | 恢复 · [pr24-controls-001](pr24-controls-001/original/recovery/result.json) | 独立进程完成训练 | 0 | 12 | 0 |
 
-缺 optimizer 的工作副本在 `resume=True` 下返回 0。运行日志记录了重新训练警告，实际训练从 epoch 0 开始，`trainer.resume=False`，完成 12 个 GPU 批次。将它计为缺失状态下未拒绝续训请求的反例。[原版入口](https://github.com/ultralytics/ultralytics/blob/v8.4.214/ultralytics/engine/model.py#L878-L887)
+缺 optimizer 的工作副本在 `resume=True` 下返回 0。运行日志记录了重新训练警告，实际训练从 epoch 0 开始，`trainer.resume=False`，完成 12 个 GPU 批次。这个负对照验证了原版会识别缺失的恢复状态并关闭续训。进程退出码 0 表示随后启动的新训练顺利完成。[原版入口](https://github.com/ultralytics/ultralytics/blob/v8.4.214/ultralytics/engine/model.py#L878-L887)
 分配限额为 134,217,728 字节，设备总量 17,095,983,104 字节。原版训练器记录了 batch=1 的 3 次自动重试，序号为 1, 2, 3，最终在 `YOLO.train` 报告 `torch.OutOfMemoryError`。实际分配请求取自原异常。
 
 > CUDA out of memory. Tried to allocate 80.00 MiB.
@@ -68,4 +68,4 @@ $fingerprint = (Get-FileHash -Algorithm SHA256 $source).Hash.ToLower()
 
 三种输入均在独立工作目录中制作。损坏用例保留原文件的前 64 字节；缺 optimizer 用例只移除该键；非法 epoch 用例把计数设为 `train_args.epochs + 1` 并保留 optimizer。每个子进程调用原版 `YOLO(checkpoint)` 和 `train(resume=True)`。判读结合原始退出码、警告、调用栈和实际训练起点。[生成及采集代码](run_controls.py) · [离线判读](verify_controls.py)
 
-大文件交接表保留每个 attempt 的权重角色、字节数、SHA 和本轮保留位置。三个变异可以共享同一份源 checkpoint，转存时可按 SHA 去重。审阅者可先用包内的小型收据复核，需访问原始中断权重时可按上述步骤独立生成，或等待原件转存获授权。[权重与工作副本](artifacts.tsv)
+清单记录每次实验所用权重的角色、字节数和 SHA。三种变异来自同一中断快照。可用包内收据核对当时的行为，也可按上述步骤从官方输入独立生成新的中断快照，复测相同的三个条件。[权重与工作副本](artifacts.tsv)

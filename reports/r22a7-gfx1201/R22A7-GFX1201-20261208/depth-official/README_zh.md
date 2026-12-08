@@ -10,7 +10,7 @@ PyPI Ultralytics 8.4.214 的五个预训练尺寸都以 AdamW、lr0=0.0001、war
 | [l-depth](../05_amp/models/yolo26l-depth.json) | 9 / 12 | 3 | 4.420763 | 18.396437 |
 | [x-depth](../05_amp/models/yolo26x-depth.json) | 10 / 12 | 2 | 3.076242 | 16.893345 |
 
-每行对应一个官方配方训练 attempt 和一个独立重载进程。模型记录中含实际优化器、有效更新数、输入及 best/last 大小和 SHA、样图 SHA、输出形状、NaN/Inf 计数、范围与张量摘要。范围专项对历史官方配方的 best 做了验证。验证只覆盖单张固定图像上的短训链路。附件保存首个历史生命周期审计文件及其更正版本，后者修正了报告中标量与列表的处理，训练收据保持原有数值。下载并转存权重后可重复实机读回；CPU 离线复核按采集时记录的逐像素统计重算结论。[完整训练与像素收据](receipts.zip) · [像素采集程序](tools/diagnose_depth.py) · [权重清单](../05_amp/checkpoint-inventory.tsv) · [复核命令](../05_amp/README_zh.md)
+每行对应一个官方配方训练 attempt 和一个独立重载进程。模型记录中含实际优化器、有效更新数、输入及 best/last 大小和 SHA、样图 SHA、输出形状、NaN/Inf 计数、范围与张量摘要。范围专项对历史官方配方的 best 做了验证。验证只覆盖单张固定图像上的短训链路。附件保存首个历史生命周期审计文件及其更正版本，后者修正了报告中标量与列表的处理，训练收据保持原有数值。CPU 离线复核可用已记录的像素统计重算结论。独立实机复跑使用官方预训练权重和下列微调命令。[完整训练与像素收据](receipts.zip) · [像素采集程序](tools/diagnose_depth.py) · [权重清单](../05_amp/checkpoint-inventory.tsv) · [复核命令](../05_amp/README_zh.md)
 
 ## 在 Windows 上重跑
 

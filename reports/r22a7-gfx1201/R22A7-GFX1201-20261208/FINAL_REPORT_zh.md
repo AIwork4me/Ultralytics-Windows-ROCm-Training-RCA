@@ -1,6 +1,6 @@
 # RX 9070 XT 原生 Windows 训练证据
 
-原版 #24 严格验收器接收 **35/35** 个必测模型。共收录 35 个原生训练 attempt，`rejected` 0 项，`failed_attempts` 0 项，严格退出码 **0**。五个 depth 尺寸的本轮 best、last 共取得 10 份同 SHA 独立重载收据，**10/10** 份深度图的全部像素有限。逐模型表同时给出原生收据、CSV 和独立功能实测。[严格审计](07_audit/native-structure.json) · [35 行结果表](model-results.tsv) · [深度图数值](depth-pixels.tsv) · [未解项](UNRESOLVED_zh.md)
+原版 #24 严格验收器接收 **35/35** 个必测模型。共收录 35 个原生训练 attempt，`rejected` 0 项，`failed_attempts` 0 项，严格退出码 **0**。五个 depth 尺寸的本轮 best、last 共取得 10 份同 SHA 独立重载收据，**10/10** 份深度图的全部像素有限。逐模型表同时给出原生收据、CSV 和独立功能实测。[严格审计](07_audit/native-structure.json) · [35 行结果表](model-results.tsv) · [深度图数值](depth-pixels.tsv) · [复核范围](UNRESOLVED_zh.md)
 
 ## 设备、源码和输入
 
@@ -72,13 +72,13 @@ Halo 原生 Windows 11 专业版 build 26300，Adrenalin 26.11.2（显示驱动 
 
 在相同 YOLO26n、COCO128、imgsz=320、batch=8 配置下，workers=0 与历史 workers=8 的 train / val loader 实测分别为 0/0、8/8。按同一时刻的 PID、PPID 和 spawn 命令计数，两组训练进程的子进程峰值分别为 0 和 16，退出后孤儿均为 0。另有两个独立缓存的冷暖训练配对，每次在新进程中完成 12 个 GPU 批次。A 组冷 / 暖为 150.188 / 48.016 秒，B 组为 150.203 / 47.532 秒。暖进程启动时，冷进程生成的 754 个缓存文件逐一匹配 SHA。[workers 配对收据](06_workers/README_zh.md) · [冷暖时间与缓存](07_audit/controls/README_zh.md)
 
-截断 checkpoint、超出训练总轮次的 epoch、坏图和空数据目录均被原版入口拒绝，退出码均为 1。**缺 optimizer 的反例**在请求 `resume=True` 后打印警告，实际从 epoch 0 新训，`trainer.resume=False`，跑完 12 个 GPU 批次，退出 0。128 MiB 进程分配限额触发真实 `torch.OutOfMemoryError`，batch=1 的三次内置重试均有原始日志，最终退出 1。随后用默认预算的新进程完成 12 个 GPU 批次并退出 0。35 个必测模型均未发生 OOM。历史 Windows 超时与进程树清理的 23 项检查通过。[专项逐项复算](07_audit/controls/verification.json) · [缺 optimizer 的原始收据](07_audit/controls/pr24-controls-001/original/no-optimizer/result.json) · [复现步骤](UNRESOLVED_zh.md)
+截断 checkpoint、超出训练总轮次的 epoch、坏图和空数据目录均被原版入口拒绝，退出码均为 1。对于缺少 optimizer 状态的快照，原版 `train(resume=True)` 识别出无法续训，发出警告并设置 `trainer.resume=False`。它沿用快照中的模型权重，从 epoch 0 开始新训练，跑完 12 个 GPU 批次，退出 0。该用例符合原版的处理逻辑，续训成功计数只含八个实际恢复的用例。128 MiB 进程分配限额触发真实 `torch.OutOfMemoryError`，batch=1 的三次内置重试均有原始日志，最终退出 1。随后用默认预算的新进程完成 12 个 GPU 批次并退出 0。35 个必测模型均未发生 OOM。历史 Windows 超时与进程树清理的 23 项检查通过。[专项逐项复算](07_audit/controls/verification.json) · [缺 optimizer 的原始收据](07_audit/controls/pr24-controls-001/original/no-optimizer/result.json) · [复现步骤](UNRESOLVED_zh.md)
 
 ## 收据、保留范围和复验
 
 原版 cases 保留 envelope 绑定的原始字节。`.gitattributes` 对报告树设置 `-text`。按 attempt 回传的环境、命令、日志、CSV 和像素收据均在 WSL 核验传输包及成员 SHA。nano OBB 的收据传输出错后，调度器核对原进程并按原 SHA 重新取件。detect-n 权重首次复制超时，随后用绝对路径续传并复核两份文件。历史附件记录了原件和脱敏副本的长度、散列及变换。[调度和传输重试](07_audit/acquisition.json)
 
-70 份原版 best/last 共 3,159,688,968 字节，受检权重已在运行机按 SHA 复读。其中 detect-n 两份也在 WSL 独立复算。大型权重及受限原件的对外转存待授权，项目保留清单记录审阅入口和保留状态。[传输核对](07_audit/transfer-index.json) · [原版权重转存清单](checkpoints.tsv) · [历史权重清单](05_amp/checkpoint-inventory.tsv) · [专项制品](07_audit/controls/artifacts.tsv) · [未解项](UNRESOLVED_zh.md)
+70 份原版 best/last 共 3,159,688,968 字节，受检权重已在运行机按 SHA 复读。其中 detect-n 两份也在 WSL 独立复算。本次交付训练结果、原始运行收据和逐文件 SHA256。训练生成的权重仅在测试方留存，审阅者可核验包内收据并从官方预训练权重复跑。此次交付不提供同一输出权重的下载复验。[传输核对](07_audit/transfer-index.json) · [本轮权重清单](checkpoints.tsv) · [历史权重清单](05_amp/checkpoint-inventory.tsv) · [专项制品](07_audit/controls/artifacts.tsv) · [复核范围](UNRESOLVED_zh.md)
 
 以下命令可在 evidence 提交的新克隆中执行。严格审计输出放在包外的全新路径，脚本使用 Python 3.11+ 标准库。提交中的 SHA256MANIFEST 绑定父工具、run ID、包锁和全部原始及派生文件。干净克隆复核的严格退出码为 0，SHA256 清单校验退出码为 0。
 
