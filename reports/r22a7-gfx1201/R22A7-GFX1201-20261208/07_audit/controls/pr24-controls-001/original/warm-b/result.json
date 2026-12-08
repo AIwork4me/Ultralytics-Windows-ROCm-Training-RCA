@@ -1,0 +1,160 @@
+{
+  "name": "warm-b",
+  "started_utc": "2026-12-08T08:19:43.976124+00:00",
+  "pid": 6136,
+  "ppid": 4240,
+  "stage": "return",
+  "training_events": [
+    {
+      "hook": "on_train_start",
+      "start_epoch": 0,
+      "resume": false,
+      "device": "cuda:0",
+      "epochs": 3,
+      "optimizer": "AdamW",
+      "actual_amp": true,
+      "save_dir": "C:\\r24d08\\controls-001\\warm-b\\train"
+    }
+  ],
+  "actual_batch_count": 12,
+  "device": {
+    "ordinal": 0,
+    "name": "AMD Radeon RX 9070 XT",
+    "gfx": "gfx1201",
+    "total_bytes": 17095983104,
+    "visible": [
+      "AMD Radeon RX 9070 XT",
+      "AMD Radeon(TM) 8060S Graphics"
+    ]
+  },
+  "runtime": {
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "hip": "7.18.26455",
+    "ultralytics": "8.4.214",
+    "rocm": "10.3.0a20261116",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\r22a7\\venv\\Scripts\\python.exe"
+  },
+  "model": {
+    "path": "C:\\r24d08\\inputs\\weights\\yolo26n.pt",
+    "bytes": 5544453,
+    "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+  },
+  "requested_args": {
+    "data": "coco8.yaml",
+    "epochs": 3,
+    "batch": 1,
+    "imgsz": 320,
+    "device": 0,
+    "workers": 0,
+    "nbs": 64,
+    "seed": 0,
+    "amp": true,
+    "plots": false,
+    "verbose": false,
+    "cache": false,
+    "save": true,
+    "project": "C:\\r24d08\\controls-001\\warm-b",
+    "name": "train",
+    "save_dir": "C:\\r24d08\\controls-001\\warm-b\\train"
+  },
+  "dataset": {
+    "root": "C:\\r22a7\\datasets\\coco8",
+    "files": [
+      {
+        "path": "images/train/000000000009.jpg",
+        "bytes": 45073,
+        "sha256": "be0ecc9cacc0150f0a84f6dc098f3e5c526ac85f8a14c1a0d16c2a4eb3d305a6"
+      },
+      {
+        "path": "images/train/000000000025.jpg",
+        "bytes": 64972,
+        "sha256": "f7ddff65077bd4e362a890ed13b1cd931fd38882d49bae9e7e53e369e4b4d028"
+      },
+      {
+        "path": "images/train/000000000030.jpg",
+        "bytes": 22329,
+        "sha256": "52a12b6af76049a23192320610a316b6c1ea8e7d12e083f15c18e1690c506e66"
+      },
+      {
+        "path": "images/train/000000000034.jpg",
+        "bytes": 72598,
+        "sha256": "8d5334f6c8d3e8b77d50726625eecc6896597f063d3801f1993ffcb9e6b05acb"
+      },
+      {
+        "path": "images/val/000000000036.jpg",
+        "bytes": 49262,
+        "sha256": "4c28394898302bef227834d63498a0fc54e4295f11c590c8a8ebcba51347bc03"
+      },
+      {
+        "path": "images/val/000000000042.jpg",
+        "bytes": 42264,
+        "sha256": "c87afb6dfe55db1cada52479ed939a231e030d64f5e3c3eaf7eb1544591f853a"
+      },
+      {
+        "path": "images/val/000000000049.jpg",
+        "bytes": 30297,
+        "sha256": "86b46022d382f67b0934147fe515e1c3c3f5c04db45045516214b5e3092148e3"
+      },
+      {
+        "path": "images/val/000000000061.jpg",
+        "bytes": 99547,
+        "sha256": "6460e4a7cc80e34815aba8910a23152a16a24a416fa598138bd9231cccd413e2"
+      },
+      {
+        "path": "labels/train/000000000009.txt",
+        "bytes": 312,
+        "sha256": "91e0c22ffeffd27ae1c176c38fc534ff4de980c20fafb32922f01dcd407b920e"
+      },
+      {
+        "path": "labels/train/000000000025.txt",
+        "bytes": 78,
+        "sha256": "73e4d0a58416a5814ad3e9d58b6927b3a4898c5a4fa18341d333261ddb215b86"
+      },
+      {
+        "path": "labels/train/000000000030.txt",
+        "bytes": 72,
+        "sha256": "1defb5823f183ade62575a6b4398f2609a4d9cabd428147c887b95e610a831d9"
+      },
+      {
+        "path": "labels/train/000000000034.txt",
+        "bytes": 39,
+        "sha256": "252857cf07883c38308b12ec978323222813ffd0fb9a98bbfe350b44ee1a62e7"
+      },
+      {
+        "path": "labels/val/000000000036.txt",
+        "bytes": 77,
+        "sha256": "638773d69e1348c8d213cc0fdaf4107d170df7811af56f2cce372ca245556149"
+      },
+      {
+        "path": "labels/val/000000000042.txt",
+        "bytes": 35,
+        "sha256": "c0e1ac95cf47310a3de9692cf0505fbf1ddcabceed575a3ecfac3c87f184f168"
+      },
+      {
+        "path": "labels/val/000000000049.txt",
+        "bytes": 328,
+        "sha256": "0c0973cfb10a591266b92769e7cd43686133ea12faaa9d583702bf1c55e126e3"
+      },
+      {
+        "path": "labels/val/000000000061.txt",
+        "bytes": 193,
+        "sha256": "d7988d745a68480c7331b323adeec29adb1b0a4df53b072ed45d9650893eb812"
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "path": "C:\\r24d08\\controls-001\\warm-b\\train\\weights\\best.pt",
+      "bytes": 5479045,
+      "sha256": "9841ab7fd077dda1c98ca40adb68ebfb174112dc05934b07a2f7598db5eae7ee"
+    },
+    {
+      "path": "C:\\r24d08\\controls-001\\warm-b\\train\\weights\\last.pt",
+      "bytes": 5479045,
+      "sha256": "4adb4b2d4db92ebf5041d86f32f9e6b496167329beacf7c8b676ea0d80724739"
+    }
+  ],
+  "call_returned": true,
+  "finished_utc": "2026-12-08T08:20:29.420021+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "archive": "pr24-controls-001.zip",
+  "bytes": 556915,
+  "sha256": "6deefdded05dbd669854ee7a38404d42280fa0127c862de41c3f542d6dbeb0ad",
+  "transfer_receipt_matched": true,
+  "zip_crc_verified": true,
+  "file_count": 85,
+  "published_control_members": 71,
+  "published_worker_members": 7,
+  "retention": "Local WSL archive held pending publication authorization and reviewer access."
+}

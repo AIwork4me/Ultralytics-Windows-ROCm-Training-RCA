@@ -1,0 +1,182 @@
+{
+  "model_id": "yolo26n",
+  "amp": {
+    "amp_evidence_status": "PASS",
+    "harness_status_actual": "FAIL",
+    "training_detail_status_actual": "FAIL",
+    "evaluation_status_actual": "PASS",
+    "evaluation_recovery_declared": true,
+    "reload_evaluation_audit_status": "PASS",
+    "fp16_gpu_activation_calls": 96,
+    "optimizer_step_attempts": 12,
+    "effective_sampled_parameter_updates": 9,
+    "natural_overflow_attempts": 3,
+    "verified_overflow_skips": 3,
+    "overflow_path_coverage": "EXERCISED_VERIFIED",
+    "completed_epochs": 3,
+    "actual_batch": 1,
+    "actual_nbs": 1,
+    "finite_loss_batches": 12,
+    "step_events_match_jsonl": true,
+    "best_checkpoint_sha256": "e18b471a8ef17b73ebb0d467f9a17b0dde05c438165dd531fff5ad5f1db40f65",
+    "evaluation_sha_matches_best": true,
+    "cleanup_evidence_status": "NO_KNOWN_SURVIVORS",
+    "complete_case_evidence_status": "PASS_WITH_EXPLICIT_EVAL_RECOVERY",
+    "attempt": "detect-pilot-002",
+    "status": "PASS",
+    "optimizer_requested": "auto",
+    "optimizer_resolved": "AdamW",
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "seed": 7731,
+    "nbs": 1,
+    "imgsz": 320,
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "bytes": 5544453,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\detect-pilot-002\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "e18b471a8ef17b73ebb0d467f9a17b0dde05c438165dd531fff5ad5f1db40f65",
+      "bytes": 5479109
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\detect-pilot-002\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "4f00aae158b2c189b5c04f53c7f3aa7f234f62eaed7e081273cee956ff727036",
+      "bytes": 5479109
+    },
+    "reload_error": null,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "evidence": {
+      "detail": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/training/case/train-detail.json",
+        "original_sha256": "8e2957b14b4db901b3f77c18ae948bd91c9ccc9c4d9627556fe2713b549f9cbd"
+      },
+      "case_receipt": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/training/case/result.json",
+        "original_sha256": "79cb00dd52416196be8635bea5e6003facb22b109f923047961a16392b41b999"
+      },
+      "supervisor": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/supervisor-result.json",
+        "original_sha256": "e882564f33e9dcb884a65282992db80f44fe07c310bf52c3c27fcadbe6c8b9b3"
+      },
+      "evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002-independent-eval-v3-001/result.json",
+        "original_sha256": "c5add351f0262a0c3ffe761bac7ddc597379ce9f84aeae3dda6bad42ef149657"
+      },
+      "original_evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/training/case/independent-eval/result.json",
+        "original_sha256": "0072b3f7f8aca66aa7caad7bf0f3f620b55ebf5a2872d624c39d16f5f6dfa6fc"
+      },
+      "events": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/training/case/training-events.jsonl",
+        "original_sha256": "71c614878bfda927afed3cc704440c77eea0d3ef527e703040545247774173b3"
+      },
+      "envelope": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/training/envelope.json",
+        "original_sha256": "bcbf611d7445c018f5401081e904667688ef848d7e4a09aa586e88ae0be27437"
+      },
+      "args_yaml": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-002/training/case/runs/train/args.yaml",
+        "original_sha256": "3cae05f23fdc3b018b75c63af768a6b0840923e6f0cae9d44a298425aefd6a48"
+      }
+    },
+    "preceding_pilot": {
+      "status": "FAIL",
+      "nbs": 64,
+      "effective_updates": 0,
+      "error": "ValidationFailure('TRAINING_OBSERVER_FAILED: NO_OBSERVED_EFFECTIVE_OPTIMIZER_UPDATE')",
+      "detail": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-pilot-001/training/case/train-detail.json",
+        "original_sha256": "8109b0a6f23cdddaae87f163595c169b160a8d9cc2c72fc1ea47c9f9c2845163"
+      }
+    }
+  },
+  "resume": {
+    "status": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR",
+    "attempt": "detect-resume-001",
+    "interrupted_checkpoint": {
+      "path": "C:\\r22a7\\evidence\\detect-resume-001\\interrupted-source.pt",
+      "sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496",
+      "bytes": 26412741
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\detect-resume-001\\interrupted\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "dc44ce1ae2922ed195fc1d76b8a9f31903ddfb822be668cf0e492d9e415b1998",
+      "bytes": 5479365
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\detect-resume-001\\interrupted\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "046ee96ee9cc02fe1eb08059e12944cb8420058e9fefcee93afa1b888811c655",
+      "bytes": 5479429
+    },
+    "interrupted_trainer_pid": 8852,
+    "resumed_trainer_pid": 9592,
+    "interrupted_exit": 1,
+    "resumed_exit": 0,
+    "saved_epoch_zero_based": 2,
+    "resumed_epoch_zero_based": 3,
+    "effective_updates_before": 8,
+    "effective_updates_after": 8,
+    "optimizer_slots_verified": 366,
+    "scaler_state_restored_equal": true,
+    "ema_tensors_verified": 708,
+    "ema_updates_restored_equal": true,
+    "best_fitness_restored_equal": true,
+    "scheduler": "NOT_SERIALIZED_BY_CHECKPOINT",
+    "evidence": {
+      "interrupt_ready": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/interrupt-ready.json",
+        "original_sha256": "b9c2f0b541ddaf63e2015a5d7c05bd75eaad6795e0be997f662446fafa9bfe07"
+      },
+      "interrupted_envelope": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/envelope.json",
+        "original_sha256": "dcf6f67244229dd96d5a96cd754288bb8d91621a89b55efd473b686469966e00"
+      },
+      "interrupted_events": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/training-events.jsonl",
+        "original_sha256": "12e4c1427f9bdcd4db493d9edf29ec7e9309fbec9b816cc1333ae33659584823"
+      },
+      "resumed_envelope": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/envelope.json",
+        "original_sha256": "179a399a0f5c90d419a812050a8fe94a5b7242857e066a0a835d9dce4d5dd644"
+      },
+      "resumed_events": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/training-events.jsonl",
+        "original_sha256": "2e626305ef254d8a07ac12bf5b491434b8b29917fd765387ad82646377222dc1"
+      },
+      "detail": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/train-detail.json",
+        "original_sha256": "a62ca240686f06998aacdaf5ba4e42e25beaffe977088892e6f5778f39d0e40d"
+      },
+      "reloaded_best": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/independent-eval/result.json",
+        "original_sha256": "aac9276a65f16e2e9e8e96153c7982f52df4b07a9e0758b2779bb04a090c6793"
+      },
+      "audit": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/detect-resume-001-audit.json",
+        "original_sha256": "1b5b04cf2e48042315c271240a9c719136c008e9d4a3d6982b6fcdee88806647"
+      }
+    }
+  },
+  "official_depth": null
+}

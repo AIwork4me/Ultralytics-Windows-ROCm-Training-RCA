@@ -1,0 +1,22 @@
+[
+    {
+        "sha256":  "ca316afb01a5a246cfceb202736bb8ef4a81fa967637ed9754375ac38bc937fc",
+        "file":  "capture.py",
+        "bytes":  14276
+    },
+    {
+        "sha256":  "9974e6e41127fb655d79f070587f0e4eb3e0047ce30281f329a1bef1975fe261",
+        "file":  "confirm_inputs.py",
+        "bytes":  3151
+    },
+    {
+        "sha256":  "1d8950890a8786abc0bf934ab2b2ef7af387d2398c9ab438fb89fc17c276cbfd",
+        "file":  "plan.json",
+        "bytes":  12124
+    },
+    {
+        "sha256":  "7a356428377fd87143b568b5b67878da65f05ac09e2b338cad13c8372f6b66ff",
+        "file":  "run_controls.py",
+        "bytes":  18507
+    }
+]

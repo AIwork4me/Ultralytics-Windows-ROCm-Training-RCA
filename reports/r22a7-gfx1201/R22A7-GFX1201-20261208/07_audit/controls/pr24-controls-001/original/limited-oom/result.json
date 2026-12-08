@@ -1,0 +1,69 @@
+{
+  "name": "limited-oom",
+  "started_utc": "2026-12-08T08:22:06.089413+00:00",
+  "pid": 12328,
+  "ppid": 12096,
+  "stage": "YOLO.train",
+  "training_events": [
+    {
+      "hook": "on_train_start",
+      "start_epoch": 0,
+      "resume": false,
+      "device": "cuda:0",
+      "epochs": 3,
+      "optimizer": "AdamW",
+      "actual_amp": true,
+      "save_dir": "C:\\r24d08\\controls-001\\limited-oom\\train"
+    }
+  ],
+  "actual_batch_count": 0,
+  "device": {
+    "ordinal": 0,
+    "name": "AMD Radeon RX 9070 XT",
+    "gfx": "gfx1201",
+    "total_bytes": 17095983104,
+    "visible": [
+      "AMD Radeon RX 9070 XT",
+      "AMD Radeon(TM) 8060S Graphics"
+    ]
+  },
+  "runtime": {
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "hip": "7.18.26455",
+    "ultralytics": "8.4.214",
+    "rocm": "10.3.0a20261116",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\r22a7\\venv\\Scripts\\python.exe"
+  },
+  "model": {
+    "path": "C:\\r24d08\\inputs\\weights\\yolo26n.pt",
+    "bytes": 5544453,
+    "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+  },
+  "requested_args": {
+    "data": "coco8.yaml",
+    "epochs": 3,
+    "batch": 1,
+    "imgsz": 320,
+    "device": 0,
+    "workers": 0,
+    "nbs": 64,
+    "seed": 0,
+    "amp": true,
+    "plots": false,
+    "verbose": false,
+    "cache": false,
+    "save": true,
+    "project": "C:\\r24d08\\controls-001\\limited-oom",
+    "name": "train",
+    "save_dir": "C:\\r24d08\\controls-001\\limited-oom\\train"
+  },
+  "limit_bytes": 134217728,
+  "limit_fraction": 0.007850834151128557,
+  "readback_fraction": 0.007850834151128557,
+  "call_returned": false,
+  "error_type": "torch.OutOfMemoryError",
+  "error": "CUDA out of memory. Tried to allocate 80.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 15.47 GiB is free. 128.00 MiB allowed; Of the allocated memory 38.76 MiB is allocated by PyTorch, and 17.24 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\r24d08\\stage\\run_controls.py\", line 188, in child\n    model.train(**train)\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\engine\\model.py\", line 899, in train\n    self.trainer.train()\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\engine\\trainer.py\", line 264, in train\n    self._do_train()\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\engine\\trainer.py\", line 557, in _do_train\n    loss, self.loss_items = self.model(batch)\n                            ^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 162, in forward\n    return self.loss(x, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 468, in loss\n    preds = self.forward(batch[\"img\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 163, in forward\n    return self.predict(x, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 180, in predict\n    return self._predict_once(x, profile, embed)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 202, in _predict_once\n    x = m(x)  # run\n        ^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\modules\\block.py\", line 1503, in forward\n    b = self.m(b)\n        ^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\container.py\", line 259, in forward\n    input = module(input)\n            ^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\modules\\block.py\", line 1392, in forward\n    x = x + self.attn(x) if self.add else self.attn(x)\n            ^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\modules\\block.py\", line 1341, in forward\n    attn = ((q * self.scale).transpose(-2, -1) @ k).softmax(dim=-1)\n            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 80.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 15.47 GiB is free. 128.00 MiB allowed; Of the allocated memory 38.76 MiB is allocated by PyTorch, and 17.24 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+  "finished_utc": "2026-12-08T08:22:25.653955+00:00"
+}

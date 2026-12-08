@@ -1,0 +1,253 @@
+{
+  "api": "https://api.github.com/repos/ultralytics/assets/releases/276461319",
+  "release": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+  "source": "outputs/windows-radeon-development-20261202/inventory/ultralytics-assets-v8.4.0.json",
+  "source_sha256": "01b1b85abfdaaeccaaa207ff70cf3875606f020df71bab9fbc56d78f8d55b21a",
+  "assets": {
+    "yolo26n": {
+      "id": 340096055,
+      "name": "yolo26n.pt",
+      "size": 5544453,
+      "digest": "sha256:9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt"
+    },
+    "yolo26n-seg": {
+      "id": 340096328,
+      "name": "yolo26n-seg.pt",
+      "size": 6719965,
+      "digest": "sha256:361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt"
+    },
+    "yolo26n-sem": {
+      "id": 424978998,
+      "name": "yolo26n-sem.pt",
+      "size": 3487283,
+      "digest": "sha256:f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt"
+    },
+    "yolo26n-depth": {
+      "id": 478882606,
+      "name": "yolo26n-depth.pt",
+      "size": 12998295,
+      "digest": "sha256:befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-depth.pt"
+    },
+    "yolo26n-cls": {
+      "id": 340095908,
+      "name": "yolo26n-cls.pt",
+      "size": 5786434,
+      "digest": "sha256:0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-cls.pt"
+    },
+    "yolo26n-pose": {
+      "id": 340096236,
+      "name": "yolo26n-pose.pt",
+      "size": 7878574,
+      "digest": "sha256:eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt"
+    },
+    "yolo26n-obb": {
+      "id": 340858660,
+      "name": "yolo26n-obb.pt",
+      "size": 5907357,
+      "digest": "sha256:6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.pt"
+    },
+    "yolo26s": {
+      "id": 340096060,
+      "name": "yolo26s.pt",
+      "size": 20422725,
+      "digest": "sha256:646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt"
+    },
+    "yolo26s-seg": {
+      "id": 340096333,
+      "name": "yolo26s-seg.pt",
+      "size": 23467933,
+      "digest": "sha256:3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-seg.pt"
+    },
+    "yolo26s-sem": {
+      "id": 424978999,
+      "name": "yolo26s-sem.pt",
+      "size": 13252403,
+      "digest": "sha256:bc3e2152329831303de83e1af91d4b57d547e8794de8bb6edb1f2a622d1d5435",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-sem.pt"
+    },
+    "yolo26s-depth": {
+      "id": 478882647,
+      "name": "yolo26s-depth.pt",
+      "size": 26764887,
+      "digest": "sha256:0ab8fa24504a5efa8dd8dd46870c25146ebd22508c64f5e29656e17c59bc24dd",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-depth.pt"
+    },
+    "yolo26s-cls": {
+      "id": 340095916,
+      "name": "yolo26s-cls.pt",
+      "size": 13622082,
+      "digest": "sha256:816790029d5df3fef358f03c8144b96339d8824ee25577aeda8be0963e5c5f09",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-cls.pt"
+    },
+    "yolo26s-pose": {
+      "id": 340096240,
+      "name": "yolo26s-pose.pt",
+      "size": 24151790,
+      "digest": "sha256:a083adb42303728ae14c4bd6bd56d80da46f82fb2564dbd6f31dcc92ea321646",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-pose.pt"
+    },
+    "yolo26s-obb": {
+      "id": 340858721,
+      "name": "yolo26s-obb.pt",
+      "size": 21701632,
+      "digest": "sha256:38dbd72ef6804f9bbbea7ad20f486e6ca6e093c8cd9bc857207a846565bd6e0b",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-obb.pt"
+    },
+    "yolo26m": {
+      "id": 340096038,
+      "name": "yolo26m.pt",
+      "size": 44255705,
+      "digest": "sha256:401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m.pt"
+    },
+    "yolo26m-seg": {
+      "id": 340096318,
+      "name": "yolo26m-seg.pt",
+      "size": 54750385,
+      "digest": "sha256:16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-seg.pt"
+    },
+    "yolo26m-sem": {
+      "id": 424979014,
+      "name": "yolo26m-sem.pt",
+      "size": 28924971,
+      "digest": "sha256:3de52574cf1b18e38d32d9e51fc57135abc4f8dda37ff13ccbf44dcf99986233",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-sem.pt"
+    },
+    "yolo26m-depth": {
+      "id": 478882478,
+      "name": "yolo26m-depth.pt",
+      "size": 46926343,
+      "digest": "sha256:c0ff310571f0f159436e95a2a4fa3f8c40e1fbf36fac66a211347bd189990165",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-depth.pt"
+    },
+    "yolo26m-cls": {
+      "id": 340095894,
+      "name": "yolo26m-cls.pt",
+      "size": 23477398,
+      "digest": "sha256:9f6546f33a70d910e2cd6dcca5265c4617b5670b19a1f287c39e99258bade01a",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-cls.pt"
+    },
+    "yolo26m-pose": {
+      "id": 340278663,
+      "name": "yolo26m-pose.pt",
+      "size": 49036866,
+      "digest": "sha256:2fbf16367022256a226035695c5c389384c6706e8bb8ab8fcd0e7976f05443c4",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-pose.pt"
+    },
+    "yolo26m-obb": {
+      "id": 340858555,
+      "name": "yolo26m-obb.pt",
+      "size": 48363653,
+      "digest": "sha256:23e0630f66857cf4b87535f6e705b065f1e8a33603640b8e61ace85b75312903",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-obb.pt"
+    },
+    "yolo26l": {
+      "id": 340096027,
+      "name": "yolo26l.pt",
+      "size": 53211173,
+      "digest": "sha256:9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l.pt"
+    },
+    "yolo26l-seg": {
+      "id": 340096303,
+      "name": "yolo26l-seg.pt",
+      "size": 63700037,
+      "digest": "sha256:636024306410afa1732692322fba57d22ea2b1c2f07613fcee131a93d7dd380c",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-seg.pt"
+    },
+    "yolo26l-sem": {
+      "id": 424978997,
+      "name": "yolo26l-sem.pt",
+      "size": 36167967,
+      "digest": "sha256:e4dfbd78b4bd54cbcb984aef035248af7e2559d227dc8fbf41b4f1864bc2cd21",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-sem.pt"
+    },
+    "yolo26l-depth": {
+      "id": 478882334,
+      "name": "yolo26l-depth.pt",
+      "size": 55899735,
+      "digest": "sha256:8d6210f3d17c7633cd3fbf02436265d9006cd72a67f4b43c08e762397aa3ad7e",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-depth.pt"
+    },
+    "yolo26l-cls": {
+      "id": 340095866,
+      "name": "yolo26l-cls.pt",
+      "size": 28535928,
+      "digest": "sha256:7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-cls.pt"
+    },
+    "yolo26l-pose": {
+      "id": 340096215,
+      "name": "yolo26l-pose.pt",
+      "size": 57995961,
+      "digest": "sha256:ad33da8a29ea5772318c4c980844e47b56792d2b63815ad4e8e09c078c7d1abf",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-pose.pt"
+    },
+    "yolo26l-obb": {
+      "id": 340278755,
+      "name": "yolo26l-obb.pt",
+      "size": 57263057,
+      "digest": "sha256:8674b0c24bf68aab5eb45009e0ac3808ce432237edf8cb5c50ae2191cb263a2b",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-obb.pt"
+    },
+    "yolo26x": {
+      "id": 340096067,
+      "name": "yolo26x.pt",
+      "size": 118667365,
+      "digest": "sha256:9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x.pt"
+    },
+    "yolo26x-seg": {
+      "id": 340096339,
+      "name": "yolo26x-seg.pt",
+      "size": 142129861,
+      "digest": "sha256:92b3de0065766a17180d6219858717dc9d03cdce8a3ca9576c97fd75aabb64f3",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-seg.pt"
+    },
+    "yolo26x-sem": {
+      "id": 424979000,
+      "name": "yolo26x-sem.pt",
+      "size": 80789279,
+      "digest": "sha256:eae8ff0d95bf96863c59c40bade61037870c7a39f2c53a8c49fd1b5022ed331d",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-sem.pt"
+    },
+    "yolo26x-depth": {
+      "id": 478882702,
+      "name": "yolo26x-depth.pt",
+      "size": 114629975,
+      "digest": "sha256:a01d5e38f66db8617720d7765ef6228343e75c49b2790fbeb10316c5b8db817c",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-depth.pt"
+    },
+    "yolo26x-cls": {
+      "id": 340095934,
+      "name": "yolo26x-cls.pt",
+      "size": 59610168,
+      "digest": "sha256:ee88a0c71e9596cdfdbb71892725929cb4489b874d24fb581d20bffe79724386",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-cls.pt"
+    },
+    "yolo26x-pose": {
+      "id": 340096258,
+      "name": "yolo26x-pose.pt",
+      "size": 126242553,
+      "digest": "sha256:08ed9e01d22a6f248b04f2f9992016aca9a32250b9ab57057d886a09d026700d",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-pose.pt"
+    },
+    "yolo26x-obb": {
+      "id": 340858814,
+      "name": "yolo26x-obb.pt",
+      "size": 126937426,
+      "digest": "sha256:d7b1d805b0ec149890efde89119ef9d60481566ec83166052c04b5d89d9e3cb7",
+      "browser_download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-obb.pt"
+    }
+  }
+}

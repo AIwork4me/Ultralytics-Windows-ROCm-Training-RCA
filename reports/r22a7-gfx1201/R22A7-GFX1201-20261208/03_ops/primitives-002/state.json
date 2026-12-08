@@ -1,0 +1,27 @@
+{
+  "status": "EXITED",
+  "started_utc": "2026-11-27T07:25:37.423735+00:00",
+  "worker_pid": 9784,
+  "worker_python": "C:\\r22a7\\resolver\\Scripts\\python.exe",
+  "command": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "C:\\r22a7\\validation\\gpu_primitives.py",
+    "--out",
+    "C:\\r22a7\\evidence\\primitives-002.json"
+  ],
+  "cwd": "C:\\r22a7",
+  "child_pid": 10056,
+  "exit_code": 0,
+  "finished_utc": "2026-11-27T07:26:19.934380+00:00",
+  "elapsed_seconds": 42.516,
+  "streams": {
+    "stdout.raw": {
+      "bytes": 71,
+      "sha256": "8860e45e81a4cd8c8d0a7c5da7c1800602011eb9736f020e0d21da9a679b7d20"
+    },
+    "stderr.raw": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

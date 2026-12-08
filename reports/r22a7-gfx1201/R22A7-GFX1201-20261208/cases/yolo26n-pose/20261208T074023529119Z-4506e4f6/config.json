@@ -1,0 +1,30 @@
+{
+  "case": {
+    "id": "yolo26n-pose",
+    "task": "pose",
+    "size": "n",
+    "model": "yolo26n-pose.pt",
+    "dataset": "coco8-pose.yaml",
+    "smoke_imgsz": 320,
+    "training_epochs": 3,
+    "default_batch": 1,
+    "required": true,
+    "status": "NOT_RUN",
+    "source": "https://docs.ultralytics.com/tasks/pose"
+  },
+  "phase": "train",
+  "preflight": "C:\\r24d08\\receipts\\environment\\physical-preflight.json",
+  "preflight_sha256": "6f08fef74bedbc3f1cbe0734dd5c3f94df11f1ca3b5bdbf211b433fbf3d08290",
+  "wheel_lock_sha256": "12030c2c69e0c1e9b43de5f517ebc27994cdad38971ee6ebb83a6fc8c9088c6e",
+  "device": 0,
+  "epochs": 3,
+  "batch": 1,
+  "workers": 0,
+  "imgsz": 320,
+  "sample_image": "C:\\r24d08\\inputs\\bus.jpg",
+  "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+  "checkpoint": null,
+  "checkpoint_sha256": null,
+  "run_dir": "C:\\r24d08\\cases\\yolo26n-pose\\20261208T074023529119Z-4506e4f6",
+  "created_utc": "2026-12-08T07:40:23.532296+00:00"
+}

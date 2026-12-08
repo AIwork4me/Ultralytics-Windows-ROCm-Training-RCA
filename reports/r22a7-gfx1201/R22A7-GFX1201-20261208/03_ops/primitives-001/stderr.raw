@@ -1,0 +1,22 @@
+C:\r22a7\validation\gpu_primitives.py:63: UserWarning: CUDA warning: unspecified launch failure (Triggered internally at B:/src/pytorch\c10/hip/impl/HIPGuardImpl.h:72.)
+  require(bool(loss.isfinite()), "LOSS_NOT_FINITE")
+Traceback (most recent call last):
+  File "C:\r22a7\validation\gpu_primitives.py", line 121, in main
+    return run(args)
+           ^^^^^^^^^
+  File "C:\r22a7\validation\gpu_primitives.py", line 63, in run
+    require(bool(loss.isfinite()), "LOSS_NOT_FINITE")
+            ^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unspecified launch failure
+Search for `hipErrorLaunchFailure' in https://rocm.docs.amd.com/projects/HIP/en/latest/index.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing AMD_SERIALIZE_KERNEL=3
+Device-side assertion tracking was not enabled by user.
+hipModuleUnload failed: 
+ error: unspecified launch failure
+hipModuleUnload failed: 
+ error: unspecified launch failure
+hipModuleUnload failed: 
+ error: unspecified launch failure
+hipModuleUnload failed: 
+ error: unspecified launch failure

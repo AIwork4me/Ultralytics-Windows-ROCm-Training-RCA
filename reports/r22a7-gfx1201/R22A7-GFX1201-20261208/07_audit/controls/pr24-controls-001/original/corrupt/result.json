@@ -1,0 +1,66 @@
+{
+  "name": "corrupt",
+  "started_utc": "2026-12-08T08:20:32.418853+00:00",
+  "pid": 14260,
+  "ppid": 30656,
+  "stage": "YOLO(checkpoint)",
+  "training_events": [],
+  "actual_batch_count": 0,
+  "device": {
+    "ordinal": 0,
+    "name": "AMD Radeon RX 9070 XT",
+    "gfx": "gfx1201",
+    "total_bytes": 17095983104,
+    "visible": [
+      "AMD Radeon RX 9070 XT",
+      "AMD Radeon(TM) 8060S Graphics"
+    ]
+  },
+  "runtime": {
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "hip": "7.18.26455",
+    "ultralytics": "8.4.214",
+    "rocm": "10.3.0a20261116",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\r22a7\\venv\\Scripts\\python.exe"
+  },
+  "fixture": {
+    "source": {
+      "path": "C:\\r22a7\\evidence\\detect-resume-001\\interrupted-source.pt",
+      "bytes": 26412741,
+      "sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496"
+    },
+    "original_epoch": 2,
+    "original_optimizer_tensor_states": 366,
+    "mutation": "first 64 bytes only",
+    "input": {
+      "path": "C:\\r24d08\\controls-001\\corrupt\\fixture.pt",
+      "bytes": 64,
+      "sha256": "e1ee2039013c5f8568cbb88ebb58422df665d52a633b62edd00de8bab76a6799"
+    }
+  },
+  "requested_args": {
+    "data": "coco8.yaml",
+    "epochs": 3,
+    "batch": 1,
+    "imgsz": 320,
+    "device": 0,
+    "workers": 0,
+    "nbs": 64,
+    "seed": 0,
+    "amp": true,
+    "plots": false,
+    "verbose": false,
+    "cache": false,
+    "save": true,
+    "project": "C:\\r24d08\\controls-001\\corrupt",
+    "name": "train",
+    "save_dir": "C:\\r24d08\\controls-001\\corrupt\\train",
+    "resume": true
+  },
+  "call_returned": false,
+  "error_type": "builtins.TypeError",
+  "error": "ERROR  C:\\r24d08\\controls-001\\corrupt\\fixture.pt is not a loadable checkpoint — the file is empty, truncated or corrupted (RuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.).\nRecommended fixes are to re-download or re-export the file, or to run a command with an official Ultralytics model, i.e. 'yolo predict model=yolo26n.pt'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 1922, in torch_safe_load\n    ckpt = _load()\n           ^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 1913, in _load\n    return torch_load(file, map_location=\"cpu\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\utils\\patches.py\", line 252, in torch_load\n    return torch.load(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\serialization.py\", line 1569, in load\n    with _open_zipfile_reader(opened_file) as opened_zipfile:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\torch\\serialization.py\", line 808, in __init__\n    super().__init__(torch._C.PyTorchFileReader(name_or_buffer))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\r24d08\\stage\\run_controls.py\", line 167, in child\n    model = YOLO(str(model_path))\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\models\\yolo\\model.py\", line 85, in __init__\n    super().__init__(model=model, task=task, verbose=verbose)\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\engine\\model.py\", line 140, in __init__\n    self._load(model, task=task)\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\engine\\model.py\", line 255, in _load\n    self.model, self.ckpt = load_checkpoint(weights)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 2012, in load_checkpoint\n    ckpt, weight = torch_safe_load(weight)  # load ckpt\n                   ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\nn\\tasks.py\", line 1944, in torch_safe_load\n    raise TypeError(\nTypeError: ERROR  C:\\r24d08\\controls-001\\corrupt\\fixture.pt is not a loadable checkpoint — the file is empty, truncated or corrupted (RuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory. This is an internal miniz error. If you are seeing this error, there is a high likelihood that your checkpoint file is corrupted. This can happen if the checkpoint was not saved properly, was transferred incorrectly, or the file was modified after saving.).\nRecommended fixes are to re-download or re-export the file, or to run a command with an official Ultralytics model, i.e. 'yolo predict model=yolo26n.pt'\n",
+  "finished_utc": "2026-12-08T08:20:34.161561+00:00"
+}

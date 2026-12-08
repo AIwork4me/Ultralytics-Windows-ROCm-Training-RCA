@@ -1,0 +1,1707 @@
+{
+  "status": "COMPLETE_LOCK_LOCAL_METADATA_RESOLVED_NOT_GPU_QUALIFIED",
+  "set_name": "rdna4-stable102-prefx-control-cp312",
+  "channel": "stable",
+  "channel_url": "https://stable.repo.amd.com/rocm/whl-next/",
+  "gfx_target": "gfx1201",
+  "python_tag": "cp312",
+  "packages": [
+    {
+      "name": "torch",
+      "version": "2.15.0+rocm10.2.0",
+      "wheel_filename": "torch-2.15.0+rocm10.2.0-cp312-cp312-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/torch/torch-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+      "sha256": "d00bdcd0847f2108245656e3476fde6710ab4507071a68ac714023c59bd5fe12",
+      "size_bytes": 117629153,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\torch-2.15.0+rocm10.2.0-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/torch/torch-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/torch/torch-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+        "sha256": "d00bdcd0847f2108245656e3476fde6710ab4507071a68ac714023c59bd5fe12",
+        "bytes": 117629153,
+        "retrieved_utc": "2026-11-27T11:16:10.553438+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\torch.METADATA",
+        "sha256": "00510ad72be5e35009c78cf464bf907aeefb06dc4f0230255326f5f53eec0bc4",
+        "requires_dist": [
+          "filelock",
+          "typing-extensions>=4.13.0",
+          "setuptools>=77.0.3",
+          "sympy>=1.13.3",
+          "networkx>=2.5.1",
+          "jinja2",
+          "fsspec>=0.8.5",
+          "rocm[libraries]~=10.2.0",
+          "optree>=0.13.0; extra == \"optree\"",
+          "opt-einsum>=3.3; extra == \"opt-einsum\"",
+          "pyyaml; extra == \"pyyaml\"",
+          "rocm-bootstrap >= 0.3.0",
+          "amd-torch-device-gfx1010 == 2.15.0+rocm10.2.0; extra == \"device-gfx1010\"",
+          "amd-torch-device-gfx1011 == 2.15.0+rocm10.2.0; extra == \"device-gfx1011\"",
+          "amd-torch-device-gfx1012 == 2.15.0+rocm10.2.0; extra == \"device-gfx1012\"",
+          "amd-torch-device-gfx1030 == 2.15.0+rocm10.2.0; extra == \"device-gfx1030\"",
+          "amd-torch-device-gfx1031 == 2.15.0+rocm10.2.0; extra == \"device-gfx1031\"",
+          "amd-torch-device-gfx1032 == 2.15.0+rocm10.2.0; extra == \"device-gfx1032\"",
+          "amd-torch-device-gfx1033 == 2.15.0+rocm10.2.0; extra == \"device-gfx1033\"",
+          "amd-torch-device-gfx1034 == 2.15.0+rocm10.2.0; extra == \"device-gfx1034\"",
+          "amd-torch-device-gfx1035 == 2.15.0+rocm10.2.0; extra == \"device-gfx1035\"",
+          "amd-torch-device-gfx1036 == 2.15.0+rocm10.2.0; extra == \"device-gfx1036\"",
+          "amd-torch-device-gfx1100 == 2.15.0+rocm10.2.0; extra == \"device-gfx1100\"",
+          "amd-torch-device-gfx110x == 2.15.0+rocm10.2.0; extra == \"device-gfx1100\"",
+          "amd-torch-device-gfx1101 == 2.15.0+rocm10.2.0; extra == \"device-gfx1101\"",
+          "amd-torch-device-gfx110x == 2.15.0+rocm10.2.0; extra == \"device-gfx1101\"",
+          "amd-torch-device-gfx1102 == 2.15.0+rocm10.2.0; extra == \"device-gfx1102\"",
+          "amd-torch-device-gfx110x == 2.15.0+rocm10.2.0; extra == \"device-gfx1102\"",
+          "amd-torch-device-gfx1103 == 2.15.0+rocm10.2.0; extra == \"device-gfx1103\"",
+          "amd-torch-device-gfx110x == 2.15.0+rocm10.2.0; extra == \"device-gfx1103\"",
+          "amd-torch-device-gfx1150 == 2.15.0+rocm10.2.0; extra == \"device-gfx1150\"",
+          "amd-torch-device-gfx115x == 2.15.0+rocm10.2.0; extra == \"device-gfx1150\"",
+          "amd-torch-device-gfx1151 == 2.15.0+rocm10.2.0; extra == \"device-gfx1151\"",
+          "amd-torch-device-gfx115x == 2.15.0+rocm10.2.0; extra == \"device-gfx1151\"",
+          "amd-torch-device-gfx1152 == 2.15.0+rocm10.2.0; extra == \"device-gfx1152\"",
+          "amd-torch-device-gfx115x == 2.15.0+rocm10.2.0; extra == \"device-gfx1152\"",
+          "amd-torch-device-gfx1153 == 2.15.0+rocm10.2.0; extra == \"device-gfx1153\"",
+          "amd-torch-device-gfx115x == 2.15.0+rocm10.2.0; extra == \"device-gfx1153\"",
+          "amd-torch-device-gfx1200 == 2.15.0+rocm10.2.0; extra == \"device-gfx1200\"",
+          "amd-torch-device-gfx12-0 == 2.15.0+rocm10.2.0; extra == \"device-gfx1200\"",
+          "amd-torch-device-gfx1201 == 2.15.0+rocm10.2.0; extra == \"device-gfx1201\"",
+          "amd-torch-device-gfx12-0 == 2.15.0+rocm10.2.0; extra == \"device-gfx1201\"",
+          "amd-torch-device-gfx908 == 2.15.0+rocm10.2.0; extra == \"device-gfx908\"",
+          "amd-torch-device-gfx90a == 2.15.0+rocm10.2.0; extra == \"device-gfx90a\"",
+          "amd-torch-device-gfx1010 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1011 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1012 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1030 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1031 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1032 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1033 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1034 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1035 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1036 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1100 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1101 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1102 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1103 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx110x == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1150 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1151 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1152 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1153 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx115x == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx12-0 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1200 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx1201 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx908 == 2.15.0+rocm10.2.0; extra == \"device-all\"",
+          "amd-torch-device-gfx90a == 2.15.0+rocm10.2.0; extra == \"device-all\""
+        ]
+      }
+    },
+    {
+      "name": "torchvision",
+      "version": "0.29.2+rocm10.2.0",
+      "wheel_filename": "torchvision-0.29.2+rocm10.2.0-py3-none-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/torchvision/torchvision-0.29.2%2Brocm10.2.0-py3-none-win_amd64.whl",
+      "sha256": "b779886d8fc9962839e68618a62d01fedbbe54c45d975fb0059d6547349cfc93",
+      "size_bytes": 860424,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\torchvision-0.29.2+rocm10.2.0-py3-none-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/torchvision/torchvision-0.29.2%2Brocm10.2.0-py3-none-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/torchvision/torchvision-0.29.2%2Brocm10.2.0-py3-none-win_amd64.whl",
+        "sha256": "b779886d8fc9962839e68618a62d01fedbbe54c45d975fb0059d6547349cfc93",
+        "bytes": 860424,
+        "retrieved_utc": "2026-11-27T11:16:12.503679+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\torchvision.METADATA",
+        "sha256": "17cae04407ec4802c7981b7721fb5c418e4b5d4e0513b4142ea2ac17ec6a0afa",
+        "requires_dist": [
+          "numpy",
+          "torch>=2.14.0",
+          "pillow!=8.3.*,>=5.3.0",
+          "gdown>=4.7.3; extra == \"gdown\"",
+          "scipy; extra == \"scipy\"",
+          "rocm-bootstrap >= 0.3.0",
+          "amd-torchvision-device-gfx1010 == 0.29.2+rocm10.2.0; extra == \"device-gfx1010\"",
+          "amd-torchvision-device-gfx1011 == 0.29.2+rocm10.2.0; extra == \"device-gfx1011\"",
+          "amd-torchvision-device-gfx1012 == 0.29.2+rocm10.2.0; extra == \"device-gfx1012\"",
+          "amd-torchvision-device-gfx1030 == 0.29.2+rocm10.2.0; extra == \"device-gfx1030\"",
+          "amd-torchvision-device-gfx1031 == 0.29.2+rocm10.2.0; extra == \"device-gfx1031\"",
+          "amd-torchvision-device-gfx1032 == 0.29.2+rocm10.2.0; extra == \"device-gfx1032\"",
+          "amd-torchvision-device-gfx1033 == 0.29.2+rocm10.2.0; extra == \"device-gfx1033\"",
+          "amd-torchvision-device-gfx1034 == 0.29.2+rocm10.2.0; extra == \"device-gfx1034\"",
+          "amd-torchvision-device-gfx1035 == 0.29.2+rocm10.2.0; extra == \"device-gfx1035\"",
+          "amd-torchvision-device-gfx1036 == 0.29.2+rocm10.2.0; extra == \"device-gfx1036\"",
+          "amd-torchvision-device-gfx1100 == 0.29.2+rocm10.2.0; extra == \"device-gfx1100\"",
+          "amd-torchvision-device-gfx1101 == 0.29.2+rocm10.2.0; extra == \"device-gfx1101\"",
+          "amd-torchvision-device-gfx1102 == 0.29.2+rocm10.2.0; extra == \"device-gfx1102\"",
+          "amd-torchvision-device-gfx1103 == 0.29.2+rocm10.2.0; extra == \"device-gfx1103\"",
+          "amd-torchvision-device-gfx1150 == 0.29.2+rocm10.2.0; extra == \"device-gfx1150\"",
+          "amd-torchvision-device-gfx1151 == 0.29.2+rocm10.2.0; extra == \"device-gfx1151\"",
+          "amd-torchvision-device-gfx1152 == 0.29.2+rocm10.2.0; extra == \"device-gfx1152\"",
+          "amd-torchvision-device-gfx1153 == 0.29.2+rocm10.2.0; extra == \"device-gfx1153\"",
+          "amd-torchvision-device-gfx1200 == 0.29.2+rocm10.2.0; extra == \"device-gfx1200\"",
+          "amd-torchvision-device-gfx1201 == 0.29.2+rocm10.2.0; extra == \"device-gfx1201\"",
+          "amd-torchvision-device-gfx908 == 0.29.2+rocm10.2.0; extra == \"device-gfx908\"",
+          "amd-torchvision-device-gfx90a == 0.29.2+rocm10.2.0; extra == \"device-gfx90a\"",
+          "amd-torchvision-device-gfx1010 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1011 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1012 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1030 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1031 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1032 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1033 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1034 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1035 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1036 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1100 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1101 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1102 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1103 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1150 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1151 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1152 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1153 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1200 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx1201 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx908 == 0.29.2+rocm10.2.0; extra == \"device-all\"",
+          "amd-torchvision-device-gfx90a == 0.29.2+rocm10.2.0; extra == \"device-all\""
+        ]
+      }
+    },
+    {
+      "name": "amd-torch-device-gfx1201",
+      "version": "2.15.0+rocm10.2.0",
+      "wheel_filename": "amd_torch_device_gfx1201-2.15.0+rocm10.2.0-cp312-cp312-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torch-device-gfx1201/amd_torch_device_gfx1201-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+      "sha256": "b2e4df25361d41072e402bf4b0fa3f1d2ee46d983d0c3f15b08918ff6a972aee",
+      "size_bytes": 50746300,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\amd_torch_device_gfx1201-2.15.0+rocm10.2.0-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torch-device-gfx1201/amd_torch_device_gfx1201-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torch-device-gfx1201/amd_torch_device_gfx1201-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+        "sha256": "b2e4df25361d41072e402bf4b0fa3f1d2ee46d983d0c3f15b08918ff6a972aee",
+        "bytes": 50746300,
+        "retrieved_utc": "2026-11-27T11:16:21.334835+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\amd-torch-device-gfx1201.METADATA",
+        "sha256": "f5911c8ba7b98efdda920944ecb8829ad1ec33d2eea07d53deb78d32e16c3eba",
+        "requires_dist": [
+          "torch == 2.15.0+rocm10.2.0",
+          "rocm-sdk-device-gfx1201 ~= 10.2.0"
+        ]
+      }
+    },
+    {
+      "name": "amd-torchvision-device-gfx1201",
+      "version": "0.29.2+rocm10.2.0",
+      "wheel_filename": "amd_torchvision_device_gfx1201-0.29.2+rocm10.2.0-py3-none-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torchvision-device-gfx1201/amd_torchvision_device_gfx1201-0.29.2%2Brocm10.2.0-py3-none-win_amd64.whl",
+      "sha256": "e351bce951f979066ab8b173f951c09ddd115e5392e1660563bca845f4014d2a",
+      "size_bytes": 129969,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\amd_torchvision_device_gfx1201-0.29.2+rocm10.2.0-py3-none-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torchvision-device-gfx1201/amd_torchvision_device_gfx1201-0.29.2%2Brocm10.2.0-py3-none-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torchvision-device-gfx1201/amd_torchvision_device_gfx1201-0.29.2%2Brocm10.2.0-py3-none-win_amd64.whl",
+        "sha256": "e351bce951f979066ab8b173f951c09ddd115e5392e1660563bca845f4014d2a",
+        "bytes": 129969,
+        "retrieved_utc": "2026-11-27T11:16:22.862798+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\amd-torchvision-device-gfx1201.METADATA",
+        "sha256": "c40f1c21940201f8a408fb5059c609da3191afd8bd62ff1681239dce59ba42f1",
+        "requires_dist": [
+          "torchvision == 0.29.2+rocm10.2.0",
+          "rocm-sdk-device-gfx1201 ~= 10.2.0"
+        ]
+      }
+    },
+    {
+      "name": "rocm-sdk-device-gfx1201",
+      "version": "10.2.0",
+      "wheel_filename": "rocm_sdk_device_gfx1201-10.2.0-py3-none-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1201/rocm_sdk_device_gfx1201-10.2.0-py3-none-win_amd64.whl",
+      "sha256": "1a002f3552287c49886f57afc8868db34603cd7189fd3431256dc7c724e57577",
+      "size_bytes": 322351969,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\rocm_sdk_device_gfx1201-10.2.0-py3-none-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1201/rocm_sdk_device_gfx1201-10.2.0-py3-none-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1201/rocm_sdk_device_gfx1201-10.2.0-py3-none-win_amd64.whl",
+        "sha256": "1a002f3552287c49886f57afc8868db34603cd7189fd3431256dc7c724e57577",
+        "bytes": 322351969,
+        "retrieved_utc": "2026-11-27T11:17:06.978630+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\rocm-sdk-device-gfx1201.METADATA",
+        "sha256": "02c0d0601ad3c2563e0fe6e377f8678c15be7cc9a5bf409b1b282af81240bdc8",
+        "requires_dist": [
+          "rocm-sdk-libraries==10.2.0"
+        ]
+      }
+    },
+    {
+      "name": "rocm-sdk-core",
+      "version": "10.2.0",
+      "wheel_filename": "rocm_sdk_core-10.2.0-py3-none-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-core/rocm_sdk_core-10.2.0-py3-none-win_amd64.whl",
+      "sha256": "29bee175603f9fee6824027adf227a994be77e34d398f1700a817cbd17aa722f",
+      "size_bytes": 829862637,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\rocm_sdk_core-10.2.0-py3-none-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-core/rocm_sdk_core-10.2.0-py3-none-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-core/rocm_sdk_core-10.2.0-py3-none-win_amd64.whl",
+        "sha256": "29bee175603f9fee6824027adf227a994be77e34d398f1700a817cbd17aa722f",
+        "bytes": 829862637,
+        "retrieved_utc": "2026-11-27T11:19:04.821340+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\rocm-sdk-core.METADATA",
+        "sha256": "bf63dbe5a0edcac9b9c8ddd456b89e9d4d7097cb59c51fe4f459738da1474ee7",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "amd-torch-device-gfx12-0",
+      "version": "2.15.0+rocm10.2.0",
+      "wheel_filename": "amd_torch_device_gfx12_0-2.15.0+rocm10.2.0-cp312-cp312-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torch-device-gfx12-0/amd_torch_device_gfx12_0-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+      "sha256": "9c30fcc00dfc98a59fe332bcf8be049cb5220e28064ec38a3a0d34b0c2e4b7d6",
+      "size_bytes": 171974545,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\amd_torch_device_gfx12_0-2.15.0+rocm10.2.0-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torch-device-gfx12-0/amd_torch_device_gfx12_0-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/pytorch/whl-next/amd-torch-device-gfx12-0/amd_torch_device_gfx12_0-2.15.0%2Brocm10.2.0-cp312-cp312-win_amd64.whl",
+        "sha256": "9c30fcc00dfc98a59fe332bcf8be049cb5220e28064ec38a3a0d34b0c2e4b7d6",
+        "bytes": 171974545,
+        "retrieved_utc": "2026-11-27T11:19:31.204500+00:00",
+        "preexisting_expected_hash_available": false,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\amd-torch-device-gfx12-0.METADATA",
+        "sha256": "38dce87db75b0e307bd8f6e375a815c654fa1bfbf407b4fa143bc302aa8197fc",
+        "requires_dist": [
+          "torch == 2.15.0+rocm10.2.0"
+        ]
+      }
+    },
+    {
+      "name": "rocm-sdk-libraries",
+      "version": "10.2.0",
+      "wheel_filename": "rocm_sdk_libraries-10.2.0-py3-none-win_amd64.whl",
+      "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-libraries/rocm_sdk_libraries-10.2.0-py3-none-win_amd64.whl",
+      "sha256": "68371e193500750f3b6b5f441097457c15204dc6edccd6dc808e8aa40c9d0ca6",
+      "size_bytes": 124764403,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\rocm_sdk_libraries-10.2.0-py3-none-win_amd64.whl",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-libraries/rocm_sdk_libraries-10.2.0-py3-none-win_amd64.whl",
+        "final_url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-libraries/rocm_sdk_libraries-10.2.0-py3-none-win_amd64.whl",
+        "sha256": "68371e193500750f3b6b5f441097457c15204dc6edccd6dc808e8aa40c9d0ca6",
+        "bytes": 124764403,
+        "retrieved_utc": "2026-11-27T11:19:50.533595+00:00",
+        "preexisting_expected_hash_available": true,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\rocm-sdk-libraries.METADATA",
+        "sha256": "f453cb84318ab42041916cc9024b8ec0f31c353d1ae845e3bad8dccb0e441606",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "rocm",
+      "version": "10.2.0",
+      "wheel_filename": "rocm-10.2.0.tar.gz",
+      "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm/rocm-10.2.0.tar.gz",
+      "sha256": "1ed367cf6fcaeb183ac2cb930605320c6486888881b7d523c998f521f328f027",
+      "size_bytes": 29416,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\rocm-10.2.0.tar.gz",
+      "acquisition_method": "HTTPS_DOWNLOADED_HASHED",
+      "acquisition_origin": {
+        "url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm/rocm-10.2.0.tar.gz",
+        "final_url": "https://stable.repo.amd.com/rocm/core/whl-next/rocm/rocm-10.2.0.tar.gz",
+        "sha256": "1ed367cf6fcaeb183ac2cb930605320c6486888881b7d523c998f521f328f027",
+        "bytes": 29416,
+        "retrieved_utc": "2026-11-27T11:19:51.699521+00:00",
+        "preexisting_expected_hash_available": true,
+        "hash_claim": "Exact downloaded bytes; no additional publisher-signature assertion"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\rocm.METADATA",
+        "sha256": "c7368009e595811076238fcba2f173c1471d5be14888b1b2bc6986c2cf9fce1a",
+        "requires_dist": [
+          "rocm-sdk-core==10.2.0",
+          "rocm-sdk-libraries==10.2.0; extra == \"libraries\"",
+          "rocm-sdk-device-gfx1010==10.2.0; extra == \"device\"",
+          "rocm-sdk-devel==10.2.0; extra == \"devel\"",
+          "rocm-profiler==10.2.0; extra == \"profiler\"",
+          "rocm-sdk-device-gfx1010==10.2.0; extra == \"device-gfx1010\"",
+          "rocm-sdk-device-gfx1011==10.2.0; extra == \"device-gfx1011\"",
+          "rocm-sdk-device-gfx1012==10.2.0; extra == \"device-gfx1012\"",
+          "rocm-sdk-device-gfx1030==10.2.0; extra == \"device-gfx1030\"",
+          "rocm-sdk-device-gfx1031==10.2.0; extra == \"device-gfx1031\"",
+          "rocm-sdk-device-gfx1032==10.2.0; extra == \"device-gfx1032\"",
+          "rocm-sdk-device-gfx1033==10.2.0; extra == \"device-gfx1033\"",
+          "rocm-sdk-device-gfx1034==10.2.0; extra == \"device-gfx1034\"",
+          "rocm-sdk-device-gfx1035==10.2.0; extra == \"device-gfx1035\"",
+          "rocm-sdk-device-gfx1036==10.2.0; extra == \"device-gfx1036\"",
+          "rocm-sdk-device-gfx1100==10.2.0; extra == \"device-gfx1100\"",
+          "rocm-sdk-device-gfx1101==10.2.0; extra == \"device-gfx1101\"",
+          "rocm-sdk-device-gfx1102==10.2.0; extra == \"device-gfx1102\"",
+          "rocm-sdk-device-gfx1103==10.2.0; extra == \"device-gfx1103\"",
+          "rocm-sdk-device-gfx1150==10.2.0; extra == \"device-gfx1150\"",
+          "rocm-sdk-device-gfx1151==10.2.0; extra == \"device-gfx1151\"",
+          "rocm-sdk-device-gfx1152==10.2.0; extra == \"device-gfx1152\"",
+          "rocm-sdk-device-gfx1153==10.2.0; extra == \"device-gfx1153\"",
+          "rocm-sdk-device-gfx1200==10.2.0; extra == \"device-gfx1200\"",
+          "rocm-sdk-device-gfx1201==10.2.0; extra == \"device-gfx1201\"",
+          "rocm-sdk-device-gfx1250==10.2.0; sys_platform == \"linux\" and extra == \"device-gfx1250\"",
+          "rocm-sdk-device-gfx908==10.2.0; extra == \"device-gfx908\"",
+          "rocm-sdk-device-gfx90a==10.2.0; extra == \"device-gfx90a\"",
+          "rocm-sdk-device-gfx942==10.2.0; sys_platform == \"linux\" and extra == \"device-gfx942\"",
+          "rocm-sdk-device-gfx950==10.2.0; sys_platform == \"linux\" and extra == \"device-gfx950\"",
+          "rocm-sdk-device-gfx1010==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1011==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1012==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1030==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1031==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1032==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1033==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1034==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1035==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1036==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1100==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1101==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1102==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1103==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1150==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1151==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1152==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1153==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1200==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1201==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx1250==10.2.0; sys_platform == \"linux\" and extra == \"device-all\"",
+          "rocm-sdk-device-gfx908==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx90a==10.2.0; extra == \"device-all\"",
+          "rocm-sdk-device-gfx942==10.2.0; sys_platform == \"linux\" and extra == \"device-all\"",
+          "rocm-sdk-device-gfx950==10.2.0; sys_platform == \"linux\" and extra == \"device-all\""
+        ]
+      }
+    },
+    {
+      "name": "ultralytics",
+      "version": "8.4.214",
+      "wheel_filename": "ultralytics-8.4.214-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/8b/3e/98c04feb308871f84af81b77a82cc3e471d129f55e98396e92713a80e798/ultralytics-8.4.214-py3-none-any.whl",
+      "sha256": "d3288d08f903a3ad848f5a66142210b27bbfbfd1ab35eab45bebed0503815037",
+      "size_bytes": 1467030,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\ultralytics-8.4.214-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\ultralytics-8.4.214-py3-none-any.whl",
+        "sha256": "d3288d08f903a3ad848f5a66142210b27bbfbfd1ab35eab45bebed0503815037"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\ultralytics.METADATA",
+        "sha256": "4eb8e4942f389e2e3326a7d80cf396735f8750809d370d54184ca003b577e47b",
+        "requires_dist": [
+          "numpy>=1.23.0; platform_system != \"Darwin\"",
+          "numpy!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.0,!=2.3.1,!=2.3.2,!=2.3.3,!=2.3.4,>=1.23.0; platform_system == \"Darwin\"",
+          "matplotlib>=3.3.0",
+          "opencv-python!=4.13.0.90,>=4.7.0",
+          "pillow>=7.1.2",
+          "requests>=2.23.0",
+          "torch>=1.8.0",
+          "torch!=2.4.0,>=1.8.0; sys_platform == \"win32\"",
+          "torchvision>=0.9.0",
+          "psutil>=5.8.0",
+          "polars>=0.20.0",
+          "nvidia-ml-py>=12.0.0",
+          "ultralytics-thop>=2.2.4",
+          "ultralytics-platform>=0.1.102; python_version >= \"3.11\"",
+          "ipython; extra == \"dev\"",
+          "pytest; extra == \"dev\"",
+          "pytest-cov; extra == \"dev\"",
+          "pytest-xdist>=3.0.0; extra == \"dev\"",
+          "coverage[toml]; extra == \"dev\"",
+          "zensical>=0.0.58; python_version >= \"3.10\" and extra == \"dev\"",
+          "minijinja>=2.0.0; extra == \"dev\"",
+          "onnx>=1.12.0; platform_system != \"Darwin\" and extra == \"export-base\"",
+          "onnx<1.18.0,>=1.12.0; (platform_system == \"Darwin\" and python_version < \"3.13\") and extra == \"export-base\"",
+          "onnx>=1.20.0; (platform_system == \"Darwin\" and python_version >= \"3.13\") and extra == \"export-base\"",
+          "onnxslim>=0.1.82; extra == \"export-base\"",
+          "onnxruntime<1.20.0; (python_version < \"3.11\" and (platform_machine != \"aarch64\" or platform_system != \"Linux\")) and extra == \"export-base\"",
+          "onnxruntime>=1.20.0; python_version >= \"3.11\" and extra == \"export-base\"",
+          "nncf>=2.14.0; python_version >= \"3.9\" and extra == \"export-openvino\"",
+          "openvino>=2024.0.0; extra == \"export-openvino\"",
+          "packaging>=26.0; (platform_machine == \"aarch64\" and platform_system == \"Linux\" and python_version >= \"3.9\") and extra == \"export-openvino\"",
+          "numpy<2; python_version < \"3.13\" and extra == \"export-legacy-torch\"",
+          "setuptools<81.0.0; python_version >= \"3.9\" and extra == \"export-legacy-torch\"",
+          "nncf<3.0.0; python_version >= \"3.9\" and extra == \"export-legacy-torch\"",
+          "numpy<2.0.0; python_version < \"3.13\" and extra == \"export-tensorflow\"",
+          "tensorflow<=2.19.0,>=2.0.0; python_version < \"3.13\" and extra == \"export-tensorflow\"",
+          "tensorflow>2.19.0; python_version >= \"3.13\" and extra == \"export-tensorflow\"",
+          "ydf<0.13.0; (platform_machine != \"aarch64\" and python_version <= \"3.12\") and extra == \"export-tensorflow\"",
+          "googleapis-common-protos<1.74.0; python_version <= \"3.12\" and extra == \"export-tensorflow\"",
+          "tensorstore>=0.1.63; (platform_machine == \"aarch64\" and python_version >= \"3.9\") and extra == \"export-tensorflow\"",
+          "h5py!=3.11.0; platform_machine == \"aarch64\" and extra == \"export-tensorflow\"",
+          "coreai-torch>=0.4.3; (((platform_system == \"Darwin\" and platform_machine == \"arm64\") or (platform_system == \"Linux\" and platform_machine == \"x86_64\")) and python_version >= \"3.11\" and python_version < \"3.15\") and extra == \"export-coreai\"",
+          "numpy<=2.3.5; (platform_system != \"Windows\" and python_version <= \"3.13\") and extra == \"export-coreml\"",
+          "coremltools>=9.0; (platform_system != \"Windows\" and python_version <= \"3.13\") and extra == \"export-coreml\"",
+          "scikit-learn>=1.3.2; (platform_system != \"Windows\" and python_version <= \"3.13\") and extra == \"export-coreml\"",
+          "executorch; extra == \"export-executorch\"",
+          "numpy<=2.3.5; extra == \"export-executorch\"",
+          "dx_com>=2.5.0; extra == \"export-deepx\"",
+          "numpy<2; python_version < \"3.13\" and extra == \"export-deepx\"",
+          "amd-quark<0.14.0,>=0.13.0; (platform_system == \"Linux\" and python_version >= \"3.11\" and python_version < \"3.14\") and extra == \"export-xilinx\"",
+          "litert-torch>=0.10.0; (((platform_system == \"Linux\" and platform_machine == \"x86_64\") or platform_system == \"Darwin\") and python_version >= \"3.10\") and extra == \"export-litert\"",
+          "ai-edge-litert>=2.3.0; (((platform_system == \"Linux\" and platform_machine == \"x86_64\") or platform_system == \"Darwin\") and python_version >= \"3.10\") and extra == \"export-litert\"",
+          "ai-edge-quantizer>=0.10.0; (((platform_system == \"Linux\" and platform_machine == \"x86_64\") or platform_system == \"Darwin\") and python_version >= \"3.10\") and extra == \"export-litert\"",
+          "typer<0.29.0; (((platform_system == \"Linux\" and platform_machine == \"x86_64\") or platform_system == \"Darwin\") and python_version >= \"3.14\") and extra == \"export-litert\"",
+          "ultralytics[export-base]; extra == \"export\"",
+          "ultralytics[export-openvino]; extra == \"export\"",
+          "ultralytics[export-tensorflow]; extra == \"export\"",
+          "ultralytics[export-coreml]; extra == \"export\"",
+          "ultralytics[export-litert]; extra == \"export\"",
+          "torch<2.15.0,>=2.12.0; (platform_system == \"Linux\" and platform_machine == \"aarch64\" and python_version == \"3.11\") and extra == \"export\"",
+          "shapely>=2.0.0; extra == \"solutions\"",
+          "lap>=0.5.12; extra == \"solutions\"",
+          "streamlit>=1.51.0; python_version >= \"3.10\" and extra == \"solutions\"",
+          "streamlit<1.51.0,>=1.29.0; (python_version < \"3.10\" and (platform_machine != \"aarch64\" or platform_system != \"Linux\")) and extra == \"solutions\"",
+          "flask>=3.0.1; extra == \"solutions\"",
+          "openai>=2.0.0; extra == \"llm\"",
+          "wandb; extra == \"logging\"",
+          "tensorboard; extra == \"logging\"",
+          "mlflow; extra == \"logging\"",
+          "ipython; extra == \"extra\"",
+          "albumentations>=1.4.6; extra == \"extra\"",
+          "faster-coco-eval>=1.6.7; extra == \"extra\"",
+          "types-pillow; extra == \"typing\"",
+          "types-psutil; extra == \"typing\"",
+          "types-requests; extra == \"typing\"",
+          "types-shapely; extra == \"typing\""
+        ]
+      }
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "wheel_filename": "fsspec-2026.9.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "size_bytes": 221738,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\fsspec-2026.9.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\fsspec-2026.9.0-py3-none-any.whl",
+        "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\fsspec.METADATA",
+        "sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c",
+        "requires_dist": [
+          "adlfs; extra == 'abfs'",
+          "adlfs; extra == 'adl'",
+          "pyarrow>=1; extra == 'arrow'",
+          "dask; extra == 'dask'",
+          "distributed; extra == 'dask'",
+          "pre-commit; extra == 'dev'",
+          "ruff>=0.5; extra == 'dev'",
+          "numpydoc; extra == 'doc'",
+          "sphinx; extra == 'doc'",
+          "sphinx-design; extra == 'doc'",
+          "sphinx-rtd-theme; extra == 'doc'",
+          "yarl; extra == 'doc'",
+          "dropbox; extra == 'dropbox'",
+          "dropboxdrivefs; extra == 'dropbox'",
+          "requests; extra == 'dropbox'",
+          "adlfs; extra == 'full'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'full'",
+          "dask; extra == 'full'",
+          "distributed; extra == 'full'",
+          "dropbox; extra == 'full'",
+          "dropboxdrivefs; extra == 'full'",
+          "fusepy; extra == 'full'",
+          "gcsfs>=2026.4.0; extra == 'full'",
+          "libarchive-c; extra == 'full'",
+          "ocifs; extra == 'full'",
+          "panel; extra == 'full'",
+          "paramiko; extra == 'full'",
+          "pyarrow>=1; extra == 'full'",
+          "pygit2; extra == 'full'",
+          "requests; extra == 'full'",
+          "s3fs>=2026.6.0; extra == 'full'",
+          "smbprotocol; extra == 'full'",
+          "tqdm; extra == 'full'",
+          "fusepy; extra == 'fuse'",
+          "gcsfs>=2026.4.0; extra == 'gcs'",
+          "pygit2; extra == 'git'",
+          "requests; extra == 'github'",
+          "gcsfs>=2026.4.0; extra == 'gs'",
+          "panel; extra == 'gui'",
+          "pyarrow>=1; extra == 'hdfs'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'http'",
+          "libarchive-c; extra == 'libarchive'",
+          "ocifs; extra == 'oci'",
+          "s3fs>=2026.6.0; extra == 's3'",
+          "paramiko; extra == 'sftp'",
+          "smbprotocol; extra == 'smb'",
+          "paramiko; extra == 'ssh'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'test'",
+          "numpy; extra == 'test'",
+          "pytest; extra == 'test'",
+          "pytest-asyncio!=0.22.0; extra == 'test'",
+          "pytest-benchmark; extra == 'test'",
+          "pytest-cov; extra == 'test'",
+          "pytest-mock; extra == 'test'",
+          "pytest-recording; extra == 'test'",
+          "pytest-rerunfailures; extra == 'test'",
+          "requests; extra == 'test'",
+          "aiobotocore<3.0.0,>=2.5.4; extra == 'test-downstream'",
+          "dask[dataframe,test]; extra == 'test-downstream'",
+          "moto[server]<5,>4; extra == 'test-downstream'",
+          "pytest-timeout; extra == 'test-downstream'",
+          "xarray; extra == 'test-downstream'",
+          "zarr; extra == 'test-downstream'",
+          "adlfs; extra == 'test-full'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'test-full'",
+          "backports-zstd; (python_version < '3.14') and extra == 'test-full'",
+          "cloudpickle; extra == 'test-full'",
+          "dask; extra == 'test-full'",
+          "distributed; extra == 'test-full'",
+          "dropbox; extra == 'test-full'",
+          "dropboxdrivefs; extra == 'test-full'",
+          "fastparquet; extra == 'test-full'",
+          "fusepy; extra == 'test-full'",
+          "gcsfs>=2026.4.0; extra == 'test-full'",
+          "jinja2; extra == 'test-full'",
+          "kerchunk; extra == 'test-full'",
+          "libarchive-c; extra == 'test-full'",
+          "lz4; extra == 'test-full'",
+          "notebook; extra == 'test-full'",
+          "numpy; extra == 'test-full'",
+          "ocifs; extra == 'test-full'",
+          "pandas<3.0.0; extra == 'test-full'",
+          "panel; extra == 'test-full'",
+          "paramiko; extra == 'test-full'",
+          "pyarrow>=1; extra == 'test-full'",
+          "pyftpdlib; extra == 'test-full'",
+          "pygit2; extra == 'test-full'",
+          "pytest; extra == 'test-full'",
+          "pytest-asyncio!=0.22.0; extra == 'test-full'",
+          "pytest-benchmark; extra == 'test-full'",
+          "pytest-cov; extra == 'test-full'",
+          "pytest-mock; extra == 'test-full'",
+          "pytest-recording; extra == 'test-full'",
+          "pytest-rerunfailures; extra == 'test-full'",
+          "python-snappy; extra == 'test-full'",
+          "requests; extra == 'test-full'",
+          "s3fs>=2026.6.0; extra == 'test-full'",
+          "smbprotocol; extra == 'test-full'",
+          "tqdm; extra == 'test-full'",
+          "urllib3; extra == 'test-full'",
+          "zarr<3.2.0; extra == 'test-full'",
+          "zstandard; (python_version < '3.14') and extra == 'test-full'",
+          "tqdm; extra == 'tqdm'"
+        ]
+      }
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "wheel_filename": "matplotlib-3.11.2-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl",
+      "sha256": "c5c1c68ee401fc98271263410f0e5ce88285abacf7627132914e8adf3d70ff43",
+      "size_bytes": 9349409,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\matplotlib-3.11.2-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\matplotlib-3.11.2-cp312-cp312-win_amd64.whl",
+        "sha256": "c5c1c68ee401fc98271263410f0e5ce88285abacf7627132914e8adf3d70ff43"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\matplotlib.METADATA",
+        "sha256": "e5f532226d1025af2dd15ff951df27391f66d46403b8244ea61e6b8eb3e4d806",
+        "requires_dist": [
+          "contourpy>=1.0.1",
+          "cycler>=0.10",
+          "fonttools>=4.28.2",
+          "kiwisolver>=1.3.1",
+          "numpy>=1.25",
+          "packaging>=20.0",
+          "pillow>=9",
+          "pyparsing>=3",
+          "python-dateutil>=2.7"
+        ]
+      }
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "wheel_filename": "contourpy-1.4.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/50/a9/dab08786bb4d77ef9a046b3c1be923be4e73c5d07d91f5a54e8ea9b09e41/contourpy-1.4.0-cp312-cp312-win_amd64.whl",
+      "sha256": "6e697d94e69f499ff6bebb899cae97a58d5d14f0e1fe9568b43a0248d2f9af8c",
+      "size_bytes": 234083,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\contourpy-1.4.0-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\contourpy-1.4.0-cp312-cp312-win_amd64.whl",
+        "sha256": "6e697d94e69f499ff6bebb899cae97a58d5d14f0e1fe9568b43a0248d2f9af8c"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\contourpy.METADATA",
+        "sha256": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f",
+        "requires_dist": [
+          "numpy>=2.0",
+          "myst-parser; extra == \"docs\"",
+          "sphinx; extra == \"docs\"",
+          "sphinx-book-theme; extra == \"docs\"",
+          "sphinx-copybutton; extra == \"docs\"",
+          "bokeh; extra == \"bokeh\"",
+          "selenium; extra == \"bokeh\"",
+          "contourpy[bokeh,docs]; extra == \"mypy\"",
+          "bokeh; extra == \"mypy\"",
+          "docutils-stubs; extra == \"mypy\"",
+          "mypy==2.1.0; extra == \"mypy\"",
+          "types-Pillow; extra == \"mypy\"",
+          "contourpy[test-no-images]; extra == \"test\"",
+          "matplotlib; extra == \"test\"",
+          "pre-commit; extra == \"test\"",
+          "Pillow; extra == \"test\"",
+          "pytest; extra == \"test-no-images\"",
+          "pytest-cov; extra == \"test-no-images\"",
+          "pytest-rerunfailures<16; extra == \"test-no-images\"",
+          "pytest-xdist; extra == \"test-no-images\"",
+          "wurlitzer; extra == \"test-no-images\""
+        ]
+      }
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "wheel_filename": "cycler-0.12.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl",
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "size_bytes": 8321,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\cycler-0.12.1-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\cycler-0.12.1-py3-none-any.whl",
+        "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\cycler.METADATA",
+        "sha256": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36",
+        "requires_dist": [
+          "ipython ; extra == 'docs'",
+          "matplotlib ; extra == 'docs'",
+          "numpydoc ; extra == 'docs'",
+          "sphinx ; extra == 'docs'",
+          "pytest ; extra == 'tests'",
+          "pytest-cov ; extra == 'tests'",
+          "pytest-xdist ; extra == 'tests'"
+        ]
+      }
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "wheel_filename": "fonttools-4.69.1-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/37/a4/c64ac8a6259a43b00e1690898d25df897cc6ccdd61b3336c49048ed7e5bc/fonttools-4.69.1-cp312-cp312-win_amd64.whl",
+      "sha256": "fc373eed76df520e33cdc37709f0e86c2b519a54faa0e84e7d9f772ce88d063a",
+      "size_bytes": 2969315,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\fonttools-4.69.1-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\fonttools-4.69.1-cp312-cp312-win_amd64.whl",
+        "sha256": "fc373eed76df520e33cdc37709f0e86c2b519a54faa0e84e7d9f772ce88d063a"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\fonttools.METADATA",
+        "sha256": "081e151d6ab2a7b832bc29590d4515142b9dc54aa5314f63aa7a14c6e81ad3dd",
+        "requires_dist": [
+          "scipy; platform_python_implementation != \"PyPy\" and extra == \"avar\"",
+          "contourpy; extra == \"avar\"",
+          "lxml>=4.0; extra == \"lxml\"",
+          "brotli>=1.2.1; platform_python_implementation == \"CPython\" and extra == \"woff\"",
+          "brotlicffi>=1.2.1.0; platform_python_implementation != \"CPython\" and extra == \"woff\"",
+          "zopfli>=0.1.4; extra == \"woff\"",
+          "unicodedata2>=18.0.0; python_version <= \"3.15\" and extra == \"unicode\"",
+          "lz4>=1.7.4.2; extra == \"graphite\"",
+          "scipy; platform_python_implementation != \"PyPy\" and extra == \"interpolatable\"",
+          "munkres; platform_python_implementation == \"PyPy\" and extra == \"interpolatable\"",
+          "pycairo; extra == \"interpolatable\"",
+          "matplotlib; extra == \"plot\"",
+          "sympy; extra == \"symfont\"",
+          "xattr; sys_platform == \"darwin\" and extra == \"type1\"",
+          "skia-pathops>=0.5.0; extra == \"pathops\"",
+          "uharfbuzz>=0.45.0; extra == \"repacker\"",
+          "scipy; platform_python_implementation != \"PyPy\" and extra == \"all\"",
+          "contourpy; extra == \"all\"",
+          "lxml>=4.0; extra == \"all\"",
+          "brotli>=1.2.1; platform_python_implementation == \"CPython\" and extra == \"all\"",
+          "brotlicffi>=1.2.1.0; platform_python_implementation != \"CPython\" and extra == \"all\"",
+          "zopfli>=0.1.4; extra == \"all\"",
+          "unicodedata2>=18.0.0; python_version <= \"3.15\" and extra == \"all\"",
+          "lz4>=1.7.4.2; extra == \"all\"",
+          "scipy; platform_python_implementation != \"PyPy\" and extra == \"all\"",
+          "munkres; platform_python_implementation == \"PyPy\" and extra == \"all\"",
+          "pycairo; extra == \"all\"",
+          "matplotlib; extra == \"all\"",
+          "sympy; extra == \"all\"",
+          "xattr; sys_platform == \"darwin\" and extra == \"all\"",
+          "skia-pathops>=0.5.0; extra == \"all\"",
+          "uharfbuzz>=0.45.0; extra == \"all\""
+        ]
+      }
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "wheel_filename": "kiwisolver-1.5.1-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/6e/7c/7b210498f9f92e1cd7855f260fa69ef056881087b199ee20c208f0e4189a/kiwisolver-1.5.1-cp312-cp312-win_amd64.whl",
+      "sha256": "06a6917674de9e0fe3f66f5430787f59a9f2ddb64af9b714eaec547e29ef5c19",
+      "size_bytes": 70748,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\kiwisolver-1.5.1-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\kiwisolver-1.5.1-cp312-cp312-win_amd64.whl",
+        "sha256": "06a6917674de9e0fe3f66f5430787f59a9f2ddb64af9b714eaec547e29ef5c19"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\kiwisolver.METADATA",
+        "sha256": "4e635948bf0b496e7e1bf6b8f7f577504670453459bd98e8dcfb0b919257d476",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "networkx",
+      "version": "3.7",
+      "wheel_filename": "networkx-3.7-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+      "size_bytes": 2142205,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\networkx-3.7-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\networkx-3.7-py3-none-any.whl",
+        "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\networkx.METADATA",
+        "sha256": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c",
+        "requires_dist": [
+          "asv>=0.6.5; extra == \"benchmarking\"",
+          "py-rattler<0.22,>=0.21; extra == \"benchmarking\"",
+          "virtualenv; extra == \"benchmarking\"",
+          "numpy>=2.2; extra == \"default\"",
+          "scipy>=1.15; extra == \"default\"",
+          "matplotlib>=3.10; extra == \"default\"",
+          "pandas>=2.3; extra == \"default\"",
+          "pre-commit>=4.1; extra == \"developer\"",
+          "mypy>=1.15; extra == \"developer\"",
+          "sphinx>=8.0; extra == \"doc\"",
+          "pydata-sphinx-theme>=0.16; extra == \"doc\"",
+          "sphinx-gallery>=0.18; extra == \"doc\"",
+          "numpydoc>=1.8.0; extra == \"doc\"",
+          "pillow>=10; extra == \"doc\"",
+          "texext>=0.6.7; extra == \"doc\"",
+          "myst-nb>=1.1; extra == \"doc\"",
+          "intersphinx-registry; extra == \"doc\"",
+          "osmnx>=2.0.0; extra == \"example\"",
+          "momepy>=0.7.2; extra == \"example\"",
+          "contextily>=1.6; extra == \"example\"",
+          "seaborn>=0.13; extra == \"example\"",
+          "cairocffi>=1.7; extra == \"example\"",
+          "igraph>=0.11; extra == \"example\"",
+          "scikit-learn>=1.6; extra == \"example\"",
+          "iplotx>=0.9.0; extra == \"example\"",
+          "hiveplotlib>=0.28; extra == \"example\"",
+          "lxml>=4.6; extra == \"extra\"",
+          "pygraphviz>=2.0; extra == \"extra\"",
+          "pydot>=3.0.1; extra == \"extra\"",
+          "sympy>=1.10; extra == \"extra\"",
+          "build>=0.10; extra == \"release\"",
+          "twine>=4.0; extra == \"release\"",
+          "wheel>=0.40; extra == \"release\"",
+          "changelist==0.5; extra == \"release\"",
+          "pytest>=7.2; extra == \"test\"",
+          "pytest-cov>=4.0; extra == \"test\"",
+          "pytest-xdist>=3.0; extra == \"test\"",
+          "pytest-mpl; extra == \"test-extras\"",
+          "pytest-randomly; extra == \"test-extras\""
+        ]
+      }
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "wheel_filename": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/71/b1ce51834c21020d189332979d38ba7350eb6cd7ca8c8ec424a663b0ca6f/numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "sha256": "919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30",
+      "size_bytes": 12580189,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\numpy-2.5.5-cp312-cp312-win_amd64.whl",
+        "sha256": "919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\numpy.METADATA",
+        "sha256": "b184c8d5951f32a8b8b080ff80744e0b80523783061402446a5dcaf52dc40bff",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "nvidia-ml-py",
+      "version": "13.615.71",
+      "wheel_filename": "nvidia_ml_py-13.615.71-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/53/a1/1681dfa1c904d4e3e72e51b55a0ff012d50b766843ef832d584abe2113c6/nvidia_ml_py-13.615.71-py3-none-any.whl",
+      "sha256": "959bf4adf6fe1308e4bd739e722236b0d1ec8392e2cefad33ff70c311380b9b6",
+      "size_bytes": 58132,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\nvidia_ml_py-13.615.71-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\nvidia_ml_py-13.615.71-py3-none-any.whl",
+        "sha256": "959bf4adf6fe1308e4bd739e722236b0d1ec8392e2cefad33ff70c311380b9b6"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\nvidia-ml-py.METADATA",
+        "sha256": "df52f2f04ac78c5259e776be3194ae3bfee274cadc0623576be6a699621ef6a8",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "opencv-python",
+      "version": "5.1.0.95",
+      "wheel_filename": "opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+      "sha256": "ab505983b1c1e21e89b5c43bf59cccc805b8aa7981f4385a17812efa63ceccb9",
+      "size_bytes": 47965460,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+        "sha256": "ab505983b1c1e21e89b5c43bf59cccc805b8aa7981f4385a17812efa63ceccb9"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\opencv-python.METADATA",
+        "sha256": "dee380ff9860022d080d20551e2d4dba225af6ec38fbe53c9037c85b1a57aa66",
+        "requires_dist": [
+          "numpy<2.0; python_version < \"3.9\"",
+          "numpy>=2; python_version >= \"3.9\""
+        ]
+      }
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "wheel_filename": "packaging-26.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "size_bytes": 140049,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\packaging-26.4-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\packaging-26.4-py3-none-any.whl",
+        "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\packaging.METADATA",
+        "sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "wheel_filename": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+      "size_bytes": 7272166,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\pillow-13.0.0-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\pillow-13.0.0-cp312-cp312-win_amd64.whl",
+        "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\pillow.METADATA",
+        "sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5",
+        "requires_dist": [
+          "furo; extra == \"docs\"",
+          "olefile; extra == \"docs\"",
+          "sphinx>=8.2; extra == \"docs\"",
+          "sphinx-autobuild; extra == \"docs\"",
+          "sphinx-copybutton; extra == \"docs\"",
+          "sphinx-inline-tabs; extra == \"docs\"",
+          "sphinxext-opengraph; extra == \"docs\"",
+          "olefile; extra == \"fpx\"",
+          "olefile; extra == \"mic\"",
+          "arro3-compute; extra == \"test-arrow\"",
+          "arro3-core; extra == \"test-arrow\"",
+          "nanoarrow; extra == \"test-arrow\"",
+          "pyarrow; extra == \"test-arrow\"",
+          "coverage>=7.4.2; extra == \"tests\"",
+          "defusedxml; extra == \"tests\"",
+          "markdown2; extra == \"tests\"",
+          "olefile; extra == \"tests\"",
+          "packaging; extra == \"tests\"",
+          "psutil; (sys_platform == \"linux\" or sys_platform == \"darwin\") and extra == \"tests\"",
+          "pytest; extra == \"tests\"",
+          "pytest-cov; extra == \"tests\"",
+          "pytest-timeout; extra == \"tests\"",
+          "pytest-xdist; extra == \"tests\"",
+          "setuptools; extra == \"tests\"",
+          "trove-classifiers>=2024.10.12; extra == \"tests\"",
+          "defusedxml; extra == \"xmp\""
+        ]
+      }
+    },
+    {
+      "name": "polars",
+      "version": "2.2.0",
+      "wheel_filename": "polars-2.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/03/bd/f7e92f928be51649fb5ab5b230a5a1ff86c43402836b8989d16c6491fe75/polars-2.2.0-py3-none-any.whl",
+      "sha256": "892770de126ceb0233e7dee9084c69bd49dd3c8939f90c4a53eb7b5dc735d60f",
+      "size_bytes": 1031193,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\polars-2.2.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\polars-2.2.0-py3-none-any.whl",
+        "sha256": "892770de126ceb0233e7dee9084c69bd49dd3c8939f90c4a53eb7b5dc735d60f"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\polars.METADATA",
+        "sha256": "5f6eb9d048160523d8e90feecc17be9bb4f9a004c509c6d54deae27a4ebd4c35",
+        "requires_dist": [
+          "polars-runtime-32==2.2.0",
+          "polars-runtime-64==2.2.0; extra == \"rt64\"",
+          "polars-runtime-compat==2.2.0; extra == \"rtcompat\"",
+          "polars_cloud>=0.13.0; extra == \"polars-cloud\"",
+          "polars_nanook>=0.13.0; extra == \"polars-nanook\"",
+          "numpy>=1.16.0; extra == \"numpy\"",
+          "pandas; extra == \"pandas\"",
+          "polars[pyarrow]; extra == \"pandas\"",
+          "pyarrow>=7.0.0; extra == \"pyarrow\"",
+          "pydantic; extra == \"pydantic\"",
+          "fastexcel>=0.9; extra == \"calamine\"",
+          "openpyxl>=3.0.0; extra == \"openpyxl\"",
+          "xlsx2csv>=0.8.0; extra == \"xlsx2csv\"",
+          "xlsxwriter; extra == \"xlsxwriter\"",
+          "polars[calamine,openpyxl,xlsx2csv,xlsxwriter]; extra == \"excel\"",
+          "adbc-driver-manager[dbapi]; extra == \"adbc\"",
+          "adbc-driver-sqlite[dbapi]; extra == \"adbc\"",
+          "connectorx>=0.3.2; extra == \"connectorx\"",
+          "sqlalchemy; extra == \"sqlalchemy\"",
+          "polars[pandas]; extra == \"sqlalchemy\"",
+          "polars[adbc,connectorx,sqlalchemy]; extra == \"database\"",
+          "connectorx>=0.4.6; extra == \"database\"",
+          "sqlalchemy>=2.0; extra == \"database\"",
+          "polars-database<1.0.0,>=0.1.2; extra == \"database\"",
+          "fsspec; extra == \"fsspec\"",
+          "deltalake!=1.5.*,>=1.2.0; extra == \"deltalake\"",
+          "pyiceberg>=0.12.0; extra == \"iceberg\"",
+          "polars-iceberg<1.0.0,>=0.1.1; extra == \"iceberg\"",
+          "gevent; extra == \"async\"",
+          "cloudpickle; extra == \"cloudpickle\"",
+          "matplotlib; extra == \"graph\"",
+          "altair>=5.4.0; extra == \"plot\"",
+          "great-tables>=0.8.0; extra == \"style\"",
+          "tzdata; platform_system == \"Windows\" and extra == \"timezone\"",
+          "cudf-polars-cu12; extra == \"gpu\"",
+          "polars[async,cloudpickle,database,deltalake,excel,fsspec,graph,iceberg,numpy,pandas,plot,pyarrow,pydantic,style,timezone]; extra == \"all\""
+        ]
+      }
+    },
+    {
+      "name": "polars-runtime-32",
+      "version": "2.2.0",
+      "wheel_filename": "polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/98/b0/46ba9b0a91334c88d4e5d5108daccaeda1e77726ca11f31357191d7aae69/polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl",
+      "sha256": "3f2d5e0a7d9e03aef11d382b36dc94246ab481b183ec3607a5d92c587f58dacf",
+      "size_bytes": 51306423,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl",
+        "sha256": "3f2d5e0a7d9e03aef11d382b36dc94246ab481b183ec3607a5d92c587f58dacf"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\polars-runtime-32.METADATA",
+        "sha256": "a3b7e5036b6b3744dfc90e1ad8e3ac0ad55e9b29b55bb387735b0d79393610f2",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "wheel_filename": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+      "size_bytes": 137737,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\psutil-7.2.2-cp37-abi3-win_amd64.whl",
+        "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\psutil.METADATA",
+        "sha256": "a263a40220d921d9cb963fc636d34f817aa2eb72c2696e3e3465d088cdb1976b",
+        "requires_dist": [
+          "psleak ; extra == 'dev'",
+          "pytest ; extra == 'dev'",
+          "pytest-instafail ; extra == 'dev'",
+          "pytest-xdist ; extra == 'dev'",
+          "setuptools ; extra == 'dev'",
+          "abi3audit ; extra == 'dev'",
+          "black ; extra == 'dev'",
+          "check-manifest ; extra == 'dev'",
+          "coverage ; extra == 'dev'",
+          "packaging ; extra == 'dev'",
+          "pylint ; extra == 'dev'",
+          "pyperf ; extra == 'dev'",
+          "pypinfo ; extra == 'dev'",
+          "pytest-cov ; extra == 'dev'",
+          "requests ; extra == 'dev'",
+          "rstcheck ; extra == 'dev'",
+          "ruff ; extra == 'dev'",
+          "sphinx ; extra == 'dev'",
+          "sphinx-rtd-theme ; extra == 'dev'",
+          "toml-sort ; extra == 'dev'",
+          "twine ; extra == 'dev'",
+          "validate-pyproject[all] ; extra == 'dev'",
+          "virtualenv ; extra == 'dev'",
+          "vulture ; extra == 'dev'",
+          "wheel ; extra == 'dev'",
+          "colorama ; (os_name == \"nt\") and extra == 'dev'",
+          "pyreadline3 ; (os_name == \"nt\") and extra == 'dev'",
+          "pywin32 ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+          "wheel ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+          "wmi ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+          "psleak ; extra == 'test'",
+          "pytest ; extra == 'test'",
+          "pytest-instafail ; extra == 'test'",
+          "pytest-xdist ; extra == 'test'",
+          "setuptools ; extra == 'test'",
+          "pywin32 ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'",
+          "wheel ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'",
+          "wmi ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'"
+        ]
+      }
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "wheel_filename": "pyparsing-3.3.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl",
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "size_bytes": 126420,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\pyparsing-3.3.3-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\pyparsing-3.3.3-py3-none-any.whl",
+        "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\pyparsing.METADATA",
+        "sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497",
+        "requires_dist": [
+          "railroad-diagrams ; extra == \"diagrams\"",
+          "jinja2 ; extra == \"diagrams\""
+        ]
+      }
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "wheel_filename": "python_dateutil-4.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "size_bytes": 92853,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\python_dateutil-4.0.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\python_dateutil-4.0.0-py3-none-any.whl",
+        "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\python-dateutil.METADATA",
+        "sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+        "requires_dist": [
+          "tzdata"
+        ]
+      }
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "wheel_filename": "requests-2.34.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "size_bytes": 73075,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\requests-2.34.2-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\requests-2.34.2-py3-none-any.whl",
+        "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\requests.METADATA",
+        "sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      }
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "wheel_filename": "charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/82/78/7913aa5816c1606298274f47caf208efdd4245a0da1e309a13e518cc007b/charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl",
+      "sha256": "40b2ba91f0851aa864994b3c7022e4d96d09026717e6a72e44410d6fb3a74a13",
+      "size_bytes": 214472,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\charset_normalizer-3.5.3-cp312-cp312-win_amd64.whl",
+        "sha256": "40b2ba91f0851aa864994b3c7022e4d96d09026717e6a72e44410d6fb3a74a13"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\charset-normalizer.METADATA",
+        "sha256": "9e9b0a56383dbb8f94d19b096d1971b6c50b8019c12dcbcd89069f34bcc799d5",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "wheel_filename": "idna-3.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "size_bytes": 69583,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\idna-3.20-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\idna-3.20-py3-none-any.whl",
+        "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\idna.METADATA",
+        "sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+        "requires_dist": [
+          "ruff >= 0.16.0 ; extra == \"all\"",
+          "mypy >= 1.11.2 ; extra == \"all\"",
+          "ty >= 0.0.37 ; extra == \"all\"",
+          "pytest >= 8.3.2 ; extra == \"all\"",
+          "hypothesis >= 6.141.1 ; extra == \"all\"",
+          "coverage >= 7.10.0 ; extra == \"all\""
+        ]
+      }
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "wheel_filename": "urllib3-2.8.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "size_bytes": 135717,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\urllib3-2.8.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\urllib3-2.8.0-py3-none-any.whl",
+        "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\urllib3.METADATA",
+        "sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
+        "requires_dist": [
+          "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+          "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+          "h2<5,>=4; extra == 'h2'",
+          "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+          "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'"
+        ]
+      }
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "wheel_filename": "certifi-2026.11.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "size_bytes": 127913,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\certifi-2026.11.20-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\certifi-2026.11.20-py3-none-any.whl",
+        "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\certifi.METADATA",
+        "sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "rocm-bootstrap",
+      "version": "0.3.0",
+      "wheel_filename": "rocm_bootstrap-0.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0c/b6/30144880b8e2bad4e9991b08352c7cec17931b5d26b1f9108192f4f17d91/rocm_bootstrap-0.3.0-py3-none-any.whl",
+      "sha256": "62d0160ecdd86f7132dbab9aec257cb2c96327df2592b0633aa6bb56399cc095",
+      "size_bytes": 30532,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\rocm_bootstrap-0.3.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\rocm_bootstrap-0.3.0-py3-none-any.whl",
+        "sha256": "62d0160ecdd86f7132dbab9aec257cb2c96327df2592b0633aa6bb56399cc095"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\rocm-bootstrap.METADATA",
+        "sha256": "6628d8dea54cd2f4fd4f70f107901d08d45e90b3908280d1ba44e3b3bb445eca",
+        "requires_dist": [
+          "pytest; extra == \"dev\""
+        ]
+      }
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "wheel_filename": "setuptools-84.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "size_bytes": 876263,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\setuptools-84.2.1-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\setuptools-84.2.1-py3-none-any.whl",
+        "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\setuptools.METADATA",
+        "sha256": "24939b84ead30ff4581918c8d5a95aafd377f6a8afc61f30ea18358a8786bfa4",
+        "requires_dist": [
+          "pytest!=8.1.*,>=6; extra == \"test\"",
+          "virtualenv>=13.0.0; extra == \"test\"",
+          "wheel>=0.44.0; extra == \"test\"",
+          "pip>=19.1; extra == \"test\"",
+          "packaging>=26.3; extra == \"test\"",
+          "jaraco.envs>=2.2; extra == \"test\"",
+          "pytest-xdist>=3; extra == \"test\"",
+          "jaraco.path>=3.7.2; extra == \"test\"",
+          "build[virtualenv]>=1.0.3; extra == \"test\"",
+          "filelock>=3.4.0; extra == \"test\"",
+          "ini2toml[lite]>=0.14; extra == \"test\"",
+          "tomli-w>=1.0.0; extra == \"test\"",
+          "pytest-timeout; extra == \"test\"",
+          "pytest-perf; sys_platform != \"cygwin\" and extra == \"test\"",
+          "jaraco.develop>=7.21; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == \"test\"",
+          "pytest-home>=0.5; extra == \"test\"",
+          "pytest-subprocess; extra == \"test\"",
+          "pyproject-hooks!=1.1; extra == \"test\"",
+          "jaraco.test>=5.5; extra == \"test\"",
+          "sphinx>=3.5; extra == \"doc\"",
+          "jaraco.packaging>=9.3; extra == \"doc\"",
+          "rst.linker>=1.9; extra == \"doc\"",
+          "furo; extra == \"doc\"",
+          "sphinx-lint; extra == \"doc\"",
+          "jaraco.tidelift>=1.4; extra == \"doc\"",
+          "pygments-github-lexers==0.0.5; extra == \"doc\"",
+          "sphinx-favicon; extra == \"doc\"",
+          "sphinx-inline-tabs; extra == \"doc\"",
+          "sphinx-reredirects; extra == \"doc\"",
+          "sphinxcontrib-towncrier; extra == \"doc\"",
+          "sphinx-notfound-page<2,>=1; extra == \"doc\"",
+          "pyproject-hooks!=1.1; extra == \"doc\"",
+          "towncrier<24.7; extra == \"doc\"",
+          "packaging>=26.3; extra == \"core\"",
+          "more_itertools>=8.8; extra == \"core\"",
+          "jaraco.text>=3.7; extra == \"core\"",
+          "importlib_metadata>=6; python_version < \"3.10\" and extra == \"core\"",
+          "tomli>=2.0.1; python_version < \"3.11\" and extra == \"core\"",
+          "wheel>=0.43.0; extra == \"core\"",
+          "jaraco.functools>=4; extra == \"core\"",
+          "more_itertools; extra == \"core\"",
+          "pytest-checkdocs>=2.14; extra == \"check\"",
+          "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+          "ruff>=0.13.0; sys_platform != \"cygwin\" and extra == \"check\"",
+          "pytest-cov; extra == \"cover\"",
+          "pytest-enabler>=3.4; extra == \"enabler\"",
+          "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\"",
+          "mypy==1.18.*; extra == \"type\"",
+          "importlib_metadata>=7.0.2; python_version < \"3.10\" and extra == \"type\"",
+          "jaraco.develop>=7.21; sys_platform != \"cygwin\" and extra == \"type\""
+        ]
+      }
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "wheel_filename": "sympy-1.14.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "size_bytes": 6299353,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\sympy-1.14.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\sympy-1.14.0-py3-none-any.whl",
+        "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\sympy.METADATA",
+        "sha256": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595",
+        "requires_dist": [
+          "mpmath<1.4,>=1.1.0",
+          "pytest>=7.1.0; extra == \"dev\"",
+          "hypothesis>=6.70.0; extra == \"dev\""
+        ]
+      }
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "wheel_filename": "mpmath-1.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "size_bytes": 536198,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\mpmath-1.3.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\mpmath-1.3.0-py3-none-any.whl",
+        "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\mpmath.METADATA",
+        "sha256": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406",
+        "requires_dist": [
+          "pytest (>=4.6) ; extra == 'develop'",
+          "pycodestyle ; extra == 'develop'",
+          "pytest-cov ; extra == 'develop'",
+          "codecov ; extra == 'develop'",
+          "wheel ; extra == 'develop'",
+          "sphinx ; extra == 'docs'",
+          "gmpy2 (>=2.1.0a4) ; (platform_python_implementation != \"PyPy\") and extra == 'gmpy'",
+          "pytest (>=4.6) ; extra == 'tests'"
+        ]
+      }
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "wheel_filename": "typing_extensions-4.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "size_bytes": 45571,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\typing_extensions-4.16.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\typing_extensions-4.16.0-py3-none-any.whl",
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\typing-extensions.METADATA",
+        "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "ultralytics-platform",
+      "version": "0.1.121",
+      "wheel_filename": "ultralytics_platform-0.1.121-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/19/80/6034843b93aae3e6cfa5b18e4abdbead2f590416213f38d1d6ee641895ea/ultralytics_platform-0.1.121-py3-none-any.whl",
+      "sha256": "35949abf66de70920dbd6f6434857b003a067df403209400b6c4ce692c52d9b8",
+      "size_bytes": 104169,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\ultralytics_platform-0.1.121-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\ultralytics_platform-0.1.121-py3-none-any.whl",
+        "sha256": "35949abf66de70920dbd6f6434857b003a067df403209400b6c4ce692c52d9b8"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\ultralytics-platform.METADATA",
+        "sha256": "80a6008715d346c3d25398c3de6ff17dcca348d5c7b75af9656a68cf09da7113",
+        "requires_dist": [
+          "httpx>=0.28,<1"
+        ]
+      }
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "wheel_filename": "httpx-0.29.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl",
+      "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+      "size_bytes": 73532,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\httpx-0.29.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\httpx-0.29.0-py3-none-any.whl",
+        "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\httpx.METADATA",
+        "sha256": "913e53018d89da3a9fd45ff4184940fc975902054997cc11768c2cb23f6da783",
+        "requires_dist": [
+          "anyio",
+          "certifi",
+          "httpcore==1.*",
+          "idna",
+          "brotli; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+          "brotlicffi; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+          "click==8.*; extra == 'cli'",
+          "pygments==2.*; extra == 'cli'",
+          "rich<15,>=10; extra == 'cli'",
+          "h2<5,>=3; extra == 'http2'",
+          "socksio==1.*; extra == 'socks'",
+          "zstandard>=0.18.0; extra == 'zstd'"
+        ]
+      }
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "wheel_filename": "httpcore-1.0.9-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "size_bytes": 78784,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\httpcore-1.0.9-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\httpcore-1.0.9-py3-none-any.whl",
+        "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\httpcore.METADATA",
+        "sha256": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21",
+        "requires_dist": [
+          "certifi",
+          "h11>=0.16",
+          "anyio<5.0,>=4.0; extra == 'asyncio'",
+          "h2<5,>=3; extra == 'http2'",
+          "socksio==1.*; extra == 'socks'",
+          "trio<1.0,>=0.22.0; extra == 'trio'"
+        ]
+      }
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "wheel_filename": "h11-0.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "size_bytes": 37515,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\h11-0.16.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\h11-0.16.0-py3-none-any.whl",
+        "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\h11.METADATA",
+        "sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "ultralytics-thop",
+      "version": "2.2.5",
+      "wheel_filename": "ultralytics_thop-2.2.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c6/6b/4c47d97cc649ca0e04f2a30f099e9a7d28e9f2145c8e11dcac5e16f2cd46/ultralytics_thop-2.2.5-py3-none-any.whl",
+      "sha256": "a698003b42de578731ba51c747031914bba8775f47fe675dbbf28510f0c2654d",
+      "size_bytes": 32859,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\ultralytics_thop-2.2.5-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\ultralytics_thop-2.2.5-py3-none-any.whl",
+        "sha256": "a698003b42de578731ba51c747031914bba8775f47fe675dbbf28510f0c2654d"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\ultralytics-thop.METADATA",
+        "sha256": "ca8f5de4df24879fa3f616bd8b36d636814d64a6e3cba22f9d2e3313db8f6e46",
+        "requires_dist": [
+          "numpy",
+          "torch"
+        ]
+      }
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "wheel_filename": "anyio-4.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "size_bytes": 134521,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\anyio-4.16.0-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\anyio-4.16.0-py3-none-any.whl",
+        "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\anyio.METADATA",
+        "sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e",
+        "requires_dist": [
+          "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+          "idna>=2.8",
+          "typing_extensions>=4.16.0; python_version < \"3.15\"",
+          "trio>=0.32.0; extra == \"trio\""
+        ]
+      }
+    },
+    {
+      "name": "filelock",
+      "version": "4.3.1",
+      "wheel_filename": "filelock-4.3.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/53/7b/678c8fbd372ff96375ac0bbdd20b78f20ef8ba6ca5966c49548fa5886557/filelock-4.3.1-py3-none-any.whl",
+      "sha256": "79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487",
+      "size_bytes": 244559,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\filelock-4.3.1-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\filelock-4.3.1-py3-none-any.whl",
+        "sha256": "79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\filelock.METADATA",
+        "sha256": "e10398d06f540de66fb10d69b607c20b86e5b9554a871ed54eee596e2b13ee50",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "wheel_filename": "jinja2-3.1.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "size_bytes": 134899,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\jinja2-3.1.6-py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\jinja2-3.1.6-py3-none-any.whl",
+        "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\jinja2.METADATA",
+        "sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+        "requires_dist": [
+          "MarkupSafe>=2.0",
+          "Babel>=2.7 ; extra == \"i18n\""
+        ]
+      }
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "wheel_filename": "markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/3f/bf/62495e180b7000aaf30000fff849e933f74264638057176cf46852500adc/markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+      "sha256": "11935df9bf455ed0c04eb87bcd720f02b1fe5e02128a9430f23aed6f93336fc7",
+      "size_bytes": 14303,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\markupsafe-3.0.4-cp312-cp312-win_amd64.whl",
+        "sha256": "11935df9bf455ed0c04eb87bcd720f02b1fe5e02128a9430f23aed6f93336fc7"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\markupsafe.METADATA",
+        "sha256": "08fa79954ab288d778b0fee4f0e6c7dbc869e545a415747d1324622465d3b08d",
+        "requires_dist": []
+      }
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "wheel_filename": "tzdata-2026.6-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "size_bytes": 348210,
+      "local_path": "C:\\r22a7\\prefx-stable102-cache\\tzdata-2026.6-py2.py3-none-any.whl",
+      "acquisition_method": "REHASHED_COPY",
+      "acquisition_origin": {
+        "source": "C:\\r22a7\\wheels\\tzdata-2026.6-py2.py3-none-any.whl",
+        "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+      },
+      "metadata": {
+        "path": "C:\\r22a7\\evidence\\prefx-acquire-001\\metadata\\tzdata.METADATA",
+        "sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
+        "requires_dist": []
+      }
+    }
+  ],
+  "resolution": {
+    "status": "LOCAL_METADATA_RESOLVED",
+    "package_count": 47,
+    "rocm_generic_device_requires_dist": [
+      "rocm-sdk-device-gfx1201==10.2.0; extra == \"device\""
+    ],
+    "scope": "metadata consistency, no GPU operations",
+    "report_path": "C:\\r22a7\\evidence\\prefx-resolve-001\\pip-resolve.json",
+    "report_sha256": "a8a8a777b83328691fbcdd19c9290a67b3371a67ba94e7af39441b9b85c7b519",
+    "resolved_utc": "2026-11-27T11:36:07.880046+00:00"
+  },
+  "archive_source_identity": {
+    "status": "ARCHIVE_IDENTITIES_OBSERVED_NOT_LOADED",
+    "core_manifest_sha256": "68fb3064a46c7cf8c34eb04f0a520d50ad1851ee37899c52ed6d90a8b647d5fd",
+    "core_manifest_path": "C:\\r22a7\\evidence\\prefx-acquire-001\\actual-therock-manifest.json",
+    "source_pins": {
+      "llvm-project": {
+        "submodule_name": "llvm-project",
+        "submodule_path": "compiler/amd-llvm",
+        "submodule_url": "https://github.com/ROCm/llvm-project.git",
+        "pin_sha": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+        "patches": []
+      },
+      "rocm-libraries": {
+        "submodule_name": "rocm-libraries",
+        "submodule_path": "rocm-libraries",
+        "submodule_url": "https://github.com/ROCm/rocm-libraries",
+        "pin_sha": "8faffed0f978198ccf6fcfbd57e8db6afc83f35f",
+        "patches": []
+      }
+    },
+    "miopen_archive_bytes": 501187072,
+    "miopen_archive_sha256": "2a3a026c088a873738b6ebfa8524b2f01b463331bde5f90e6e7f02c2e5fa6859",
+    "old_miopen_matches_audited_artifact": true,
+    "registry_header_discovery_markers": "PENDING_EXACT_ACTUAL_LLVM_PIN_SOURCE_REVIEW",
+    "comgr_cache_controls": "PENDING_EXACT_ACTUAL_LLVM_PIN_SOURCE_REVIEW"
+  },
+  "acquisition_sha256": "54b6292d23798db801cca402e1f2e8d626e84b9e974524ceafaf4164ee472a1c",
+  "rules_checked": {
+    "exact_stable_native_profile": {
+      "ok": true
+    },
+    "complete_artifact_hashes": {
+      "ok": true
+    },
+    "local_native_metadata_resolution": {
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "EXITED",
+  "started_utc": "2026-11-27T10:29:54.457044+00:00",
+  "worker_pid": 8188,
+  "worker_python": "C:\\r22a7\\resolver\\Scripts\\python.exe",
+  "command": [
+    "C:\\r22a7\\clean-train-001\\Scripts\\python.exe",
+    "-I",
+    "-u",
+    "C:\\r22a7\\miopen-cold-v1\\cold_runner.py",
+    "--out-dir",
+    "C:\\r22a7\\evidence\\miopen-cold-v1-001",
+    "--device",
+    "0",
+    "--timeout",
+    "180"
+  ],
+  "cwd": "C:\\r22a7",
+  "child_pid": 3460,
+  "exit_code": 0,
+  "finished_utc": "2026-11-27T10:31:55.478594+00:00",
+  "elapsed_seconds": 121.015,
+  "streams": {
+    "stdout.raw": {
+      "bytes": 74,
+      "sha256": "feb89bf9e608800c6fe9301d16977346bafeaa100c59917d6c32416414d26e44"
+    },
+    "stderr.raw": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

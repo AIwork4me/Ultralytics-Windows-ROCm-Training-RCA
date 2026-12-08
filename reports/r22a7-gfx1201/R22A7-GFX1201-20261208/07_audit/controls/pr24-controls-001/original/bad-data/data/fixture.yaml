@@ -1,0 +1,4 @@
+path: C:/r24d08/controls-001/bad-data/data
+train: images/train
+val: images/val
+names: [object]

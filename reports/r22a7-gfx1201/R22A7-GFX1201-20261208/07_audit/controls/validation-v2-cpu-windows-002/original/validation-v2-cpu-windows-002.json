@@ -1,0 +1,1597 @@
+{
+  "status": "PASS_CPU_PROCESS_CONTRACTS",
+  "tests": [
+    {
+      "name": "launcher_differs_from_actual_trainer",
+      "passed": true,
+      "details": {
+        "launcher": {
+          "pid": 10052,
+          "ppid": 9196,
+          "create_time": 1795765712.2274072,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\winml\\Scripts\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "launcher",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+            "--workers",
+            "2"
+          ]
+        },
+        "trainer": {
+          "pid": 2940,
+          "ppid": 9748,
+          "create_time": 1795765712.3417082,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "trainer",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+            "--lifetime",
+            "60",
+            "--workers",
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "unrelated_pid_cannot_claim",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "reused_pid_creation_mismatch_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual_trainer_barrier_accepted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "launcher_cannot_impersonate_trainer_barrier",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "unowned_barrier_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "wrong_case_claim_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "workers_use_actual_trainer",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "launcher_worker_proof_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "worker_trainer_creation_mismatch_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "duplicate_workers_not_counted_twice",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "owned_launcher_trainer_worker_tree_terminated",
+      "passed": true,
+      "details": {
+        "status": "OWNED_TREE_TERMINATED",
+        "before": [
+          {
+            "pid": 10052,
+            "ppid": 9196,
+            "create_time": 1795765712.2274072,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "launcher",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 3800,
+            "ppid": 10052,
+            "create_time": 1795765712.2337873,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "launcher",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 9748,
+            "ppid": 3800,
+            "create_time": 1795765712.3331087,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--lifetime",
+              "60",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 2940,
+            "ppid": 9748,
+            "create_time": 1795765712.3417082,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--lifetime",
+              "60",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 9300,
+            "ppid": 2940,
+            "create_time": 1795765712.4394732,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 2564,
+            "ppid": 2940,
+            "create_time": 1795765712.444587,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-1",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 7956,
+            "ppid": 9300,
+            "create_time": 1795765712.4477606,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 9756,
+            "ppid": 2564,
+            "create_time": 1795765712.4529812,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-1",
+              "--lifetime",
+              "60"
+            ]
+          }
+        ],
+        "attempts": [
+          {
+            "method": "verified_launcher_taskkill_T",
+            "pid": 10052,
+            "create_time": 1795765712.2274072,
+            "returncode": 0
+          }
+        ],
+        "survivors": [],
+        "known_processes": [
+          {
+            "pid": 10052,
+            "ppid": 9196,
+            "create_time": 1795765712.2274072,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "launcher",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 3800,
+            "ppid": 10052,
+            "create_time": 1795765712.2337873,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "launcher",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 9748,
+            "ppid": 3800,
+            "create_time": 1795765712.3331087,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--lifetime",
+              "60",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 2940,
+            "ppid": 9748,
+            "create_time": 1795765712.3417082,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--lifetime",
+              "60",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 9300,
+            "ppid": 2940,
+            "create_time": 1795765712.4394732,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 2564,
+            "ppid": 2940,
+            "create_time": 1795765712.444587,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-1",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 7956,
+            "ppid": 9300,
+            "create_time": 1795765712.4477606,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 9756,
+            "ppid": 2564,
+            "create_time": 1795765712.4529812,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity\\worker-1",
+              "--lifetime",
+              "60"
+            ]
+          }
+        ],
+        "utc": "2026-11-27T07:48:32.882473+00:00"
+      }
+    },
+    {
+      "name": "unrelated_process_survives_tree_cleanup",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "post_launcher_exit_orphans_detected",
+      "passed": true,
+      "details": {
+        "survivors_before_cleanup": [
+          {
+            "pid": 9672,
+            "ppid": 9896,
+            "create_time": 1795765712.9892259,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+              "--lifetime",
+              "60",
+              "--workers",
+              "1"
+            ]
+          },
+          {
+            "pid": 2396,
+            "ppid": 9672,
+            "create_time": 1795765712.9971795,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+              "--lifetime",
+              "60",
+              "--workers",
+              "1"
+            ]
+          },
+          {
+            "pid": 2628,
+            "ppid": 2396,
+            "create_time": 1795765713.091878,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 6240,
+            "ppid": 2628,
+            "create_time": 1795765713.1005375,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          }
+        ],
+        "cleanup": {
+          "status": "OWNED_TREE_TERMINATED",
+          "before": [
+            {
+              "pid": 9672,
+              "ppid": 9896,
+              "create_time": 1795765712.9892259,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 2396,
+              "ppid": 9672,
+              "create_time": 1795765712.9971795,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 2628,
+              "ppid": 2396,
+              "create_time": 1795765713.091878,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            },
+            {
+              "pid": 6240,
+              "ppid": 2628,
+              "create_time": 1795765713.1005375,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            }
+          ],
+          "attempts": [
+            {
+              "method": "verified_identity_kill",
+              "pid": 6240,
+              "create_time": 1795765713.1005375
+            },
+            {
+              "method": "verified_identity_kill",
+              "pid": 2628,
+              "create_time": 1795765713.091878
+            },
+            {
+              "method": "verified_identity_kill",
+              "pid": 2396,
+              "create_time": 1795765712.9971795
+            },
+            {
+              "method": "verified_identity_kill",
+              "pid": 9672,
+              "create_time": 1795765712.9892259
+            }
+          ],
+          "survivors": [],
+          "known_processes": [
+            {
+              "pid": 4076,
+              "ppid": 9196,
+              "create_time": 1795765712.8852005,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+                "--workers",
+                "1",
+                "--release-file",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\release-launcher"
+              ]
+            },
+            {
+              "pid": 9896,
+              "ppid": 4076,
+              "create_time": 1795765712.8937757,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+                "--workers",
+                "1",
+                "--release-file",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\release-launcher"
+              ]
+            },
+            {
+              "pid": 9672,
+              "ppid": 9896,
+              "create_time": 1795765712.9892259,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 2396,
+              "ppid": 9672,
+              "create_time": 1795765712.9971795,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 2628,
+              "ppid": 2396,
+              "create_time": 1795765713.091878,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            },
+            {
+              "pid": 6240,
+              "ppid": 2628,
+              "create_time": 1795765713.1005375,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            }
+          ],
+          "utc": "2026-11-27T07:48:33.231666+00:00"
+        },
+        "survivors_after_cleanup": [],
+        "known_owned_processes": [
+          {
+            "pid": 4076,
+            "ppid": 9196,
+            "create_time": 1795765712.8852005,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "launcher",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+              "--workers",
+              "1",
+              "--release-file",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\release-launcher"
+            ]
+          },
+          {
+            "pid": 9896,
+            "ppid": 4076,
+            "create_time": 1795765712.8937757,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "launcher",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+              "--workers",
+              "1",
+              "--release-file",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\release-launcher"
+            ]
+          },
+          {
+            "pid": 9672,
+            "ppid": 9896,
+            "create_time": 1795765712.9892259,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+              "--lifetime",
+              "60",
+              "--workers",
+              "1"
+            ]
+          },
+          {
+            "pid": 2396,
+            "ppid": 9672,
+            "create_time": 1795765712.9971795,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan",
+              "--lifetime",
+              "60",
+              "--workers",
+              "1"
+            ]
+          },
+          {
+            "pid": 2628,
+            "ppid": 2396,
+            "create_time": 1795765713.091878,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\winml\\Scripts\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          },
+          {
+            "pid": 6240,
+            "ppid": 2628,
+            "create_time": 1795765713.1005375,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "worker",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\orphan\\worker-0",
+              "--lifetime",
+              "60"
+            ]
+          }
+        ],
+        "ownership_links": [
+          {
+            "pid": 4076,
+            "create_time": 1795765712.8852005,
+            "observed_parent": null
+          },
+          {
+            "pid": 9896,
+            "create_time": 1795765712.8937757,
+            "observed_parent": {
+              "pid": 4076,
+              "create_time": 1795765712.8852005
+            }
+          },
+          {
+            "pid": 9672,
+            "create_time": 1795765712.9892259,
+            "observed_parent": {
+              "pid": 9896,
+              "create_time": 1795765712.8937757
+            }
+          },
+          {
+            "pid": 2396,
+            "create_time": 1795765712.9971795,
+            "observed_parent": {
+              "pid": 9672,
+              "create_time": 1795765712.9892259
+            }
+          },
+          {
+            "pid": 2628,
+            "create_time": 1795765713.091878,
+            "observed_parent": {
+              "pid": 2396,
+              "create_time": 1795765712.9971795
+            }
+          },
+          {
+            "pid": 6240,
+            "create_time": 1795765713.1005375,
+            "observed_parent": {
+              "pid": 2628,
+              "create_time": 1795765713.091878
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "post_launcher_exit_orphans_cleaned",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "unrelated_process_survives_orphan_cleanup",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "eval_timeout_reported",
+      "passed": true,
+      "details": {
+        "status": "FAIL",
+        "launcher": {
+          "pid": 8308,
+          "ppid": 9196,
+          "create_time": 1795765713.239016,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\winml\\Scripts\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "launcher",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+            "--workers",
+            "1"
+          ]
+        },
+        "worker": {
+          "pid": 8732,
+          "ppid": 3664,
+          "create_time": 1795765713.3477445,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "trainer",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+            "--lifetime",
+            "60",
+            "--workers",
+            "1"
+          ]
+        },
+        "termination": {
+          "status": "OWNED_TREE_TERMINATED",
+          "before": [
+            {
+              "pid": 8308,
+              "ppid": 9196,
+              "create_time": 1795765713.239016,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 7384,
+              "ppid": 8308,
+              "create_time": 1795765713.2473657,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 3664,
+              "ppid": 7384,
+              "create_time": 1795765713.3388617,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 8732,
+              "ppid": 3664,
+              "create_time": 1795765713.3477445,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 9012,
+              "ppid": 8732,
+              "create_time": 1795765713.4411132,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            },
+            {
+              "pid": 4612,
+              "ppid": 9012,
+              "create_time": 1795765713.4493124,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            }
+          ],
+          "attempts": [
+            {
+              "method": "verified_launcher_taskkill_T",
+              "pid": 8308,
+              "create_time": 1795765713.239016,
+              "returncode": 0
+            }
+          ],
+          "survivors": [],
+          "known_processes": [
+            {
+              "pid": 8308,
+              "ppid": 9196,
+              "create_time": 1795765713.239016,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 7384,
+              "ppid": 8308,
+              "create_time": 1795765713.2473657,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 3664,
+              "ppid": 7384,
+              "create_time": 1795765713.3388617,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 8732,
+              "ppid": 3664,
+              "create_time": 1795765713.3477445,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 9012,
+              "ppid": 8732,
+              "create_time": 1795765713.4411132,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            },
+            {
+              "pid": 4612,
+              "ppid": 9012,
+              "create_time": 1795765713.4493124,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            }
+          ],
+          "utc": "2026-11-27T07:48:33.993383+00:00"
+        },
+        "error": "ValidationFailure('INDEPENDENT_EVAL_TIMEOUT')",
+        "process_exit": {
+          "survivors_before_cleanup": [],
+          "cleanup": null,
+          "survivors_after_cleanup": [],
+          "known_owned_processes": [
+            {
+              "pid": 8308,
+              "ppid": 9196,
+              "create_time": 1795765713.239016,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 7384,
+              "ppid": 8308,
+              "create_time": 1795765713.2473657,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 3664,
+              "ppid": 7384,
+              "create_time": 1795765713.3388617,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 8732,
+              "ppid": 3664,
+              "create_time": 1795765713.3477445,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout",
+                "--lifetime",
+                "60",
+                "--workers",
+                "1"
+              ]
+            },
+            {
+              "pid": 9012,
+              "ppid": 8732,
+              "create_time": 1795765713.4411132,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            },
+            {
+              "pid": 4612,
+              "ppid": 9012,
+              "create_time": 1795765713.4493124,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "worker",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-timeout\\worker-0",
+                "--lifetime",
+                "60"
+              ]
+            }
+          ],
+          "ownership_links": [
+            {
+              "pid": 8308,
+              "create_time": 1795765713.239016,
+              "observed_parent": null
+            },
+            {
+              "pid": 7384,
+              "create_time": 1795765713.2473657,
+              "observed_parent": {
+                "pid": 8308,
+                "create_time": 1795765713.239016
+              }
+            },
+            {
+              "pid": 3664,
+              "create_time": 1795765713.3388617,
+              "observed_parent": {
+                "pid": 7384,
+                "create_time": 1795765713.2473657
+              }
+            },
+            {
+              "pid": 8732,
+              "create_time": 1795765713.3477445,
+              "observed_parent": {
+                "pid": 3664,
+                "create_time": 1795765713.3388617
+              }
+            },
+            {
+              "pid": 9012,
+              "create_time": 1795765713.4411132,
+              "observed_parent": {
+                "pid": 8732,
+                "create_time": 1795765713.3477445
+              }
+            },
+            {
+              "pid": 4612,
+              "create_time": 1795765713.4493124,
+              "observed_parent": {
+                "pid": 9012,
+                "create_time": 1795765713.4411132
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "eval_timeout_kills_whole_tree",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "unrelated_process_survives_eval_timeout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "independent_eval_actual_trainer_and_clean_exit",
+      "passed": true,
+      "details": {
+        "status": "PASS",
+        "launcher": {
+          "pid": 6032,
+          "ppid": 9196,
+          "create_time": 1795765714.007759,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\winml\\Scripts\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "launcher",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-normal",
+            "--lifetime",
+            "0.4",
+            "--success"
+          ]
+        },
+        "worker": {
+          "pid": 8692,
+          "ppid": 3836,
+          "create_time": 1795765714.119279,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "trainer",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-normal",
+            "--lifetime",
+            "0.4",
+            "--workers",
+            "0",
+            "--success"
+          ]
+        },
+        "exit_code": 0,
+        "process_exit": {
+          "survivors_before_cleanup": [],
+          "cleanup": null,
+          "survivors_after_cleanup": [],
+          "known_owned_processes": [
+            {
+              "pid": 6032,
+              "ppid": 9196,
+              "create_time": 1795765714.007759,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-normal",
+                "--lifetime",
+                "0.4",
+                "--success"
+              ]
+            },
+            {
+              "pid": 8304,
+              "ppid": 6032,
+              "create_time": 1795765714.0155199,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "launcher",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-normal",
+                "--lifetime",
+                "0.4",
+                "--success"
+              ]
+            },
+            {
+              "pid": 3836,
+              "ppid": 8304,
+              "create_time": 1795765714.1104157,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-normal",
+                "--lifetime",
+                "0.4",
+                "--workers",
+                "0",
+                "--success"
+              ]
+            },
+            {
+              "pid": 8692,
+              "ppid": 3836,
+              "create_time": 1795765714.119279,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\eval-normal",
+                "--lifetime",
+                "0.4",
+                "--workers",
+                "0",
+                "--success"
+              ]
+            }
+          ],
+          "ownership_links": [
+            {
+              "pid": 6032,
+              "create_time": 1795765714.007759,
+              "observed_parent": null
+            },
+            {
+              "pid": 8304,
+              "create_time": 1795765714.0155199,
+              "observed_parent": {
+                "pid": 6032,
+                "create_time": 1795765714.007759
+              }
+            },
+            {
+              "pid": 3836,
+              "create_time": 1795765714.1104157,
+              "observed_parent": {
+                "pid": 8304,
+                "create_time": 1795765714.0155199
+              }
+            },
+            {
+              "pid": 8692,
+              "create_time": 1795765714.119279,
+              "observed_parent": {
+                "pid": 3836,
+                "create_time": 1795765714.1104157
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "actual_current_platform_venv_launch",
+      "passed": true,
+      "details": {
+        "status": "PASS",
+        "launcher": {
+          "pid": 4120,
+          "ppid": 9196,
+          "create_time": 1795765714.7607255,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\winml\\Scripts\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "trainer",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\actual-venv",
+            "--lifetime",
+            "0.5",
+            "--success"
+          ]
+        },
+        "worker": {
+          "pid": 9364,
+          "ppid": 4120,
+          "create_time": 1795765714.769884,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "trainer",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\actual-venv",
+            "--lifetime",
+            "0.5",
+            "--success"
+          ]
+        },
+        "exit_code": 0,
+        "process_exit": {
+          "survivors_before_cleanup": [],
+          "cleanup": null,
+          "survivors_after_cleanup": [],
+          "known_owned_processes": [
+            {
+              "pid": 4120,
+              "ppid": 9196,
+              "create_time": 1795765714.7607255,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\winml\\Scripts\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\actual-venv",
+                "--lifetime",
+                "0.5",
+                "--success"
+              ]
+            },
+            {
+              "pid": 9364,
+              "ppid": 4120,
+              "create_time": 1795765714.769884,
+              "name": "python.exe",
+              "cmdline": [
+                "C:\\r22a7\\python312\\python.exe",
+                "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+                "--role",
+                "trainer",
+                "--out-dir",
+                "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\actual-venv",
+                "--lifetime",
+                "0.5",
+                "--success"
+              ]
+            }
+          ],
+          "ownership_links": [
+            {
+              "pid": 4120,
+              "create_time": 1795765714.7607255,
+              "observed_parent": null
+            },
+            {
+              "pid": 9364,
+              "create_time": 1795765714.769884,
+              "observed_parent": {
+                "pid": 4120,
+                "create_time": 1795765714.7607255
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "actual_allocator_visibility_environment_recorded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "unrelated_still_alive_at_end",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "environment": {
+    "python": "3.12.10",
+    "executable": "C:\\r22a7\\winml\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "psutil": "7.2.2"
+  },
+  "gpu_executed": false,
+  "actual_venv_launcher_differs": true,
+  "windows_native_launcher_test": "EXECUTED",
+  "final_cleanup": [
+    {
+      "status": "OWNED_TREE_TERMINATED",
+      "before": [
+        {
+          "pid": 9276,
+          "ppid": 9196,
+          "create_time": 1795765712.2190917,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\winml\\Scripts\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "worker",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\unrelated"
+          ]
+        },
+        {
+          "pid": 1824,
+          "ppid": 9276,
+          "create_time": 1795765712.2266495,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "worker",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\unrelated"
+          ]
+        }
+      ],
+      "attempts": [
+        {
+          "method": "verified_launcher_taskkill_T",
+          "pid": 9276,
+          "create_time": 1795765712.2190917,
+          "returncode": 0
+        }
+      ],
+      "survivors": [],
+      "known_processes": [
+        {
+          "pid": 9276,
+          "ppid": 9196,
+          "create_time": 1795765712.2190917,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\winml\\Scripts\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "worker",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\unrelated"
+          ]
+        },
+        {
+          "pid": 1824,
+          "ppid": 9276,
+          "create_time": 1795765712.2266495,
+          "name": "python.exe",
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+            "--role",
+            "worker",
+            "--out-dir",
+            "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\unrelated"
+          ]
+        }
+      ],
+      "utc": "2026-11-27T07:48:35.570090+00:00"
+    }
+  ]
+}

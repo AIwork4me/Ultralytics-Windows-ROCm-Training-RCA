@@ -1,0 +1,309 @@
+{
+  "schema": "rdna4-primitives-v1",
+  "status": "PASS",
+  "start_utc": "2026-11-27T10:31:16.370763+00:00",
+  "environment": {
+    "utc": "2026-11-27T10:31:16.388232+00:00",
+    "pid": 9788,
+    "ppid": 6868,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "executable": "C:\\r22a7\\clean-train-001\\Scripts\\python.exe",
+    "prefix": "C:\\r22a7\\clean-train-001",
+    "base_prefix": "C:\\r22a7\\python312",
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "torch_file": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\torch\\__init__.py",
+    "hip_build": "7.18.26455",
+    "distributions": {
+      "torch": "2.16.0a0+rocm10.3.0a20261116",
+      "torchvision": "0.30.0a0+rocm10.3.0a20261116",
+      "ultralytics": "8.4.214",
+      "rocm": "10.3.0a20261116",
+      "rocm-sdk-core": "10.3.0a20261116",
+      "rocm-sdk-libraries": "10.3.0a20261116",
+      "rocm-sdk-device-gfx1201": "10.3.0a20261116",
+      "amd-torch-device-gfx1201": "2.16.0a0+rocm10.3.0a20261116",
+      "amd-torchvision-device-gfx1201": "0.30.0a0+rocm10.3.0a20261116",
+      "psutil": "7.2.2"
+    },
+    "relevant_environment": {
+      "CUDA_VISIBLE_DEVICES": null,
+      "GPU_DEVICE_ORDINAL": null,
+      "HIPRTC_COMPILE_OPTIONS_APPEND": null,
+      "HIP_PATH": null,
+      "HIP_VISIBLE_DEVICES": null,
+      "PYTHONNOUSERSITE": "1",
+      "PYTHONPATH": null,
+      "PYTORCH_ALLOC_CONF": null,
+      "PYTORCH_CUDA_ALLOC_CONF": null,
+      "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True",
+      "ROCM_PATH": null,
+      "ROCR_VISIBLE_DEVICES": null,
+      "MIOPEN_CUSTOM_CACHE_DIR": "C:\\r22a7\\evidence\\miopen-cold-v1-001\\cold-b\\isolation\\miopen-kernels",
+      "MIOPEN_DEBUG_COMGR_LOG_CALLS": "1",
+      "MIOPEN_DEBUG_COMGR_LOG_OPTIONS": "1",
+      "MIOPEN_DEBUG_COMGR_LOG_SOURCE_NAMES": "1",
+      "MIOPEN_DEBUG_LOGGING_QUIETING_DISABLE": "1",
+      "MIOPEN_ENABLE_LOGGING": "1",
+      "MIOPEN_LOG_LEVEL": "6",
+      "MIOPEN_SYSTEM_DB_PATH": "C:\\r22a7\\evidence\\miopen-cold-v1-001\\cold-b\\isolation\\miopen-system-db",
+      "MIOPEN_USER_DB_PATH": "C:\\r22a7\\evidence\\miopen-cold-v1-001\\cold-b\\isolation\\miopen-user-db"
+    }
+  },
+  "selected_ordinal": 0,
+  "devices": [
+    {
+      "ordinal": 0,
+      "name": "AMD Radeon RX 9070 XT",
+      "gcn_arch_name": "gfx1201",
+      "total_memory": 17095983104,
+      "properties": "_CudaDeviceProperties(name='AMD Radeon RX 9070 XT', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, uuid=30303030-3030-3035-3030-303030303030, pci_bus_id=5, pci_device_id=0, pci_domain_id=0, L2_cache_size=8MB)"
+    },
+    {
+      "ordinal": 1,
+      "name": "AMD Radeon(TM) 8060S Graphics",
+      "gcn_arch_name": "gfx1151",
+      "total_memory": 105570893824,
+      "properties": "_CudaDeviceProperties(name='AMD Radeon(TM) 8060S Graphics', major=11, minor=5, gcnArchName='gfx1151', total_memory=100680MB, multi_processor_count=20, uuid=30303030-3031-3935-3030-303030303030, pci_bus_id=195, pci_device_id=0, pci_domain_id=0, L2_cache_size=2MB)"
+    }
+  ],
+  "checks": {
+    "torch.float32_gemm": {
+      "allclose": true,
+      "finite": true,
+      "max_abs": 1.9073486328125e-05,
+      "shape": [
+        128,
+        128
+      ]
+    },
+    "torch.float16_gemm": {
+      "allclose": true,
+      "finite": true,
+      "max_abs": 0.02178955078125,
+      "shape": [
+        128,
+        128
+      ]
+    },
+    "conv_bn_fp32_backward_parity": {
+      "allclose": true,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "conv_bn_fp32": {
+      "events": [
+        {
+          "step": 0,
+          "loss": 1.6358802318572998,
+          "grads_finite": true,
+          "found_inf": 0,
+          "scale_before": 1.0,
+          "scale_after": 1.0,
+          "max_parameter_delta": 0.0010100007057189941,
+          "effective_update": true
+        }
+      ],
+      "activation_dtype_calls": {
+        "torch.float32": 1
+      },
+      "effective_updates": 1
+    },
+    "conv_bn_amp": {
+      "events": [
+        {
+          "step": 0,
+          "loss": 1.635986328125,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010100007057189941,
+          "effective_update": true
+        },
+        {
+          "step": 1,
+          "loss": 1.6328125,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.001009523868560791,
+          "effective_update": true
+        },
+        {
+          "step": 2,
+          "loss": 1.6298828125,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010088086128234863,
+          "effective_update": true
+        },
+        {
+          "step": 3,
+          "loss": 1.626708984375,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010084360837936401,
+          "effective_update": true
+        },
+        {
+          "step": 4,
+          "loss": 1.624267578125,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010122507810592651,
+          "effective_update": true
+        },
+        {
+          "step": 5,
+          "loss": 1.62109375,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010169297456741333,
+          "effective_update": true
+        },
+        {
+          "step": 6,
+          "loss": 1.61865234375,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010224580764770508,
+          "effective_update": true
+        },
+        {
+          "step": 7,
+          "loss": 1.61572265625,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010290443897247314,
+          "effective_update": true
+        },
+        {
+          "step": 8,
+          "loss": 1.61279296875,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010362118482589722,
+          "effective_update": true
+        },
+        {
+          "step": 9,
+          "loss": 1.610107421875,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010437816381454468,
+          "effective_update": true
+        },
+        {
+          "step": 10,
+          "loss": 1.607177734375,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010517388582229614,
+          "effective_update": true
+        },
+        {
+          "step": 11,
+          "loss": 1.6044921875,
+          "grads_finite": true,
+          "found_inf": 0.0,
+          "scale_before": 65536.0,
+          "scale_after": 65536.0,
+          "max_parameter_delta": 0.0010601729154586792,
+          "effective_update": true
+        }
+      ],
+      "activation_dtype_calls": {
+        "torch.float16": 12
+      },
+      "effective_updates": 12
+    },
+    "torchvision_nms": {
+      "device": "cuda:0",
+      "indices": [
+        0,
+        2
+      ]
+    }
+  },
+  "loaded_rocm_dlls": {
+    "status": "OBSERVED_IN_PROCESS",
+    "modules": [
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_core\\bin\\amdhip64_7.dll",
+        "bytes": 17328128,
+        "sha256": "159d71d81addf425e0937f7f07f05f45c536287a018d17aa427e97a3a6400131"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm_kpack.dll",
+        "bytes": 182784,
+        "sha256": "ccdedfefb557e04ee2bceef978337778ea06f13d66e9ac841ae1d23730660bb7"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_core\\bin\\hiprtc0718.dll",
+        "bytes": 1365504,
+        "sha256": "33920c71d78ef1308d625bf8df631f7174bec10d410fe51ec389c28971562fa2"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\hipblas.dll",
+        "bytes": 809472,
+        "sha256": "35e069e843562d425aadbe39cb63d2dc05278cee1b6fda60beac91d30e26b936"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\rocblas.dll",
+        "bytes": 21263872,
+        "sha256": "1b93797ec12fc90b17dae0959bd059460eb9eca0362851042699827ac05d688e"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\libhipblaslt.dll",
+        "bytes": 2919424,
+        "sha256": "083a1c35fdd6d3f1d31404ff93a252c58cdabf7eeefd91a7e2852ebf6b22b78b"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\hipfft.dll",
+        "bytes": 168960,
+        "sha256": "e430b12f5cfcc22d958c7edcff93c57505f3276b2c83a62bde9b0389e2f45885"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\rocfft.dll",
+        "bytes": 27972096,
+        "sha256": "af93eee1fa8826aaa3e6796938575b7f4aa75f7e6b3f52a158172112fd902c5d"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\MIOpen.dll",
+        "bytes": 519806464,
+        "sha256": "f9312c3e646f5f871d30abfcb310cc5f7137499511e20e5e4b68d82d49a40cb6"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm-openblas.dll",
+        "bytes": 11719680,
+        "sha256": "18a24a20ee3904d7910ed50b2b09dc03766aee48ae89409ab4b0ba638a33125c"
+      },
+      {
+        "path": "C:\\r22a7\\clean-train-001\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\MIOpenCKGroupedConv_gfx1201.dll",
+        "bytes": 345842688,
+        "sha256": "13d82f737558a0141f258d15c41d110bbd3b6b6b80070ab31d68f0b473fdd625"
+      }
+    ]
+  },
+  "end_utc": "2026-11-27T10:31:49.085880+00:00"
+}

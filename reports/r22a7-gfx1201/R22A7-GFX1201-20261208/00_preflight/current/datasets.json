@@ -1,0 +1,705 @@
+{
+  "coco8.yaml": {
+    "directory": "coco8",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco8.zip",
+    "label_format": "YOLO boxes",
+    "root": "C:\\r22a7\\datasets\\coco8",
+    "config_sha256": "030aaffa08f8a161dc3587d216aa956c0c8947e594b2d9d8515a36b9ac44f9fa",
+    "images_by_split": {
+      "train": 4,
+      "val": 4,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "images/train/000000000009.jpg",
+        "bytes": 45073,
+        "sha256": "be0ecc9cacc0150f0a84f6dc098f3e5c526ac85f8a14c1a0d16c2a4eb3d305a6"
+      },
+      {
+        "file": "images/train/000000000025.jpg",
+        "bytes": 64972,
+        "sha256": "f7ddff65077bd4e362a890ed13b1cd931fd38882d49bae9e7e53e369e4b4d028"
+      },
+      {
+        "file": "images/train/000000000030.jpg",
+        "bytes": 22329,
+        "sha256": "52a12b6af76049a23192320610a316b6c1ea8e7d12e083f15c18e1690c506e66"
+      },
+      {
+        "file": "images/train/000000000034.jpg",
+        "bytes": 72598,
+        "sha256": "8d5334f6c8d3e8b77d50726625eecc6896597f063d3801f1993ffcb9e6b05acb"
+      },
+      {
+        "file": "images/val/000000000036.jpg",
+        "bytes": 49262,
+        "sha256": "4c28394898302bef227834d63498a0fc54e4295f11c590c8a8ebcba51347bc03"
+      },
+      {
+        "file": "images/val/000000000042.jpg",
+        "bytes": 42264,
+        "sha256": "c87afb6dfe55db1cada52479ed939a231e030d64f5e3c3eaf7eb1544591f853a"
+      },
+      {
+        "file": "images/val/000000000049.jpg",
+        "bytes": 30297,
+        "sha256": "86b46022d382f67b0934147fe515e1c3c3f5c04db45045516214b5e3092148e3"
+      },
+      {
+        "file": "images/val/000000000061.jpg",
+        "bytes": 99547,
+        "sha256": "6460e4a7cc80e34815aba8910a23152a16a24a416fa598138bd9231cccd413e2"
+      },
+      {
+        "file": "labels/train/000000000009.txt",
+        "bytes": 312,
+        "sha256": "91e0c22ffeffd27ae1c176c38fc534ff4de980c20fafb32922f01dcd407b920e"
+      },
+      {
+        "file": "labels/train/000000000025.txt",
+        "bytes": 78,
+        "sha256": "73e4d0a58416a5814ad3e9d58b6927b3a4898c5a4fa18341d333261ddb215b86"
+      },
+      {
+        "file": "labels/train/000000000030.txt",
+        "bytes": 72,
+        "sha256": "1defb5823f183ade62575a6b4398f2609a4d9cabd428147c887b95e610a831d9"
+      },
+      {
+        "file": "labels/train/000000000034.txt",
+        "bytes": 39,
+        "sha256": "252857cf07883c38308b12ec978323222813ffd0fb9a98bbfe350b44ee1a62e7"
+      },
+      {
+        "file": "labels/val/000000000036.txt",
+        "bytes": 77,
+        "sha256": "638773d69e1348c8d213cc0fdaf4107d170df7811af56f2cce372ca245556149"
+      },
+      {
+        "file": "labels/val/000000000042.txt",
+        "bytes": 35,
+        "sha256": "c0e1ac95cf47310a3de9692cf0505fbf1ddcabceed575a3ecfac3c87f184f168"
+      },
+      {
+        "file": "labels/val/000000000049.txt",
+        "bytes": 328,
+        "sha256": "0c0973cfb10a591266b92769e7cd43686133ea12faaa9d583702bf1c55e126e3"
+      },
+      {
+        "file": "labels/val/000000000061.txt",
+        "bytes": 193,
+        "sha256": "d7988d745a68480c7331b323adeec29adb1b0a4df53b072ed45d9650893eb812"
+      }
+    ]
+  },
+  "coco8-seg.yaml": {
+    "directory": "coco8-seg",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco8-seg.zip",
+    "label_format": "YOLO polygons",
+    "root": "C:\\r22a7\\datasets\\coco8-seg",
+    "config_sha256": "89700c57918fdb120ed8f1e5d490c75efc88a1bda77a8f1194a1e43950da73b4",
+    "images_by_split": {
+      "train": 4,
+      "val": 4,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "images/train/000000000009.jpg",
+        "bytes": 45073,
+        "sha256": "be0ecc9cacc0150f0a84f6dc098f3e5c526ac85f8a14c1a0d16c2a4eb3d305a6"
+      },
+      {
+        "file": "images/train/000000000025.jpg",
+        "bytes": 64972,
+        "sha256": "f7ddff65077bd4e362a890ed13b1cd931fd38882d49bae9e7e53e369e4b4d028"
+      },
+      {
+        "file": "images/train/000000000030.jpg",
+        "bytes": 22329,
+        "sha256": "52a12b6af76049a23192320610a316b6c1ea8e7d12e083f15c18e1690c506e66"
+      },
+      {
+        "file": "images/train/000000000034.jpg",
+        "bytes": 72598,
+        "sha256": "8d5334f6c8d3e8b77d50726625eecc6896597f063d3801f1993ffcb9e6b05acb"
+      },
+      {
+        "file": "images/val/000000000036.jpg",
+        "bytes": 49262,
+        "sha256": "4c28394898302bef227834d63498a0fc54e4295f11c590c8a8ebcba51347bc03"
+      },
+      {
+        "file": "images/val/000000000042.jpg",
+        "bytes": 42264,
+        "sha256": "c87afb6dfe55db1cada52479ed939a231e030d64f5e3c3eaf7eb1544591f853a"
+      },
+      {
+        "file": "images/val/000000000049.jpg",
+        "bytes": 30297,
+        "sha256": "86b46022d382f67b0934147fe515e1c3c3f5c04db45045516214b5e3092148e3"
+      },
+      {
+        "file": "images/val/000000000061.jpg",
+        "bytes": 99547,
+        "sha256": "6460e4a7cc80e34815aba8910a23152a16a24a416fa598138bd9231cccd413e2"
+      },
+      {
+        "file": "labels/train/000000000009.txt",
+        "bytes": 3317,
+        "sha256": "34d84b5eee7f13ed3dd3c0582b8a48e6a72ece930e78e0c1939e830d661e2b1a"
+      },
+      {
+        "file": "labels/train/000000000025.txt",
+        "bytes": 1813,
+        "sha256": "9753852f49b21b85f90544037e0ec6c0b636a0ebaba351a9eb0585be496edb5d"
+      },
+      {
+        "file": "labels/train/000000000030.txt",
+        "bytes": 1330,
+        "sha256": "cc24fe600a22665adf18c1a09817df5f5617ea70c8e63489aead88d454013d77"
+      },
+      {
+        "file": "labels/train/000000000034.txt",
+        "bytes": 1037,
+        "sha256": "3c1a4dac37b73951445337fc69b6232ac960c4c394d256836a475ce90d784d4a"
+      },
+      {
+        "file": "labels/val/000000000036.txt",
+        "bytes": 1796,
+        "sha256": "149e3450743a5aa99523edaa0064897a497f1b1ffc68010266800445a5a0b018"
+      },
+      {
+        "file": "labels/val/000000000042.txt",
+        "bytes": 337,
+        "sha256": "a7c237042a766c6346991d3b2551f56b43b3a3dfe4c7ea783dcfa9a417c4daf5"
+      },
+      {
+        "file": "labels/val/000000000049.txt",
+        "bytes": 5821,
+        "sha256": "fa1b4f1d77457edf1433ba792fa865178d0635d2955698691d4da6e06294daa0"
+      },
+      {
+        "file": "labels/val/000000000061.txt",
+        "bytes": 3296,
+        "sha256": "59e712f874bfebd978f7cc8064d44cbdc1604f901f4bb24f115a8944a9a3d8b0"
+      }
+    ]
+  },
+  "cityscapes8.yaml": {
+    "directory": "cityscapes8",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/cityscapes8.zip",
+    "label_format": "semantic PNG masks",
+    "root": "C:\\r22a7\\datasets\\cityscapes8",
+    "config_sha256": "30ceca2d95b5261d9dba121a34ce6fe8f914b65160232a735c3add9e12f99082",
+    "images_by_split": {
+      "train": 4,
+      "val": 4,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "images/train/aachen_000000_000019.png",
+        "bytes": 2134771,
+        "sha256": "609ed9a96d70dba716aed3758398164f9fd6865596ee5d7973beb5b29d05a9ea"
+      },
+      {
+        "file": "images/train/aachen_000001_000019.png",
+        "bytes": 2138159,
+        "sha256": "6550c536dc5df197000d2ce063c82858b93254a1be40842e79ab6104ddc59adc"
+      },
+      {
+        "file": "images/train/aachen_000002_000019.png",
+        "bytes": 2167234,
+        "sha256": "1c3264ba60d63f6fb0f00227de44ce9c79e2e591abddf6911d72f43d6bbd7ce8"
+      },
+      {
+        "file": "images/train/aachen_000003_000019.png",
+        "bytes": 2216193,
+        "sha256": "481e35661b852698e8c655ca7e91d41eb14c4bbc7f84da008c07f6ec55810e8c"
+      },
+      {
+        "file": "images/val/aachen_000004_000019.png",
+        "bytes": 2176021,
+        "sha256": "e710ef1da0fabeb5c54ae6191d85dcc706fe74759b191221f3f865c9e378c927"
+      },
+      {
+        "file": "images/val/aachen_000005_000019.png",
+        "bytes": 2245139,
+        "sha256": "bdcb3a864b3d350635c37c7fb59d75ebd6e085a0c7d110b2b5d6789ea5a3b80a"
+      },
+      {
+        "file": "images/val/aachen_000006_000019.png",
+        "bytes": 2113985,
+        "sha256": "6c39ce8435e9477a6f1ae7924a15731983bc910379babeeeb3ce986318a035da"
+      },
+      {
+        "file": "images/val/aachen_000007_000019.png",
+        "bytes": 2219342,
+        "sha256": "75fc5b8681410bc86a7ac717fd98c1c07cf3fab4f3990f7bd9f4f583ead37b0e"
+      },
+      {
+        "file": "masks/train/aachen_000000_000019.png",
+        "bytes": 19710,
+        "sha256": "a2686dd14c84e475be324e8f1c4d096ee6b95bb9a139a9f7174eac055693e517"
+      },
+      {
+        "file": "masks/train/aachen_000001_000019.png",
+        "bytes": 22659,
+        "sha256": "fa2c780153a80525e3570efdb4f48ad01ff16e140bbcbf8c1575c43096b1b122"
+      },
+      {
+        "file": "masks/train/aachen_000002_000019.png",
+        "bytes": 14956,
+        "sha256": "2c08a9051fcc368a0cbf060250d1844543b94f84167648daf4c5759fdda3106a"
+      },
+      {
+        "file": "masks/train/aachen_000003_000019.png",
+        "bytes": 11370,
+        "sha256": "e5f25caeceabcb4a32b15a54a234053006422dcc37e84d99a04e5533537e22d7"
+      },
+      {
+        "file": "masks/val/aachen_000004_000019.png",
+        "bytes": 18472,
+        "sha256": "b4bffa8e1bdb1166716318b133f0124835f8d0402d60e111b99e30c049149a8d"
+      },
+      {
+        "file": "masks/val/aachen_000005_000019.png",
+        "bytes": 20159,
+        "sha256": "7c649ae81d57352c321566a36c7b23e287d0452e52c3bf342290408cbaf9739f"
+      },
+      {
+        "file": "masks/val/aachen_000006_000019.png",
+        "bytes": 18175,
+        "sha256": "3bb815d88fe5f34737fff40f3bd018bfa3c421cf684969474162ed39d649c673"
+      },
+      {
+        "file": "masks/val/aachen_000007_000019.png",
+        "bytes": 12979,
+        "sha256": "d3919684da8d4278f2974219bb2a783bbe305b9e460c4ad4087382bcd1e82f87"
+      }
+    ]
+  },
+  "depth8.yaml": {
+    "directory": "depth8-png",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/depth8-png.zip",
+    "label_format": "depth PNG",
+    "root": "C:\\r22a7\\datasets\\depth8-png",
+    "config_sha256": "b61e438a11da71b57a7ecc26550ba0b136641d1097ffa0247df375480b230aa6",
+    "images_by_split": {
+      "train": 4,
+      "val": 4,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "data.yaml",
+        "bytes": 600,
+        "sha256": "339a4fc68a2bd4be681114f0523e3932170a1d387849160ae7b2d9b8bab82ead"
+      },
+      {
+        "file": "depth/train/kv1_NYUdata_NYU0448.png",
+        "bytes": 70953,
+        "sha256": "03cb5bb9133eb4c15db502d701b2c6e762a30bc372480eb5f0051bedb95ac7d6"
+      },
+      {
+        "file": "depth/train/kv1_NYUdata_NYU0962.png",
+        "bytes": 105876,
+        "sha256": "6fc27edf50cff2694fc3e4dab1df6f95ef4b7b044b20790ce5769bd3509c6d61"
+      },
+      {
+        "file": "depth/train/kv2_kinect2data_000162_2014-05-16_20-23-47_260595134347_rgbf000089-resize.png",
+        "bytes": 166484,
+        "sha256": "ce7d70550456c139fb9dbb79a6f418ec5e1199475d30847cd0bbbfa700ccb20a"
+      },
+      {
+        "file": "depth/train/kv2_kinect2data_000410_2014-06-04_19-24-42_260595134347_rgbf000342-resize.png",
+        "bytes": 156584,
+        "sha256": "0f5b917e77c29b60f61e23f0f49662604a91c68b37bce33934368f2083258b21"
+      },
+      {
+        "file": "depth/val/kv1_NYUdata_NYU0451.png",
+        "bytes": 103101,
+        "sha256": "fc67ce0e0b0c4ba8e422b1a7e045a04f1ba9fd3d53a860ea0ac93ca80e1a36c1"
+      },
+      {
+        "file": "depth/val/kv1_NYUdata_NYU0532.png",
+        "bytes": 86736,
+        "sha256": "a96b1e490dc5454be4df00fff7c84b6a343f1f3bf3cf43eabbab42541cfdef0d"
+      },
+      {
+        "file": "depth/val/kv2_kinect2data_000165_2014-05-16_20-34-36_260595134347_rgbf000130-resize.png",
+        "bytes": 142101,
+        "sha256": "cb3ec2b8530eff39f646269d392d73b77889fde5a1413dac69e4686d2ccff3a9"
+      },
+      {
+        "file": "depth/val/kv2_kinect2data_002499_2014-05-25_16-55-43_094959634447_rgbf000208-resize.png",
+        "bytes": 165877,
+        "sha256": "e92d54af83ba6f625e2c404c393695f4c9b8b88188e556edd6bdf4ce95b62eb9"
+      },
+      {
+        "file": "images/train/kv1_NYUdata_NYU0448.jpg",
+        "bytes": 46916,
+        "sha256": "71f98b5ef7ab10cc1eaaa74cf19b8d8f0e292bb47e1f369dd8b7bb6d3d9597e5"
+      },
+      {
+        "file": "images/train/kv1_NYUdata_NYU0962.jpg",
+        "bytes": 61561,
+        "sha256": "aac9cbf660f1711f99dc9bccddb06f246bdaf326d6f08756a181d71f6c4e4456"
+      },
+      {
+        "file": "images/train/kv2_kinect2data_000162_2014-05-16_20-23-47_260595134347_rgbf000089-resize.jpg",
+        "bytes": 60422,
+        "sha256": "4f6740b9446f36fd729c62ba3728a820a176f043e1da6b19b2009eb197430f17"
+      },
+      {
+        "file": "images/train/kv2_kinect2data_000410_2014-06-04_19-24-42_260595134347_rgbf000342-resize.jpg",
+        "bytes": 69263,
+        "sha256": "4ff169343d5049570f93018dc2455ea953b1fd1dde98f559d01676caf9c2984d"
+      },
+      {
+        "file": "images/val/kv1_NYUdata_NYU0451.jpg",
+        "bytes": 53334,
+        "sha256": "5c6ea1451bb4ca9c2275838964727c10c03d8a4521624ad2e984af0c39e8e65b"
+      },
+      {
+        "file": "images/val/kv1_NYUdata_NYU0532.jpg",
+        "bytes": 48781,
+        "sha256": "ce9fd9d6f44c042a17da8886f739d6ac706cca86da5d4cf5df9ee0be580c97a5"
+      },
+      {
+        "file": "images/val/kv2_kinect2data_000165_2014-05-16_20-34-36_260595134347_rgbf000130-resize.jpg",
+        "bytes": 58070,
+        "sha256": "cb7ae534f0a76df42cfb63868fabab4ca0ae8a74b4d72035ce2b778e731d9ccf"
+      },
+      {
+        "file": "images/val/kv2_kinect2data_002499_2014-05-25_16-55-43_094959634447_rgbf000208-resize.jpg",
+        "bytes": 56314,
+        "sha256": "2bc2073b525f9cdf99982d6c95af9da563914f6f3d1cbf5251e95e65207b3ed6"
+      }
+    ]
+  },
+  "imagenet10": {
+    "directory": "imagenet10",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/imagenet10.zip",
+    "label_format": "class folders",
+    "root": "C:\\r22a7\\datasets\\imagenet10",
+    "config_sha256": null,
+    "images_by_split": {
+      "train": 12,
+      "val": 12,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "train/n01440764/n01440764_2923 copy 2.JPEG",
+        "bytes": 3654,
+        "sha256": "e89bc6b45c8783d410646f34e79c1731f3c779acd89965bf1580fe95c69efa79"
+      },
+      {
+        "file": "train/n01440764/n01440764_2923 copy.JPEG",
+        "bytes": 3654,
+        "sha256": "e89bc6b45c8783d410646f34e79c1731f3c779acd89965bf1580fe95c69efa79"
+      },
+      {
+        "file": "train/n01440764/n01440764_2923.JPEG",
+        "bytes": 3654,
+        "sha256": "e89bc6b45c8783d410646f34e79c1731f3c779acd89965bf1580fe95c69efa79"
+      },
+      {
+        "file": "train/n01443537/n01443537_22323.JPEG",
+        "bytes": 1490,
+        "sha256": "d628b7c08a891ef4a5c8765a4f751d1db01adaa02149f291082e4f72f624b995"
+      },
+      {
+        "file": "train/n01484850/n01484850_7967.JPEG",
+        "bytes": 1436,
+        "sha256": "c81563863af594db163a4d6666bdc131dcc8008c748062d13bf195db31a7ff93"
+      },
+      {
+        "file": "train/n01491361/n01491361_2692.JPEG",
+        "bytes": 1329,
+        "sha256": "7a6f71f9b8439817e0fed3a249189bab839918ba953378504867ce3d603393a5"
+      },
+      {
+        "file": "train/n01494475/n01494475_16184.JPEG",
+        "bytes": 1445,
+        "sha256": "adceb983d1246c3e0fe09145bc7260fe0c85f870cd3c766355ae7fbe5cd22e47"
+      },
+      {
+        "file": "train/n01496331/n01496331_33488.JPEG",
+        "bytes": 2584,
+        "sha256": "b7b83b75c9cf84aeb1d648edcf8ae85515e62fcf1fef45fba94a736a57bc0a75"
+      },
+      {
+        "file": "train/n01498041/n01498041_4566.JPEG",
+        "bytes": 4055,
+        "sha256": "a8aa7c33e3232f091fb3e75b36285c8220513c25df6702b038377c2c8a47b29b"
+      },
+      {
+        "file": "train/n01514668/n01514668_23019.JPEG",
+        "bytes": 4158,
+        "sha256": "5e36993a6bb9b0917a1503c041c26cbe33acfe99719985dedcceb8b651f98b4d"
+      },
+      {
+        "file": "train/n01514859/n01514859_3376.JPEG",
+        "bytes": 4112,
+        "sha256": "bb8926475d22154f43dccdeab4125baad4a7831addc72bff1e2422943654c9c6"
+      },
+      {
+        "file": "train/n01518878/n01518878_42327.JPEG",
+        "bytes": 3916,
+        "sha256": "e5b4ad5e2c97ef3e50dc12107da67588d9d9ec80a3034ef20f995c20ce70408a"
+      },
+      {
+        "file": "val/n01440764/ILSVRC2012_val_00041939.JPEG",
+        "bytes": 3677,
+        "sha256": "d5f97131d20a9305875f35b44013fea231f1afbe4cc35de29db320870c40eaf4"
+      },
+      {
+        "file": "val/n01443537/ILSVRC2012_val_00002241 copy 2.JPEG",
+        "bytes": 2562,
+        "sha256": "d0ea314a491f9c3572549b4a89db6d005b786b1a38f33037aacc5e2e86bc5168"
+      },
+      {
+        "file": "val/n01443537/ILSVRC2012_val_00002241 copy.JPEG",
+        "bytes": 2562,
+        "sha256": "d0ea314a491f9c3572549b4a89db6d005b786b1a38f33037aacc5e2e86bc5168"
+      },
+      {
+        "file": "val/n01443537/ILSVRC2012_val_00002241.JPEG",
+        "bytes": 2562,
+        "sha256": "d0ea314a491f9c3572549b4a89db6d005b786b1a38f33037aacc5e2e86bc5168"
+      },
+      {
+        "file": "val/n01484850/ILSVRC2012_val_00044052.JPEG",
+        "bytes": 2465,
+        "sha256": "1c11003a2cba9db6f991e90c57165ae25b250f0be11c846ba12c3f48a801036a"
+      },
+      {
+        "file": "val/n01491361/ILSVRC2012_val_00030926.JPEG",
+        "bytes": 1688,
+        "sha256": "eb2cad6f857b09e6eb012de7f2253329cb7c2faa663c6f856d4aadb288ee873f"
+      },
+      {
+        "file": "val/n01494475/ILSVRC2012_val_00021325.JPEG",
+        "bytes": 3091,
+        "sha256": "bdeab0afc3270972ff29e80a8564e418e5ecb579e32478edba88852be22c245b"
+      },
+      {
+        "file": "val/n01496331/ILSVRC2012_val_00042751.JPEG",
+        "bytes": 1967,
+        "sha256": "e577ddf3129daccf31f77039cfc539a3fe3b9e40d5af8e3169241fd3371ef40a"
+      },
+      {
+        "file": "val/n01498041/ILSVRC2012_val_00006402.JPEG",
+        "bytes": 2640,
+        "sha256": "93da6852b1196f4f1405108770aba45036cc45262cd3ee005c1d923703f3b1c0"
+      },
+      {
+        "file": "val/n01514668/ILSVRC2012_val_00003606.JPEG",
+        "bytes": 3973,
+        "sha256": "f7bfe4994ea335bb47fa514a234a2963c81b2e7038623dc3f783241376ba96e2"
+      },
+      {
+        "file": "val/n01514859/ILSVRC2012_val_00021430.JPEG",
+        "bytes": 4177,
+        "sha256": "7d8a25dbd1b53797208262aed8df3c8c68f2898dc571f2c5e2891f3dc42f41d0"
+      },
+      {
+        "file": "val/n01518878/ILSVRC2012_val_00017839.JPEG",
+        "bytes": 3041,
+        "sha256": "cddca8d4550a8c57c4834a2734ea02fb98018c3f50ee52dbbc1cc04410437d09"
+      }
+    ]
+  },
+  "coco8-pose.yaml": {
+    "directory": "coco8-pose",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco8-pose.zip",
+    "label_format": "YOLO keypoints",
+    "root": "C:\\r22a7\\datasets\\coco8-pose",
+    "config_sha256": "a1a172cfaebc80951f88bf3752578949c87a50d57e6e288bdab2d333a46b64fb",
+    "images_by_split": {
+      "train": 4,
+      "val": 4,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "images/train/000000000036.jpg",
+        "bytes": 40774,
+        "sha256": "93ab11806734823654c6736bfe5b8f491e04b8c2829f7051504a4975722e1763"
+      },
+      {
+        "file": "images/train/000000000049.jpg",
+        "bytes": 25690,
+        "sha256": "e517bbadd10675f54a3920ec062aca34774ffa29c4808370030539b8fce6e857"
+      },
+      {
+        "file": "images/train/000000000077.jpg",
+        "bytes": 32796,
+        "sha256": "b42cb3f15e907118dbadefef31392689df781ae31de47141619885c794cf2554"
+      },
+      {
+        "file": "images/train/000000000086.jpg",
+        "bytes": 60878,
+        "sha256": "bfbae4bbfe2962ae63eff099e705a7689d8bfbdc3de5eedc148c74a9fdda3c43"
+      },
+      {
+        "file": "images/val/000000000110.jpg",
+        "bytes": 36084,
+        "sha256": "0ca98188ebd62c614c0e4a53c3f6e7e9d5467ec94234fd786e193d1ab7520cc7"
+      },
+      {
+        "file": "images/val/000000000113.jpg",
+        "bytes": 34380,
+        "sha256": "00491a5426146b62e36b65c4e36b6fc1163e7fec0c455a9ca9f13ec1e4223325"
+      },
+      {
+        "file": "images/val/000000000136.jpg",
+        "bytes": 20264,
+        "sha256": "5ca2dd573841d8f5958e02d03aebc2fe399e5d09ef28c9ac131cc40fc018b1c1"
+      },
+      {
+        "file": "images/val/000000000151.jpg",
+        "bytes": 69491,
+        "sha256": "1cf24f85cc0edba58c9966ac4aa8c339ac53f08c605bbf4af631bad1b58d27d6"
+      },
+      {
+        "file": "labels/train/000000000036.txt",
+        "bytes": 497,
+        "sha256": "df87a731cc9d1fc602d8d614c7ab5438b2e4762bd3076f62f3a8e9a32106f592"
+      },
+      {
+        "file": "labels/train/000000000049.txt",
+        "bytes": 994,
+        "sha256": "00d1d1f31f0b73cb04943288c51ef37432cc82138a21933981ca9c1c09b8e6d3"
+      },
+      {
+        "file": "labels/train/000000000077.txt",
+        "bytes": 1491,
+        "sha256": "1054bd624b61bac7ea765ca9348fb1f06021da1042955d241e649bea8a5f25bd"
+      },
+      {
+        "file": "labels/train/000000000086.txt",
+        "bytes": 497,
+        "sha256": "a92f291aa47374a2d8544d8a6deea427c44b150d83212b7b7beaaa1df19eaf48"
+      },
+      {
+        "file": "labels/val/000000000110.txt",
+        "bytes": 3976,
+        "sha256": "dc7a314bf28b8734c02ae03d79d3c86edf2d9792f7720f2ea8f060daa9045229"
+      },
+      {
+        "file": "labels/val/000000000113.txt",
+        "bytes": 1491,
+        "sha256": "9578732424486f1d691d6940ab727f79525e1dee9cbfd7f8ecdf87de0346e10e"
+      },
+      {
+        "file": "labels/val/000000000136.txt",
+        "bytes": 994,
+        "sha256": "126ac28d0e53595d0ca0ae0db53bb2d842e828217000fab36b20039a7192d624"
+      },
+      {
+        "file": "labels/val/000000000151.txt",
+        "bytes": 497,
+        "sha256": "1a439953e1158e138e1c4a59f290024cf61083fd71fc58544d96b466a1913b95"
+      }
+    ]
+  },
+  "dota8.yaml": {
+    "directory": "dota8",
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/dota8.zip",
+    "label_format": "YOLO oriented quadrilaterals",
+    "root": "C:\\r22a7\\datasets\\dota8",
+    "config_sha256": "5bfdc1729f1d44778e2f45455ac69a3445eaf0a8f63f3818c15110a9e3ad36a4",
+    "images_by_split": {
+      "train": 4,
+      "val": 4,
+      "test": 0
+    },
+    "files": [
+      {
+        "file": "images/train/P0861__1024__0___1648.jpg",
+        "bytes": 302003,
+        "sha256": "66520d816a3b3486bf8e5d06c6522379464bbe27465197b79b7fe9b710c59fa7"
+      },
+      {
+        "file": "images/train/P1053__1024__0___90.jpg",
+        "bytes": 397704,
+        "sha256": "83e3ae1f20298ad8defc6da4dc14a20afe48960b66cf0edb93d95b75d451192a"
+      },
+      {
+        "file": "images/train/P1142__1024__0___824.jpg",
+        "bytes": 93421,
+        "sha256": "fe9506b65985e185e1997493216ee9d4660b5905a1aeb7ae1db40aeac299618c"
+      },
+      {
+        "file": "images/train/P1161__1024__3296___1648.jpg",
+        "bytes": 137735,
+        "sha256": "55fb209a628afc9b96b6b10a0e903fc377bc879766eaeffa95e70432e22b8c17"
+      },
+      {
+        "file": "images/val/P1470__1024__3296___1648.jpg",
+        "bytes": 111845,
+        "sha256": "70f74153fdf528b45df34609b4fe0d56f5e1a28832a8bf2552bad4f90dea1462"
+      },
+      {
+        "file": "images/val/P1571__1024__2976___0.jpg",
+        "bytes": 102768,
+        "sha256": "106989c8abe610e280a5da60d57b631979eaa8e2ed799392771a0abb7daea094"
+      },
+      {
+        "file": "images/val/P1580__1024__824___824.jpg",
+        "bytes": 78973,
+        "sha256": "a8d0fc5d08edadc88f3f7839cf38514df3791a9141ea54e307c042cf8fd9bcbd"
+      },
+      {
+        "file": "images/val/P1724__1024__0___824.jpg",
+        "bytes": 104919,
+        "sha256": "a745750f3d635a89ae6ecca443eec832516a92c9091a24dace54d9288e679bab"
+      },
+      {
+        "file": "labels/train/P0861__1024__0___1648.txt",
+        "bytes": 8091,
+        "sha256": "9f210e94962eb143e6243fc459d6fa1b20e5c8f9211e926c58a57d20edba4120"
+      },
+      {
+        "file": "labels/train/P1053__1024__0___90.txt",
+        "bytes": 957,
+        "sha256": "da5900a48ae33e9695b9925bb66e467715496c8eb9105fab85bad970cc307eaf"
+      },
+      {
+        "file": "labels/train/P1142__1024__0___824.txt",
+        "bytes": 71,
+        "sha256": "2a5d5b8b27fb2acfc5ca6dab472c38b62ca3e8fd6e59e6b0b10c8186bf0404fe"
+      },
+      {
+        "file": "labels/train/P1161__1024__3296___1648.txt",
+        "bytes": 69,
+        "sha256": "6ac5b3a90a706be38cd60310420721486739e2d3eaf201346d4037496595be39"
+      },
+      {
+        "file": "labels/val/P1470__1024__3296___1648.txt",
+        "bytes": 297,
+        "sha256": "2cdc0f7b972ec2a692d881f55bb5366cb54ca63af333efc0408afeed574fcae9"
+      },
+      {
+        "file": "labels/val/P1571__1024__2976___0.txt",
+        "bytes": 72,
+        "sha256": "3d1b6251ca4a86044eb51e5f9978abfab62930cb62869755a6c8bc49ac59825c"
+      },
+      {
+        "file": "labels/val/P1580__1024__824___824.txt",
+        "bytes": 145,
+        "sha256": "d5e9f0b7e455ed3d50f91275398284867fa50d1174553df36fce576bffd1cfe5"
+      },
+      {
+        "file": "labels/val/P1724__1024__0___824.txt",
+        "bytes": 73,
+        "sha256": "82f39146878b439dfac76c11f3f7db2a4b48360eec3c2087a8b7f79ddaa206cd"
+      }
+    ]
+  }
+}

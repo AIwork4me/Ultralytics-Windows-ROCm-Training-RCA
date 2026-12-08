@@ -1,0 +1,97 @@
+{
+  "model_id": "yolo26m-pose",
+  "amp": {
+    "amp_evidence_status": "PASS",
+    "harness_status_actual": "PASS",
+    "training_detail_status_actual": "PASS",
+    "evaluation_status_actual": "PASS",
+    "evaluation_recovery_declared": false,
+    "reload_evaluation_audit_status": "PASS",
+    "fp16_gpu_activation_calls": 96,
+    "optimizer_step_attempts": 12,
+    "effective_sampled_parameter_updates": 7,
+    "natural_overflow_attempts": 5,
+    "verified_overflow_skips": 5,
+    "overflow_path_coverage": "EXERCISED_VERIFIED",
+    "completed_epochs": 3,
+    "actual_batch": 1,
+    "actual_nbs": 1,
+    "finite_loss_batches": 12,
+    "step_events_match_jsonl": true,
+    "best_checkpoint_sha256": "7683cf5321f72eacb0b0050cd90d25b16bd02c358db65c13a552c027809995fe",
+    "evaluation_sha_matches_best": true,
+    "cleanup_evidence_status": "NO_KNOWN_SURVIVORS",
+    "complete_case_evidence_status": "PASS",
+    "attempt": "size-m-amp-matrix-001/yolo26m-pose",
+    "status": "PASS",
+    "optimizer_requested": "auto",
+    "optimizer_resolved": "AdamW",
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "seed": 7731,
+    "nbs": 1,
+    "imgsz": 320,
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26m-pose.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26m-pose.pt",
+      "sha256": "2fbf16367022256a226035695c5c389384c6706e8bb8ab8fcd0e7976f05443c4",
+      "bytes": 49036866,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\size-m-amp-matrix-001\\yolo26m-pose\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "7683cf5321f72eacb0b0050cd90d25b16bd02c358db65c13a552c027809995fe",
+      "bytes": 48945602
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\size-m-amp-matrix-001\\yolo26m-pose\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "806b4b98a36ded65ee1dada2d235c5debe3bbf4e1b39da81e65616853f3d1a2e",
+      "bytes": 48945602
+    },
+    "reload_error": null,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "evidence": {
+      "detail": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/case/train-detail.json",
+        "original_sha256": "9c0abab1e11bb22f62653631fbf229d4b0732a96bb9b7b2c03a3ad3a97f38c0d"
+      },
+      "case_receipt": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/case/result.json",
+        "original_sha256": "c40169817733d9ed28e1a2824a26e01a78e5099397bfdb078206c28092740f59"
+      },
+      "supervisor": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/supervisor-result.json",
+        "original_sha256": "c9e8c84f4d4252ec1f8c1f12bb4c6a77130269e313cc278e4e6de152ef1f34c1"
+      },
+      "evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/case/independent-eval/result.json",
+        "original_sha256": "3507841cea3edd2204fd1000ad0c0c5bf4e5e8de98c79307d46be9ea946fd7a3"
+      },
+      "original_evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/case/independent-eval/result.json",
+        "original_sha256": "3507841cea3edd2204fd1000ad0c0c5bf4e5e8de98c79307d46be9ea946fd7a3"
+      },
+      "events": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/case/training-events.jsonl",
+        "original_sha256": "b3cf4b1d1c85501469c18d1e3b0d794b9d571b762744af8b27481bdc7a841394"
+      },
+      "envelope": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/envelope.json",
+        "original_sha256": "02c9745ad57553fee842db0995b1d45a0c396fbacb3357c638835968bf1bfbe8"
+      },
+      "args_yaml": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-pose/training/case/runs/train/args.yaml",
+        "original_sha256": "7fd92977e26ec5491f711f8b0f72ba9c13a5ec304a1ac99e5207b98fcae001a2"
+      }
+    }
+  },
+  "resume": null,
+  "official_depth": null
+}

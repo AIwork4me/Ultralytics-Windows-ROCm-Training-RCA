@@ -1,0 +1,24 @@
+{
+  "schema_version": "r22a7-run-envelope-v1",
+  "status": "CHILD_EXIT_0",
+  "start_utc": "2026-12-08T07:59:29.519435+00:00",
+  "command": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "C:\\wr1202\\stage\\mainline-training-native-20261204-004\\source\\scripts\\r22a7_gfx1201\\run_case.py",
+    "_child",
+    "--config",
+    "C:\\r24d08\\cases\\yolo26m-cls\\20261208T075929519435Z-0a2d4154\\config.json"
+  ],
+  "cwd": "C:\\wr1202\\stage\\mainline-training-native-20261204-004\\source",
+  "parent_pid": 6132,
+  "preflight_sha256": "6f08fef74bedbc3f1cbe0734dd5c3f94df11f1ca3b5bdbf211b433fbf3d08290",
+  "wheel_lock_sha256": "12030c2c69e0c1e9b43de5f517ebc27994cdad38971ee6ebb83a6fc8c9088c6e",
+  "git_source": "6565026e88ad2fde3da485a4d262568e5eda2569",
+  "child_pid": 9324,
+  "exit_code": 0,
+  "finish_utc": "2026-12-08T07:59:57.225576+00:00",
+  "duration_seconds": 27.703,
+  "stdout_sha256": "215d9586d48cdf2f0ce61fd52000f192cdbff1ae5fea76d823b53c7e90c68d11",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "child_result_sha256": "985ec9c787519f0f445ef9662200fa5bc228f9d90f5e41b6ec9fedbd05644c4e"
+}

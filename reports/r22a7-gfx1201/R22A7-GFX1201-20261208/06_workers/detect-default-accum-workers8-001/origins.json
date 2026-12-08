@@ -1,0 +1,72 @@
+[
+  {
+    "member": "training/envelope.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/envelope.json",
+    "original_bytes": 35611,
+    "original_sha256": "816c88fe22a1878507c83257a1362133ec2d39173f58133ab6c84da4cccd3a11",
+    "public": "redacted/training/envelope.json",
+    "public_bytes": 35602,
+    "public_sha256": "dbe4686aebb12d615122400bd95c25c8f19d6b11779509feeed20ccf71407bb1",
+    "profile_replacements": 9
+  },
+  {
+    "member": "training/case/result.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/case/result.json",
+    "original_bytes": 121817,
+    "original_sha256": "ffa6853421947d1503e8c3259c69669b28152cd6e30190880ad1ceb8d8253386",
+    "public": "redacted/training/case/result.json",
+    "public_bytes": 121775,
+    "public_sha256": "26757c41f58d5adbcb1aa994551f62ca53c3c610e6cb5ffd9279ef0c82836909",
+    "profile_replacements": 42
+  },
+  {
+    "member": "training/case/dataset-files.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/case/dataset-files.json",
+    "original_bytes": 128682,
+    "original_sha256": "34c16c86abc23e4f74ca9988c67fa9647a9d6c7a40a8fb119338e36c62a8b6cd",
+    "public": "original/training/case/dataset-files.json",
+    "public_bytes": 128682,
+    "public_sha256": "34c16c86abc23e4f74ca9988c67fa9647a9d6c7a40a8fb119338e36c62a8b6cd",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/case/runs/train/args.yaml",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/case/runs/train/args.yaml",
+    "original_bytes": 1917,
+    "original_sha256": "8846334afdd1b3ebca6bc34097fd79c75512c8e744204ec925bfa9825e6b7159",
+    "public": "redacted/training/case/runs/train/args.yaml",
+    "public_bytes": 1918,
+    "public_sha256": "b5c2e0742f8330feba421b37a6af5f74114a0928ba27113eca5812eb394cbe0b",
+    "profile_replacements": 1
+  },
+  {
+    "member": "training/case/runs/train/results.csv",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/case/runs/train/results.csv",
+    "original_bytes": 812,
+    "original_sha256": "041d4ecb929ad488348d48422a8919aa351fd44fe1cb884e0bcf029ac1d7f4f3",
+    "public": "original/training/case/runs/train/results.csv",
+    "public_bytes": 812,
+    "public_sha256": "041d4ecb929ad488348d48422a8919aa351fd44fe1cb884e0bcf029ac1d7f4f3",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/stdout.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/stdout.raw",
+    "original_bytes": 27730,
+    "original_sha256": "131c0a054aa5762ae6200ec890796654fd250a113b3fcf02758c21bab033e43a",
+    "public": "redacted/training/stdout.raw",
+    "public_bytes": 27731,
+    "public_sha256": "f8fd93435ebfc23773a1157e2ff6ed27033dc7d977d307a6b5baa6e09d8db1ad",
+    "profile_replacements": 1
+  },
+  {
+    "member": "training/stderr.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-default-accum-workers8-001/training/stderr.raw",
+    "original_bytes": 1105,
+    "original_sha256": "3b18876b644b9e400e85924591d01e8a082072d615931ae4078ce3d1fdb53827",
+    "public": "original/training/stderr.raw",
+    "public_bytes": 1105,
+    "public_sha256": "3b18876b644b9e400e85924591d01e8a082072d615931ae4078ce3d1fdb53827",
+    "profile_replacements": 0
+  }
+]

@@ -1,0 +1,221 @@
+{
+  "model_id": "yolo26m-depth",
+  "amp": {
+    "amp_evidence_status": "PASS",
+    "harness_status_actual": "PASS",
+    "training_detail_status_actual": "PASS",
+    "evaluation_status_actual": "PASS",
+    "evaluation_recovery_declared": false,
+    "reload_evaluation_audit_status": "PASS",
+    "fp16_gpu_activation_calls": 96,
+    "optimizer_step_attempts": 12,
+    "effective_sampled_parameter_updates": 8,
+    "natural_overflow_attempts": 4,
+    "verified_overflow_skips": 4,
+    "overflow_path_coverage": "EXERCISED_VERIFIED",
+    "completed_epochs": 3,
+    "actual_batch": 1,
+    "actual_nbs": 1,
+    "finite_loss_batches": 12,
+    "step_events_match_jsonl": true,
+    "best_checkpoint_sha256": "6b588acd3895642a67e3a92c2052886562808232afede210c3dea8d94ffd190d",
+    "evaluation_sha_matches_best": true,
+    "cleanup_evidence_status": "NO_KNOWN_SURVIVORS",
+    "complete_case_evidence_status": "PASS",
+    "attempt": "size-m-amp-matrix-001/yolo26m-depth",
+    "status": "PASS",
+    "optimizer_requested": "auto",
+    "optimizer_resolved": "AdamW",
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "seed": 7731,
+    "nbs": 1,
+    "imgsz": 384,
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26m-depth.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26m-depth.pt",
+      "sha256": "c0ff310571f0f159436e95a2a4fa3f8c40e1fbf36fac66a211347bd189990165",
+      "bytes": 46926343,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\size-m-amp-matrix-001\\yolo26m-depth\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "6b588acd3895642a67e3a92c2052886562808232afede210c3dea8d94ffd190d",
+      "bytes": 44518700
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\size-m-amp-matrix-001\\yolo26m-depth\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "d665586fb4b9d821cc578b2e565268085f4c0d205a6017ff4f037751f86319e9",
+      "bytes": 44518700
+    },
+    "reload_error": null,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "evidence": {
+      "detail": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/case/train-detail.json",
+        "original_sha256": "55c1b48d579edc5b8be345a6ab949c2d6ed03bb13e3b0c745df76f803f514b75"
+      },
+      "case_receipt": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/case/result.json",
+        "original_sha256": "caa017c8a6921ecff29a6ce1da465a066993c4aebb6d99e1e5be740695aa3cc2"
+      },
+      "supervisor": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/supervisor-result.json",
+        "original_sha256": "c4cfcfada0acf7c4ec8f4e7c7d401398e859d28911b7983775f109e06f911e68"
+      },
+      "evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/case/independent-eval/result.json",
+        "original_sha256": "4879dca735ff3568d1ec630d97a81ffdddac671c82d5a1d5ffc0cf9bf60a7b64"
+      },
+      "original_evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/case/independent-eval/result.json",
+        "original_sha256": "4879dca735ff3568d1ec630d97a81ffdddac671c82d5a1d5ffc0cf9bf60a7b64"
+      },
+      "events": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/case/training-events.jsonl",
+        "original_sha256": "54d2416a2c6bd515a9a75006a594a6f5a90babdbea91a8cd1128eae6261146d0"
+      },
+      "envelope": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/envelope.json",
+        "original_sha256": "d78b0148ad80dbde421271e2490fae9b6d03c161dafc7272cd3e9a4a949ed3a7"
+      },
+      "args_yaml": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/size-m-amp-matrix-001/yolo26m-depth/training/case/runs/train/args.yaml",
+        "original_sha256": "850772958f0ad8f26727b08a970f546146ca90ac643de1ecba0306bc0c87d4fc"
+      }
+    }
+  },
+  "resume": null,
+  "official_depth": {
+    "status": "PASS",
+    "attempt": "yolo26m-depth-official-finetune",
+    "recipe": {
+      "optimizer": "AdamW",
+      "lr0": 0.0001,
+      "warmup_bias_lr": 0.0001,
+      "seed": 7731,
+      "nbs": 1,
+      "batch": 1,
+      "amp": true,
+      "workers": 0,
+      "imgsz": 384
+    },
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26m-depth.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26m-depth.pt",
+      "sha256": "c0ff310571f0f159436e95a2a4fa3f8c40e1fbf36fac66a211347bd189990165",
+      "bytes": 46926343,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\official-pretrained-depth-finetune-001\\yolo26m-depth-official-finetune\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "ca197588c989609e92a8c1e57439583bdb2cfdef816a9fd3cd5ffe0ba2aee3fd",
+      "bytes": 44518764
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\official-pretrained-depth-finetune-001\\yolo26m-depth-official-finetune\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "406ff9d3b6c7e8a1525ebfdb7931afbd702212c4d53c06ab883fd54952dfcdbf",
+      "bytes": 44518764
+    },
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "optimizer_attempts": 12,
+    "effective_updates": 8,
+    "fp16_gpu_activation_calls": 96,
+    "finite_loss_batches": 12,
+    "verified_overflow_skips": 4,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "pixels": {
+      "raw_nn": {
+        "name": "output",
+        "shape": [
+          1,
+          1,
+          96,
+          96
+        ],
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "numel": 9216,
+        "finite": true,
+        "finite_count": 9216,
+        "nan_count": 0,
+        "positive_inf_count": 0,
+        "negative_inf_count": 0,
+        "finite_min": 4.082298755645752,
+        "finite_max": 25.86607551574707,
+        "finite_max_abs": 25.86607551574707,
+        "payload_sha256": "aafc2edb2deba63ec87dcfba738482a4d6772004b32e0c9848cfc6c5510d1650",
+        "archival_dtype": "float32",
+        "bfloat16_archive_converted_to_float32": false,
+        "saved_npy": "raw-000.npy",
+        "saved_file_sha256": "14a6c270ca9607747e9edbd74c836ee344e6b42dc7cd74f9c1ff21367c70f042"
+      },
+      "standard_postprocess": {
+        "index": 0,
+        "orig_shape": [
+          1080,
+          810
+        ],
+        "shape": [
+          1080,
+          810
+        ],
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "numel": 874800,
+        "finite": true,
+        "finite_count": 874800,
+        "nan_count": 0,
+        "positive_inf_count": 0,
+        "negative_inf_count": 0,
+        "finite_min": 4.082298755645752,
+        "finite_max": 25.85888671875,
+        "finite_max_abs": 25.85888671875,
+        "payload_sha256": "9cb62c75995c8e793e7f31164a7ea81ba7d52abb33d021b5d5cf9bf4ce378734",
+        "archival_dtype": "float32",
+        "bfloat16_archive_converted_to_float32": false,
+        "saved_npy": "standard-depth-00.npy",
+        "saved_file_sha256": "7f38797b2b27ce99011dd775fe958f6514bed3d745cdd9cc8776ae4c36e5a2d4"
+      }
+    },
+    "evidence": {
+      "detail": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/train-detail.json",
+        "original_sha256": "2372f3f88ed92871de66564060b8fc73fb84056bff613d124a59cadbf73dfef2"
+      },
+      "events": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/training-events.jsonl",
+        "original_sha256": "a4c192f2850fa6dfd4ad888834fd16f45f32d0fb92364b9a2c65c334ab6caaf1"
+      },
+      "reload": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/independent-eval/result.json",
+        "original_sha256": "f3a79c25eeab9b6bc4a447d1e851aa204febffe3c5b105579b63d67e903d7b51"
+      },
+      "diagnostic": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26m-depth/diagnostic.json",
+        "original_sha256": "686b875fe663203b19bb3bbe2ecf5677ca36ec1ab3034621f221353f77adce1b"
+      },
+      "pixels_raw": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26m-depth/raw-nn.json",
+        "original_sha256": "cb4119a669f2071f4f0feddcdb2b0c4e3d8c9f5db7a1b8df5acd542e8be41c0f"
+      },
+      "pixels_postprocessed": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26m-depth/standard-postprocess.json",
+        "original_sha256": "0cd38703b1a46ccc9832154c956a656832123d3a3e07ec3810382495aaceee89"
+      }
+    }
+  }
+}

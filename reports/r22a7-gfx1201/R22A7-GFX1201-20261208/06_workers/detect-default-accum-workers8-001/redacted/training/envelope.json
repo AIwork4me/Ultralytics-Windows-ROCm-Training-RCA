@@ -1,0 +1,1234 @@
+{
+  "schema": "rdna4-owned-process-v2",
+  "status": "PASS",
+  "command": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "C:\\r22a7\\validation-harness-v3\\train_case.py",
+    "--model",
+    "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+    "--data",
+    "coco128.yaml",
+    "--sample",
+    "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+    "--epochs",
+    "5",
+    "--imgsz",
+    "320",
+    "--batch",
+    "8",
+    "--workers",
+    "8",
+    "--precision",
+    "amp",
+    "--seed",
+    "7731",
+    "--out-dir",
+    "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+    "--device",
+    "0"
+  ],
+  "start_utc": "2026-11-27T08:24:40.733455+00:00",
+  "parent_pid": 9296,
+  "baseline": {
+    "status": "OBSERVED",
+    "utc": "2026-11-27T08:24:44.065363+00:00",
+    "monotonic": 14381.187,
+    "observer_pid": 9296,
+    "python_processes": [
+      {
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "C:\\r22a7\\job_worker.py",
+          "C:/r22a7/detect-default-accum-workers8-001-spec.json"
+        ],
+        "ppid": 8108,
+        "pid": 5460,
+        "create_time": 1795767880.5673757,
+        "name": "python.exe"
+      },
+      {
+        "cmdline": [
+          "C:\\r22a7\\resolver\\Scripts\\python.exe",
+          "C:\\r22a7\\job_worker.py",
+          "C:/r22a7/detect-default-accum-workers8-001-spec.json"
+        ],
+        "ppid": 9236,
+        "pid": 8108,
+        "create_time": 1795767880.5535288,
+        "name": "python.exe"
+      },
+      {
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "C:\\r22a7\\validation-harness-v3\\supervise_case.py",
+          "--model",
+          "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+          "--data",
+          "coco128.yaml",
+          "--sample",
+          "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+          "--epochs",
+          "5",
+          "--batch",
+          "8",
+          "--workers",
+          "8",
+          "--precision",
+          "amp",
+          "--device",
+          "0",
+          "--out-dir",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001"
+        ],
+        "ppid": 10080,
+        "pid": 9296,
+        "create_time": 1795767880.6349657,
+        "name": "python.exe"
+      },
+      {
+        "cmdline": [
+          "C:\\r22a7\\venv\\Scripts\\python.exe",
+          "C:\\r22a7\\validation-harness-v3\\supervise_case.py",
+          "--model",
+          "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+          "--data",
+          "coco128.yaml",
+          "--sample",
+          "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+          "--epochs",
+          "5",
+          "--batch",
+          "8",
+          "--workers",
+          "8",
+          "--precision",
+          "amp",
+          "--device",
+          "0",
+          "--out-dir",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001"
+        ],
+        "ppid": 5460,
+        "pid": 10080,
+        "create_time": 1795767880.62536,
+        "name": "python.exe"
+      }
+    ],
+    "observation_errors": []
+  },
+  "launcher": {
+    "pid": 1848,
+    "ppid": 9296,
+    "create_time": 1795767884.0694423,
+    "name": "python.exe",
+    "cmdline": [
+      "C:\\r22a7\\venv\\Scripts\\python.exe",
+      "C:\\r22a7\\validation-harness-v3\\train_case.py",
+      "--model",
+      "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+      "--data",
+      "coco128.yaml",
+      "--sample",
+      "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+      "--epochs",
+      "5",
+      "--imgsz",
+      "320",
+      "--batch",
+      "8",
+      "--workers",
+      "8",
+      "--precision",
+      "amp",
+      "--seed",
+      "7731",
+      "--out-dir",
+      "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+      "--device",
+      "0"
+    ]
+  },
+  "child_pid": 1848,
+  "child_create_time": 1795767884.0694423,
+  "trainer": {
+    "pid": 3516,
+    "ppid": 1848,
+    "create_time": 1795767884.079558,
+    "name": "python.exe",
+    "cmdline": [
+      "C:\\r22a7\\python312\\python.exe",
+      "C:\\r22a7\\validation-harness-v3\\train_case.py",
+      "--model",
+      "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+      "--data",
+      "coco128.yaml",
+      "--sample",
+      "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+      "--epochs",
+      "5",
+      "--imgsz",
+      "320",
+      "--batch",
+      "8",
+      "--workers",
+      "8",
+      "--precision",
+      "amp",
+      "--seed",
+      "7731",
+      "--out-dir",
+      "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+      "--device",
+      "0"
+    ]
+  },
+  "exit_code": 0,
+  "child_receipt": "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\result.json",
+  "child_receipt_sha256": "ffa6853421947d1503e8c3259c69669b28152cd6e30190880ad1ceb8d8253386",
+  "worker_proof": {
+    "status": "PASS",
+    "required": 8,
+    "actual_train_loader_workers": 8,
+    "peak_single_snapshot": {
+      "utc": "2026-11-27T08:26:52.175187+00:00",
+      "count": 16,
+      "workers": [
+        {
+          "pid": 1812,
+          "name": "python.exe",
+          "create_time": 1795767978.7835133,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4444)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 2624,
+          "name": "python.exe",
+          "create_time": 1795767917.700178,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3848)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 3488,
+          "name": "python.exe",
+          "create_time": 1795767977.9812505,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4112)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 3632,
+          "name": "python.exe",
+          "create_time": 1795767917.5800004,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3768)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 4248,
+          "name": "python.exe",
+          "create_time": 1795767978.1971488,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4204)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 5452,
+          "name": "python.exe",
+          "create_time": 1795767978.4237494,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4296)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 6960,
+          "name": "python.exe",
+          "create_time": 1795767918.0566213,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3692)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 7180,
+          "name": "python.exe",
+          "create_time": 1795767978.6639347,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4392)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 7444,
+          "name": "python.exe",
+          "create_time": 1795767917.2412975,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3448)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 7556,
+          "name": "python.exe",
+          "create_time": 1795767917.938023,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3268)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 8144,
+          "name": "python.exe",
+          "create_time": 1795767917.4625463,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3836)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 8152,
+          "name": "python.exe",
+          "create_time": 1795767978.538914,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4340)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 9020,
+          "name": "python.exe",
+          "create_time": 1795767917.352235,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3496)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 9172,
+          "name": "python.exe",
+          "create_time": 1795767917.8176987,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3384)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 9516,
+          "name": "python.exe",
+          "create_time": 1795767978.0900328,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4160)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        },
+        {
+          "pid": 9652,
+          "name": "python.exe",
+          "create_time": 1795767978.3113449,
+          "cmdline": [
+            "C:\\r22a7\\python312\\python.exe",
+            "-s",
+            "-c",
+            "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4244)",
+            "--multiprocessing-fork"
+          ],
+          "ppid": 3516
+        }
+      ]
+    },
+    "note": "Only simultaneous direct trainer children with matching spawn parent_pid count; train/val worker roles are not inferred."
+  },
+  "process_exit": {
+    "survivors_before_cleanup": [],
+    "cleanup": null,
+    "survivors_after_cleanup": [],
+    "known_owned_processes": [
+      {
+        "pid": 1848,
+        "ppid": 9296,
+        "create_time": 1795767884.0694423,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\venv\\Scripts\\python.exe",
+          "C:\\r22a7\\validation-harness-v3\\train_case.py",
+          "--model",
+          "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+          "--data",
+          "coco128.yaml",
+          "--sample",
+          "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+          "--epochs",
+          "5",
+          "--imgsz",
+          "320",
+          "--batch",
+          "8",
+          "--workers",
+          "8",
+          "--precision",
+          "amp",
+          "--seed",
+          "7731",
+          "--out-dir",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+          "--device",
+          "0"
+        ]
+      },
+      {
+        "pid": 3516,
+        "ppid": 1848,
+        "create_time": 1795767884.079558,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "C:\\r22a7\\validation-harness-v3\\train_case.py",
+          "--model",
+          "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+          "--data",
+          "coco128.yaml",
+          "--sample",
+          "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+          "--epochs",
+          "5",
+          "--imgsz",
+          "320",
+          "--batch",
+          "8",
+          "--workers",
+          "8",
+          "--precision",
+          "amp",
+          "--seed",
+          "7731",
+          "--out-dir",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+          "--device",
+          "0"
+        ]
+      },
+      {
+        "pid": 7444,
+        "ppid": 3516,
+        "create_time": 1795767917.2412975,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3448)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 9020,
+        "ppid": 3516,
+        "create_time": 1795767917.352235,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3496)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 8144,
+        "ppid": 3516,
+        "create_time": 1795767917.4625463,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3836)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 3632,
+        "ppid": 3516,
+        "create_time": 1795767917.5800004,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3768)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 2624,
+        "ppid": 3516,
+        "create_time": 1795767917.700178,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3848)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 9172,
+        "ppid": 3516,
+        "create_time": 1795767917.8176987,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3384)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 7556,
+        "ppid": 3516,
+        "create_time": 1795767917.938023,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3268)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 6960,
+        "ppid": 3516,
+        "create_time": 1795767918.0566213,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3692)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 3488,
+        "ppid": 3516,
+        "create_time": 1795767977.9812505,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4112)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 9516,
+        "ppid": 3516,
+        "create_time": 1795767978.0900328,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4160)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 4248,
+        "ppid": 3516,
+        "create_time": 1795767978.1971488,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4204)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 9652,
+        "ppid": 3516,
+        "create_time": 1795767978.3113449,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4244)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 5452,
+        "ppid": 3516,
+        "create_time": 1795767978.4237494,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4296)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 8152,
+        "ppid": 3516,
+        "create_time": 1795767978.538914,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4340)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 7180,
+        "ppid": 3516,
+        "create_time": 1795767978.6639347,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4392)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 1812,
+        "ppid": 3516,
+        "create_time": 1795767978.7835133,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "-s",
+          "-c",
+          "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4444)",
+          "--multiprocessing-fork"
+        ]
+      },
+      {
+        "pid": 2476,
+        "ppid": 3516,
+        "create_time": 1795768041.0895052,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\venv\\Scripts\\python.exe",
+          "C:\\r22a7\\validation-harness-v3\\train_case.py",
+          "--phase",
+          "evaluate",
+          "--model",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\runs\\train\\weights\\best.pt",
+          "--data",
+          "coco128.yaml",
+          "--device",
+          "0",
+          "--sample",
+          "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+          "--imgsz",
+          "320",
+          "--batch",
+          "8",
+          "--workers",
+          "0",
+          "--out-dir",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\independent-eval"
+        ]
+      },
+      {
+        "pid": 9780,
+        "ppid": 2476,
+        "create_time": 1795768041.099053,
+        "name": "python.exe",
+        "cmdline": [
+          "C:\\r22a7\\python312\\python.exe",
+          "C:\\r22a7\\validation-harness-v3\\train_case.py",
+          "--phase",
+          "evaluate",
+          "--model",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\runs\\train\\weights\\best.pt",
+          "--data",
+          "coco128.yaml",
+          "--device",
+          "0",
+          "--sample",
+          "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+          "--imgsz",
+          "320",
+          "--batch",
+          "8",
+          "--workers",
+          "0",
+          "--out-dir",
+          "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\independent-eval"
+        ]
+      }
+    ],
+    "ownership_links": [
+      {
+        "pid": 1848,
+        "create_time": 1795767884.0694423,
+        "observed_parent": null
+      },
+      {
+        "pid": 3516,
+        "create_time": 1795767884.079558,
+        "observed_parent": {
+          "pid": 1848,
+          "create_time": 1795767884.0694423
+        }
+      },
+      {
+        "pid": 7444,
+        "create_time": 1795767917.2412975,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 9020,
+        "create_time": 1795767917.352235,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 8144,
+        "create_time": 1795767917.4625463,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 3632,
+        "create_time": 1795767917.5800004,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 2624,
+        "create_time": 1795767917.700178,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 9172,
+        "create_time": 1795767917.8176987,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 7556,
+        "create_time": 1795767917.938023,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 6960,
+        "create_time": 1795767918.0566213,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 3488,
+        "create_time": 1795767977.9812505,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 9516,
+        "create_time": 1795767978.0900328,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 4248,
+        "create_time": 1795767978.1971488,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 9652,
+        "create_time": 1795767978.3113449,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 5452,
+        "create_time": 1795767978.4237494,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 8152,
+        "create_time": 1795767978.538914,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 7180,
+        "create_time": 1795767978.6639347,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 1812,
+        "create_time": 1795767978.7835133,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 2476,
+        "create_time": 1795768041.0895052,
+        "observed_parent": {
+          "pid": 3516,
+          "create_time": 1795767884.079558
+        }
+      },
+      {
+        "pid": 9780,
+        "create_time": 1795768041.099053,
+        "observed_parent": {
+          "pid": 2476,
+          "create_time": 1795768041.0895052
+        }
+      }
+    ]
+  },
+  "known_owned_processes": [
+    {
+      "pid": 1848,
+      "ppid": 9296,
+      "create_time": 1795767884.0694423,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\venv\\Scripts\\python.exe",
+        "C:\\r22a7\\validation-harness-v3\\train_case.py",
+        "--model",
+        "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+        "--data",
+        "coco128.yaml",
+        "--sample",
+        "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+        "--epochs",
+        "5",
+        "--imgsz",
+        "320",
+        "--batch",
+        "8",
+        "--workers",
+        "8",
+        "--precision",
+        "amp",
+        "--seed",
+        "7731",
+        "--out-dir",
+        "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+        "--device",
+        "0"
+      ]
+    },
+    {
+      "pid": 3516,
+      "ppid": 1848,
+      "create_time": 1795767884.079558,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "C:\\r22a7\\validation-harness-v3\\train_case.py",
+        "--model",
+        "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+        "--data",
+        "coco128.yaml",
+        "--sample",
+        "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+        "--epochs",
+        "5",
+        "--imgsz",
+        "320",
+        "--batch",
+        "8",
+        "--workers",
+        "8",
+        "--precision",
+        "amp",
+        "--seed",
+        "7731",
+        "--out-dir",
+        "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case",
+        "--device",
+        "0"
+      ]
+    },
+    {
+      "pid": 7444,
+      "ppid": 3516,
+      "create_time": 1795767917.2412975,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3448)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 9020,
+      "ppid": 3516,
+      "create_time": 1795767917.352235,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3496)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 8144,
+      "ppid": 3516,
+      "create_time": 1795767917.4625463,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3836)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 3632,
+      "ppid": 3516,
+      "create_time": 1795767917.5800004,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3768)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 2624,
+      "ppid": 3516,
+      "create_time": 1795767917.700178,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3848)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 9172,
+      "ppid": 3516,
+      "create_time": 1795767917.8176987,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3384)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 7556,
+      "ppid": 3516,
+      "create_time": 1795767917.938023,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3268)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 6960,
+      "ppid": 3516,
+      "create_time": 1795767918.0566213,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=3692)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 3488,
+      "ppid": 3516,
+      "create_time": 1795767977.9812505,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4112)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 9516,
+      "ppid": 3516,
+      "create_time": 1795767978.0900328,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4160)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 4248,
+      "ppid": 3516,
+      "create_time": 1795767978.1971488,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4204)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 9652,
+      "ppid": 3516,
+      "create_time": 1795767978.3113449,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4244)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 5452,
+      "ppid": 3516,
+      "create_time": 1795767978.4237494,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4296)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 8152,
+      "ppid": 3516,
+      "create_time": 1795767978.538914,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4340)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 7180,
+      "ppid": 3516,
+      "create_time": 1795767978.6639347,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4392)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 1812,
+      "ppid": 3516,
+      "create_time": 1795767978.7835133,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "-s",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3516, pipe_handle=4444)",
+        "--multiprocessing-fork"
+      ]
+    },
+    {
+      "pid": 2476,
+      "ppid": 3516,
+      "create_time": 1795768041.0895052,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\venv\\Scripts\\python.exe",
+        "C:\\r22a7\\validation-harness-v3\\train_case.py",
+        "--phase",
+        "evaluate",
+        "--model",
+        "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\runs\\train\\weights\\best.pt",
+        "--data",
+        "coco128.yaml",
+        "--device",
+        "0",
+        "--sample",
+        "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+        "--imgsz",
+        "320",
+        "--batch",
+        "8",
+        "--workers",
+        "0",
+        "--out-dir",
+        "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\independent-eval"
+      ]
+    },
+    {
+      "pid": 9780,
+      "ppid": 2476,
+      "create_time": 1795768041.099053,
+      "name": "python.exe",
+      "cmdline": [
+        "C:\\r22a7\\python312\\python.exe",
+        "C:\\r22a7\\validation-harness-v3\\train_case.py",
+        "--phase",
+        "evaluate",
+        "--model",
+        "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\runs\\train\\weights\\best.pt",
+        "--data",
+        "coco128.yaml",
+        "--device",
+        "0",
+        "--sample",
+        "C:\\r22a7\\venv\\Lib\\site-packages\\ultralytics\\assets\\bus.jpg",
+        "--imgsz",
+        "320",
+        "--batch",
+        "8",
+        "--workers",
+        "0",
+        "--out-dir",
+        "C:\\r22a7\\evidence\\detect-default-accum-workers8-001\\training\\case\\independent-eval"
+      ]
+    }
+  ],
+  "post_exit_survivors": [],
+  "end_utc": "2026-11-27T08:28:18.862227+00:00"
+}

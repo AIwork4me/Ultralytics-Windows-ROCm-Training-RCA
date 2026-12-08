@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\data\base.py", line 252, in get_img_files
+    assert im_files, f"{self.prefix}No images found in {img_path}. {FORMATS_HELP_MSG}"
+           ^^^^^^^^
+AssertionError: [34m[1mtrain: [0mNo images found in C:\r24d08\controls-001\empty-data\data\images\train. Supported formats are:
+images: {'png', 'heic', 'tif', 'avif', 'mpo', 'jpeg', 'jp2', 'bmp', 'webp', 'tiff', 'dng', 'jpg', 'heif'}
+videos: {'asf', 'gif', 'mpg', 'mkv', 'mpeg', 'webm', 'ts', 'mov', 'wmv', 'avi', 'm4v', 'mp4'}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\r24d08\stage\run_controls.py", line 188, in child
+    model.train(**train)
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\model.py", line 899, in train
+    self.trainer.train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 264, in train
+    self._do_train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 476, in _do_train
+    self._setup_train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 457, in _setup_train
+    self._build_train_pipeline()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\models\yolo\detect\train.py", line 183, in _build_train_pipeline
+    super()._build_train_pipeline()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 308, in _build_train_pipeline
+    self.train_loader = self.get_dataloader(
+                        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\models\yolo\detect\train.py", line 90, in get_dataloader
+    dataset = self.build_dataset(dataset_path, mode, batch_size)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\models\yolo\detect\train.py", line 74, in build_dataset
+    return build_yolo_dataset(self.args, img_path, batch, self.data, mode=mode, rect=mode == "val", stride=gs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\data\build.py", line 289, in build_yolo_dataset
+    return dataset(
+           ^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\data\dataset.py", line 124, in __init__
+    super().__init__(*args, channels=self.data.get("channels", 3), **kwargs)
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\data\base.py", line 164, in __init__
+    self.im_files = self.get_img_files(self.img_path)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\data\base.py", line 254, in get_img_files
+    raise FileNotFoundError(f"{self.prefix}Error loading data from {img_path}\n{HELP_URL}") from e
+FileNotFoundError: [34m[1mtrain: [0mError loading data from C:\r24d08\controls-001\empty-data\data\images\train
+See https://docs.ultralytics.com/datasets for dataset formatting guidance.

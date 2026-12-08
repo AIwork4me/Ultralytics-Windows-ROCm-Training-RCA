@@ -1,0 +1,27 @@
+{
+    "amd_cn":  [
+                   {
+                       "Name":  "CNVersion",
+                       "Value":  "26.20.29.02"
+                   },
+                   {
+                       "Name":  "DriverVersion",
+                       "Value":  "32.0.32029.2010"
+                   }
+               ],
+    "registry":  "Windows display adapter class",
+    "display":  [
+                    {
+                        "amd_software":  "26.11.2",
+                        "name":  "AMD Radeon(TM) 8060S Graphics",
+                        "driver":  "32.0.32029.2010",
+                        "release_version":  "26.20.29.02-261116a-206168C-AMD-Software-Adrenalin-Edition"
+                    },
+                    {
+                        "amd_software":  "26.11.2",
+                        "name":  "AMD Radeon RX 9070 XT",
+                        "driver":  "32.0.32029.2010",
+                        "release_version":  "26.20.29.02-261116a-206168C-AMD-Software-Adrenalin-Edition"
+                    }
+                ]
+}

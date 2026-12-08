@@ -1,0 +1,292 @@
+{
+  "counts": {
+    "models": 35,
+    "amp": 35,
+    "effective_sampled_updates": 428,
+    "generic_best_reload_pass": 34,
+    "resume_core_and_reconstructed_lr": 8,
+    "official_depth_best_numeric_pass": 5
+  },
+  "models": {
+    "yolo26n": {
+      "row": "05_amp/models/yolo26n.json",
+      "amp": "PASS",
+      "effective_updates": 9,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s": {
+      "row": "05_amp/models/yolo26s.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26m": {
+      "row": "05_amp/models/yolo26m.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26l": {
+      "row": "05_amp/models/yolo26l.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26x": {
+      "row": "05_amp/models/yolo26x.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26n-seg": {
+      "row": "05_amp/models/yolo26n-seg.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s-seg": {
+      "row": "05_amp/models/yolo26s-seg.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26m-seg": {
+      "row": "05_amp/models/yolo26m-seg.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26l-seg": {
+      "row": "05_amp/models/yolo26l-seg.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26x-seg": {
+      "row": "05_amp/models/yolo26x-seg.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26n-sem": {
+      "row": "05_amp/models/yolo26n-sem.json",
+      "amp": "PASS",
+      "effective_updates": 11,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s-sem": {
+      "row": "05_amp/models/yolo26s-sem.json",
+      "amp": "PASS",
+      "effective_updates": 11,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26m-sem": {
+      "row": "05_amp/models/yolo26m-sem.json",
+      "amp": "PASS",
+      "effective_updates": 11,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26l-sem": {
+      "row": "05_amp/models/yolo26l-sem.json",
+      "amp": "PASS",
+      "effective_updates": 11,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26x-sem": {
+      "row": "05_amp/models/yolo26x-sem.json",
+      "amp": "PASS",
+      "effective_updates": 11,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26n-depth": {
+      "row": "05_amp/models/yolo26n-depth.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": "PASS",
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s-depth": {
+      "row": "05_amp/models/yolo26s-depth.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": "PASS",
+      "resume": null
+    },
+    "yolo26m-depth": {
+      "row": "05_amp/models/yolo26m-depth.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": "PASS",
+      "resume": null
+    },
+    "yolo26l-depth": {
+      "row": "05_amp/models/yolo26l-depth.json",
+      "amp": "PASS",
+      "effective_updates": 10,
+      "generic_reload": "PASS",
+      "official_depth": "PASS",
+      "resume": null
+    },
+    "yolo26x-depth": {
+      "row": "05_amp/models/yolo26x-depth.json",
+      "amp": "PASS",
+      "effective_updates": 10,
+      "generic_reload": "FAIL_OR_MISSING",
+      "official_depth": "PASS",
+      "resume": null
+    },
+    "yolo26n-cls": {
+      "row": "05_amp/models/yolo26n-cls.json",
+      "amp": "PASS",
+      "effective_updates": 33,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s-cls": {
+      "row": "05_amp/models/yolo26s-cls.json",
+      "amp": "PASS",
+      "effective_updates": 35,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26m-cls": {
+      "row": "05_amp/models/yolo26m-cls.json",
+      "amp": "PASS",
+      "effective_updates": 34,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26l-cls": {
+      "row": "05_amp/models/yolo26l-cls.json",
+      "amp": "PASS",
+      "effective_updates": 35,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26x-cls": {
+      "row": "05_amp/models/yolo26x-cls.json",
+      "amp": "PASS",
+      "effective_updates": 35,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26n-pose": {
+      "row": "05_amp/models/yolo26n-pose.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s-pose": {
+      "row": "05_amp/models/yolo26s-pose.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26m-pose": {
+      "row": "05_amp/models/yolo26m-pose.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26l-pose": {
+      "row": "05_amp/models/yolo26l-pose.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26x-pose": {
+      "row": "05_amp/models/yolo26x-pose.json",
+      "amp": "PASS",
+      "effective_updates": 7,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26n-obb": {
+      "row": "05_amp/models/yolo26n-obb.json",
+      "amp": "PASS",
+      "effective_updates": 10,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR"
+    },
+    "yolo26s-obb": {
+      "row": "05_amp/models/yolo26s-obb.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26m-obb": {
+      "row": "05_amp/models/yolo26m-obb.json",
+      "amp": "PASS",
+      "effective_updates": 9,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26l-obb": {
+      "row": "05_amp/models/yolo26l-obb.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    },
+    "yolo26x-obb": {
+      "row": "05_amp/models/yolo26x-obb.json",
+      "amp": "PASS",
+      "effective_updates": 8,
+      "generic_reload": "PASS",
+      "official_depth": null,
+      "resume": null
+    }
+  }
+}

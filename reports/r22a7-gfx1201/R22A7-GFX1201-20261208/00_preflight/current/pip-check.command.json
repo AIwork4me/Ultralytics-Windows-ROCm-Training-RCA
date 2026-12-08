@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "-I",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "C:\\r24d08"
+}

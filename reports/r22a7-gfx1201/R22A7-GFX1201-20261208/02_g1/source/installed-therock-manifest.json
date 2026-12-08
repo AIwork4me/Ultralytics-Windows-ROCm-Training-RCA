@@ -1,0 +1,106 @@
+{
+  "the_rock_commit": "1e21477a5ca2ac34ffcf4e80b2955e46ddaa9f09",
+  "github_job": "build_stage",
+  "github_run_id": "43777893761",
+  "rocm_package_version": "10.3.0a20261116",
+  "rocm_version": "10.3.0",
+  "submodules": [
+    {
+      "submodule_name": "half",
+      "submodule_path": "base/half",
+      "submodule_url": "https://github.com/ROCm/half.git",
+      "pin_sha": "207ee58595a64b5c4a70df221f1e6e704b807811",
+      "patches": []
+    },
+    {
+      "submodule_name": "rocm-cmake",
+      "submodule_path": "base/rocm-cmake",
+      "submodule_url": "https://github.com/ROCm/rocm-cmake.git",
+      "pin_sha": "10155d7272ea1bf79f6b5a9dbc339657af1aa372",
+      "patches": []
+    },
+    {
+      "submodule_name": "llvm-project",
+      "submodule_path": "compiler/amd-llvm",
+      "submodule_url": "https://github.com/ROCm/llvm-project.git",
+      "pin_sha": "e974ae2ed2371d30b10a5852710f5631e2545ce9",
+      "patches": []
+    },
+    {
+      "submodule_name": "HIPIFY",
+      "submodule_path": "compiler/hipify",
+      "submodule_url": "https://github.com/ROCm/HIPIFY.git",
+      "pin_sha": "d364ef407b2c3e20c6ceb3575bd852f0c7cebb8c",
+      "patches": []
+    },
+    {
+      "submodule_name": "spirv-llvm-translator",
+      "submodule_path": "compiler/spirv-llvm-translator",
+      "submodule_url": "https://github.com/ROCm/SPIRV-LLVM-Translator.git",
+      "pin_sha": "cc8292cfc48d8e6e4e8f9b488f4a1e21790fafbd",
+      "patches": []
+    },
+    {
+      "submodule_name": "rocgdb",
+      "submodule_path": "debug-tools/rocgdb/source",
+      "submodule_url": "https://github.com/ROCm/rocgdb.git",
+      "pin_sha": "5b6bcf392a7268fd8f46a292b6839199c309de78",
+      "patches": []
+    },
+    {
+      "submodule_name": "libhipcxx",
+      "submodule_path": "math-libs/libhipcxx",
+      "submodule_url": "https://github.com/ROCm/libhipcxx.git",
+      "pin_sha": "b15e7687d509a3274f9b4a46bbcf7b5fc1ea1a38",
+      "patches": []
+    },
+    {
+      "submodule_name": "rocm-docs",
+      "submodule_path": "rocm-docs",
+      "submodule_url": "https://github.com/ROCm/rocm-docs.git",
+      "pin_sha": "9bcf25db1e77f58b435fe162baaa99566bac0189",
+      "patches": []
+    },
+    {
+      "submodule_name": "rocm-libraries",
+      "submodule_path": "rocm-libraries",
+      "submodule_url": "https://github.com/ROCm/rocm-libraries",
+      "pin_sha": "25f289067ec511edef52696ed9dc02bb75d77cb2",
+      "patches": []
+    },
+    {
+      "submodule_name": "rocm-systems",
+      "submodule_path": "rocm-systems",
+      "submodule_url": "https://github.com/ROCm/rocm-systems.git",
+      "pin_sha": "e38b188430ea50e7fd735364700b09a429115dd3",
+      "patches": []
+    },
+    {
+      "submodule_name": "amd-mesa",
+      "submodule_path": "third-party/sysdeps/common/mesa-fork",
+      "submodule_url": "https://github.com/ROCm/mesa-fork.git",
+      "pin_sha": "570dde696b8308b96614c34fe8ba5123c4cb9edc",
+      "patches": []
+    }
+  ],
+  "flags": {
+    "ROCM_BUILD_FLAGS_CANARY_BOOL_FALSE": false,
+    "ROCM_BUILD_FLAGS_CANARY_BOOL_TRUE": true,
+    "ROCM_BUILD_FLAGS_CANARY_INTEGER_NEGATIVE": -17,
+    "KPACK_SPLIT_ARTIFACTS": true,
+    "HIPDNN_ENABLE_SDPA": true,
+    "HIPBLASLTPROVIDER_ENABLE_MX_GEMM": false,
+    "HIPKERNELPROVIDER_ENABLE_ROCKE": false,
+    "HIPKERNELPROVIDER_ENABLE_FLYDSL": true,
+    "HIPDNN_ENABLE_KERNEL_INGESTOR": true,
+    "MIOPEN_ENABLE_HIPDNN_WRAPPER": false,
+    "HIPDNN_ENABLE_CUDNN_COMPATIBILITY": true,
+    "STAMP_LIBRARY_GIT_VERSIONS": true,
+    "INCLUDE_HRX": false,
+    "FFTW3_AUTOTOOLS_BUILD": false,
+    "HSA_WINDOWS_SHARED_RUNTIME": false,
+    "LLVM_ENABLE_ASSERTIONS": false,
+    "WINDOWS_DRIVER_BUILD": false,
+    "BUILD_HIPCCL": true
+  }
+}

@@ -1,0 +1,7 @@
+﻿{
+    "git":  "git version 2.56.1.windows.2",
+    "native_runner_sha256":  "c737a2a2c8e1aa6e08b8b0254c616f8157d61c8d71da9d2542fb9d1b631b0527",
+    "git_archive_sha256":  "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
+    "native_runner_source":  "6565026e88ad2fde3da485a4d262568e5eda2569",
+    "depth_runner_sha256":  "b3f20fa164c62b98d41bc635653e41175d0e414bfcbce4b4efa16d0838650a29"
+}

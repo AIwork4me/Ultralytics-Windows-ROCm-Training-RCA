@@ -1,0 +1,10 @@
+Processing c:\r22a7\wheels\pip-26.3-py3-none-any.whl
+Processing c:\r22a7\wheels\setuptools-84.2.1-py3-none-any.whl
+Processing c:\r22a7\wheels\packaging-26.4-py3-none-any.whl
+Processing c:\r22a7\wheels\wheel-0.48.0-py3-none-any.whl
+Installing collected packages: wheel, setuptools, pip, packaging
+  Attempting uninstall: pip
+    Found existing installation: pip 25.0.1
+    Uninstalling pip-25.0.1:
+      Successfully uninstalled pip-25.0.1
+Successfully installed packaging-26.4 pip-26.3 setuptools-84.2.1 wheel-0.48.0

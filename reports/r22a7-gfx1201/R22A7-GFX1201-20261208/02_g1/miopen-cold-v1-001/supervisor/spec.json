@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\r22a7\\clean-train-001\\Scripts\\python.exe",
+    "-I",
+    "-u",
+    "C:\\r22a7\\miopen-cold-v1\\cold_runner.py",
+    "--out-dir",
+    "C:\\r22a7\\evidence\\miopen-cold-v1-001",
+    "--device",
+    "0",
+    "--timeout",
+    "180"
+  ],
+  "cwd": "C:\\r22a7",
+  "job_dir": "C:\\r22a7\\jobs\\miopen-cold-v1-001",
+  "timeout_seconds": 600,
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONUTF8": "1",
+    "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True"
+  }
+}

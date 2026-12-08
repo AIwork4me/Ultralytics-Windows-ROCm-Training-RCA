@@ -1,0 +1,26 @@
+{
+  "status": "ARCHIVE_IDENTITIES_OBSERVED_NOT_LOADED",
+  "core_manifest_sha256": "68fb3064a46c7cf8c34eb04f0a520d50ad1851ee37899c52ed6d90a8b647d5fd",
+  "core_manifest_path": "C:\\r22a7\\evidence\\prefx-acquire-001\\actual-therock-manifest.json",
+  "source_pins": {
+    "llvm-project": {
+      "submodule_name": "llvm-project",
+      "submodule_path": "compiler/amd-llvm",
+      "submodule_url": "https://github.com/ROCm/llvm-project.git",
+      "pin_sha": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "patches": []
+    },
+    "rocm-libraries": {
+      "submodule_name": "rocm-libraries",
+      "submodule_path": "rocm-libraries",
+      "submodule_url": "https://github.com/ROCm/rocm-libraries",
+      "pin_sha": "8faffed0f978198ccf6fcfbd57e8db6afc83f35f",
+      "patches": []
+    }
+  },
+  "miopen_archive_bytes": 501187072,
+  "miopen_archive_sha256": "2a3a026c088a873738b6ebfa8524b2f01b463331bde5f90e6e7f02c2e5fa6859",
+  "old_miopen_matches_audited_artifact": true,
+  "registry_header_discovery_markers": "PENDING_EXACT_ACTUAL_LLVM_PIN_SOURCE_REVIEW",
+  "comgr_cache_controls": "PENDING_EXACT_ACTUAL_LLVM_PIN_SOURCE_REVIEW"
+}

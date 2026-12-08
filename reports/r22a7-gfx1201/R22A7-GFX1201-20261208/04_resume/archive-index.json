@@ -1,0 +1,1326 @@
+{
+  "path_basis": "Each ZIP member is named by its original path relative to the private WSL project.",
+  "transform": "MASK_PATHS substitutes the local WSL project root by <WSL_PROJECT> and the Windows user-profile component by REDACTED. All other bytes, including original hashes inside receipts, are retained. Entries without transform retain all original bytes.",
+  "receipts": {
+    "outputs/rdna4-execution-20261127/detect-resume-001-audit.json": {
+      "source_bytes": 65453,
+      "source_sha256": "1b5b04cf2e48042315c271240a9c719136c008e9d4a3d6982b6fcdee88806647",
+      "transform": "MASK_PATHS",
+      "public_bytes": 65458,
+      "public_sha256": "7900609933c76843ce13b7a8b09e1d2cdac59b6b4fef773bd131e2622443ad1a"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/resume-matrix.json": {
+      "source_bytes": 66932,
+      "source_sha256": "85f9280c658ee1e12c304424fbdff242bd200bb123e9d22e32e484534c3f8b1c",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67002,
+      "public_sha256": "f9731bb1c62edcd6edbfcfb71e9e6ef895ae1a543a0d1e4dbda97595bd6f96c6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/case/dataset-files.json": {
+      "source_bytes": 6513,
+      "source_sha256": "0691dfe72d1fa26b13d061b6b14156092ebe07db8bb2ec943a14b5883382b720"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 473,
+      "source_sha256": "32a52b4982f84fc3c155248ac71d5d1c985433bf4bb7f2eab205ba5878996698"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/case/result.json": {
+      "source_bytes": 9932,
+      "source_sha256": "b7a0399ae7fd69f263d2bf42793b5225e2b7567d4fcd87f7f721342f770355f3",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9977,
+      "public_sha256": "9a0df779121656f4da129d6155dc8c629448a228bc8c4ea8824374e516ba84be"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2043,
+      "source_sha256": "a1b9765d5d6e90f354492ca1fd310dd2465594843c1fba6b26cdacd77f2883ea"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 479,
+      "source_sha256": "2a02eaf940bfd2d21226689243ff94c9f5a910b6b805634f3407b316ca5021be"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/case/training-events.jsonl": {
+      "source_bytes": 72885,
+      "source_sha256": "6ddca135eb014bb63f39adcbf481af2a7fbcf42d41b20e6ee3dfe125da9f82b7",
+      "transform": "MASK_PATHS",
+      "public_bytes": 73040,
+      "public_sha256": "1e4be44368a20c2c5695d4b34ba3f0b42497d657040e550eb80dbecd3c22e274"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/envelope.json": {
+      "source_bytes": 16620,
+      "source_sha256": "9056a3ae5de63275bdc342d9ee310d66eb6a0c7b46c6f0e1605d16aa632b363c",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16695,
+      "public_sha256": "188c6b180492754222f42a56348bd3fabfa65eaac71355406b273edaf3a4d0f9"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 170,
+      "source_sha256": "f499a3328eb022e641cf23d633fea32bf2c998c5e1559fe77c6edc5a40b05f3f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/process-tree.jsonl": {
+      "source_bytes": 246318,
+      "source_sha256": "e0fd4214498a467d3cf31f502ae77806f34daa75811950d24d4176d275695577",
+      "transform": "MASK_PATHS",
+      "public_bytes": 248148,
+      "public_sha256": "d1cc312395f6b813fa74289e26e62fb52121377a72abc34ad290743b5c059543"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/interrupted/stdout.raw": {
+      "source_bytes": 7678,
+      "source_sha256": "efbbdf8fcd2827e44fadbf148ecb4f4b956db7cac67b79e853174684c9dbc795",
+      "transform": "MASK_PATHS",
+      "public_bytes": 7683,
+      "public_sha256": "43ac0bac285e2b8c7a6e97744913a49a4f814c5223562bccf67a091b50058e4f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/dataset-files.json": {
+      "source_bytes": 6513,
+      "source_sha256": "0691dfe72d1fa26b13d061b6b14156092ebe07db8bb2ec943a14b5883382b720"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/independent-eval/result.json": {
+      "source_bytes": 15840,
+      "source_sha256": "3f074986a5df97fa6cfccde6e9c2a089b1ebdadc59abafe798988557439d67a3",
+      "transform": "MASK_PATHS",
+      "public_bytes": 15875,
+      "public_sha256": "ed4a6f8f2c0010eb884759f937fbb5bc4665de7fd2d2ee4baf59c73201606bea"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1034,
+      "source_sha256": "a7a80a58d1149548f753ab661cc6f4d36b31db89628e743461c68df5adf20ee8"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/result.json": {
+      "source_bytes": 93239,
+      "source_sha256": "4964867349e5501e4ca6972dadabf446913e8b7cf5943725924d33d5c3ea6e32",
+      "transform": "MASK_PATHS",
+      "public_bytes": 93404,
+      "public_sha256": "836c12d631354b772e68baf6385536941936997da2a0f0ecac9bc237906b56ef"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/train-detail.json": {
+      "source_bytes": 83008,
+      "source_sha256": "dabf2b8736c7a3fb53fc5d7916d6aac827835d54c555dcabe9ff626da3f50f1b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 83128,
+      "public_sha256": "9b4f573103c8222342e74fdc27ed4f848d6b2e54cc241a219b588f1ebb355dd6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/case/training-events.jsonl": {
+      "source_bytes": 67811,
+      "source_sha256": "38db30423b0d72117787a7c09cd783d24b7eb8b29120de7c5157a2b5f52e1c49",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67961,
+      "public_sha256": "3889c63b761e6376e9da8dde741b0a407622a7aac2d32c673922e17ff8fecb7b"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/envelope.json": {
+      "source_bytes": 16142,
+      "source_sha256": "911559e29e3f14beacd181fb25b048ba1f258b899166ea8c24ec56b937e7ed23",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16197,
+      "public_sha256": "0b02bdc4e1e2b27a783e9e851f5ecf1c9171125458b3d8488fc2f503682e3fb1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/process-tree.jsonl": {
+      "source_bytes": 519986,
+      "source_sha256": "da329e193653ebd6f3220a1e21414d4056fdfbba02f6659a2e827d4b53223d8e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 522801,
+      "public_sha256": "9a626383c097e268cd64b532c7fb0c716301c3bd53cfb1eddbe6b2d6cfa58b34"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/resumed/stdout.raw": {
+      "source_bytes": 7984,
+      "source_sha256": "d567253eb845935d96f4b4029fe649ddbbe33331e3c79726e529a2b56e15161d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls/supervisor-result.json": {
+      "source_bytes": 38086,
+      "source_sha256": "b1c501993863b78078b0ccdc8f476a75cf47c805ab07b81762097d4356db36d7",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38221,
+      "public_sha256": "0a11b9addacee74d508c20138efe214c836750a865b332d77b9df82bc2f0ecd8"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls.audit.json": {
+      "source_bytes": 51379,
+      "source_sha256": "a861d2d3e2406c25b91a5e7a39f02cd7a99599e75df0d8dbc00f7f1921fe86ce",
+      "transform": "MASK_PATHS",
+      "public_bytes": 51384,
+      "public_sha256": "bd7d472819d43f30a92539e0c925a19294f65d4ccd76698010a3aeb50ae5d270"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls.audit.stdout.raw": {
+      "source_bytes": 136,
+      "source_sha256": "f5c83040642b32b79faa349e3056fcb231a48f1a8c97d8313904ef78e82c0c5d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls.coordinator-case.json": {
+      "source_bytes": 8284,
+      "source_sha256": "bbd126b8b1552a54aa992876ba8e9ea99c0642a2276e6138f139e336c9861528",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8294,
+      "public_sha256": "4a579ee619b13e58dbbc411d6bb1c3dc16a9256b96d3c7dc1755e326551ef40c"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-cls.stdout.raw": {
+      "source_bytes": 119,
+      "source_sha256": "c6c07bfd2af6befa373e664e38a9ff02206b067476b5515c8e9b0a2f7ae0f6bc"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 476,
+      "source_sha256": "4810cda6bf22581d172bb43d9fbb2f1726f2c472e599d3a61be4ba5ec0701f7f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/result.json": {
+      "source_bytes": 9970,
+      "source_sha256": "ed81151be8a5fc7f2e823ffe8aa8672e665172dff842eeab038868b442aa5d1d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10015,
+      "public_sha256": "c30314cd9bc5a2e0abf96af0e5fd7753a1a9de5aa9867f61abed7ac8a0d65f3f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2103,
+      "source_sha256": "a9b72631db039ab55bf73874df25638afbed7284827ca4f6e26916cfe20d84a6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 771,
+      "source_sha256": "2aa07fe532d8ca64fe1f5406ce965bab83f1348711586d0a50fb36ad4451fad2"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/training-events.jsonl": {
+      "source_bytes": 41091,
+      "source_sha256": "c5e60c9afd0dc0fc6d7425fadbd6aba51b830d99f45bb841e544c147fdc175ee",
+      "transform": "MASK_PATHS",
+      "public_bytes": 41246,
+      "public_sha256": "64751258c174cddd0faecc946acbb5e622df2249ad903b377449ecf0a41421a8"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/envelope.json": {
+      "source_bytes": 16707,
+      "source_sha256": "1cc961b7c674ee9277d9b4f38c418b600218cabf41daaf373d34be6e2b32f2c5",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16782,
+      "public_sha256": "3fe482a451126f6e47e6140bb6b5f1698bc06a73dc08dc9f4ecf68a631abd7d5"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 172,
+      "source_sha256": "f51d87bf94aaf6d3a92e352793600554021622573eddeb28b0859318c1dcf74f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/process-tree.jsonl": {
+      "source_bytes": 262094,
+      "source_sha256": "39a53af48f8637352be36cbf10cdfeb3a24b805f6a682b9bafb3db356021ba0f",
+      "transform": "MASK_PATHS",
+      "public_bytes": 264024,
+      "public_sha256": "e78ee3155858c79af14e11edeadf02c79936a6cb72678517a78ff3e610d106cb"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/stdout.raw": {
+      "source_bytes": 9032,
+      "source_sha256": "746ed252cb91eb2d0fdf0f97a103ffbce5e0bb84b46251c8dba8840d4518132b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9037,
+      "public_sha256": "77c3e333eec575bf11ca9d5a4e8ee23e7c4cebb7c4a35602454f1e0181134fc2"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/independent-eval/result.json": {
+      "source_bytes": 16079,
+      "source_sha256": "cb7de88d6fb6a128df2d7298645c6d983f74834ea261d033f8454259beaea44b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16114,
+      "public_sha256": "96f025057afbc5c0dc5ca7b822fc86b9a0e0c7bacf66cd2d7e4a72f936e53af1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1070,
+      "source_sha256": "1bb93c1aa5f383b29b3d72c2e0f568596d7109c42cbfc59b234cfd30186056e6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/result.json": {
+      "source_bytes": 101039,
+      "source_sha256": "1317995a74f91999ba1b0ac75174c2c10eb96633cf8900c4f220aa52dc2109cb",
+      "transform": "MASK_PATHS",
+      "public_bytes": 101204,
+      "public_sha256": "c5453aa4e423431dfcf9c5d8587ebeab832b86d02f9fff8ef9999072fb4814f3"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/train-detail.json": {
+      "source_bytes": 90771,
+      "source_sha256": "00cb443b40990583cb3b15b52b3e3370b2966db51a9913a107ff574dbe2f248e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 90891,
+      "public_sha256": "d59b2e4ce9dc7e58d8fe738b14c8b8f11a85600b35ec36ed201aef18a251866a"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/training-events.jsonl": {
+      "source_bytes": 60013,
+      "source_sha256": "f2d53419a0a71c01ea3190d070d12f0e28e6093d702712fd80375e43152c3053",
+      "transform": "MASK_PATHS",
+      "public_bytes": 60163,
+      "public_sha256": "99e6b534213cab67b1fadf19ec1b5a41abc1fa7e651d5ac0af88f2807f32e111"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/envelope.json": {
+      "source_bytes": 16226,
+      "source_sha256": "d070b13a671d520de1a9c6bdc328241937fa5f8649607b7078854093b678ddd5",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16281,
+      "public_sha256": "3a5b17bb03652d91f54bab83d2d4f88bdfb4d5f752510274c65f9d05a61dd968"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/process-tree.jsonl": {
+      "source_bytes": 548535,
+      "source_sha256": "eff7ca0ce25b3842991b4743e3859e349c49a0b181dae54aab5db8ffa34b22ee",
+      "transform": "MASK_PATHS",
+      "public_bytes": 551495,
+      "public_sha256": "a3dafa688abbbebc953ebac3b8e26b9afde2125540b7e6a14b8d658536ae5b45"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/stdout.raw": {
+      "source_bytes": 9759,
+      "source_sha256": "abd96e400e30125e8b41f95ade064df87abfc94fee83abb08013ec72bef30ec2"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/supervisor-result.json": {
+      "source_bytes": 38262,
+      "source_sha256": "788bc2348f2a5646f40082eecc013ff3f0fb129e3c854127920c3a0e19b81f14",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38397,
+      "public_sha256": "99dd96c96484f7168ec3f8c609e7e5c38ceb6463bf1a2504c7cfa1c2813ba6be"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.audit.json": {
+      "source_bytes": 52425,
+      "source_sha256": "04c27af9e51e8974c29bf883ea3ba0edcc2288833d037644c164fb0760752893",
+      "transform": "MASK_PATHS",
+      "public_bytes": 52430,
+      "public_sha256": "c24cbf8a5a2bd4cd268b89df7f565efa55ec5400d924fe920444f4e5f964559f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.audit.stdout.raw": {
+      "source_bytes": 138,
+      "source_sha256": "051c36f01160de15f02eb1ead450f692b52ec3024c75a26ceb077f5310c86e3b"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.coordinator-case.json": {
+      "source_bytes": 8345,
+      "source_sha256": "4118fdb54e5a9775219d279cd8e71137251ef39c0c5d21bd506d33948558d92c",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8355,
+      "public_sha256": "d754cccd7edda0ba254e1c0351bf3875b1c4467895c3493b8348684b1baf7d51"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.stdout.raw": {
+      "source_bytes": 121,
+      "source_sha256": "3006f824a20f972e02d1f630bf845be4905593afb221488a50555e2fe805b3ae"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/case/dataset-files.json": {
+      "source_bytes": 4297,
+      "source_sha256": "b32428d1ea65c1903cdd21a6b87f3b53a6271fd5c1a6ab56ec9cc2550a1f97b3"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 473,
+      "source_sha256": "8eb663dc0bc057dfa894f003d4fdc67b5e8a4576aa7bcd987834decb4e50ff1b"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/case/result.json": {
+      "source_bytes": 9940,
+      "source_sha256": "31705bb1977bdfe707f0b2d4b30049ae5e65e5eeb2c8e8a100dca4824771c667",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9985,
+      "public_sha256": "c9e3b6b01626b4f60b3b598fbedc5ca9d6e74fbeaaa28878ef8a4be16f395c34"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2095,
+      "source_sha256": "eb5d2874e9a4cac641154f79488ca30016cc2c8d6c4e98e02596ffdc3761e8ac"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 917,
+      "source_sha256": "94501e7eaa3b3f684107b70e11b4658ee1016530e670a69a8f86a4cb1b984a28"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/case/training-events.jsonl": {
+      "source_bytes": 42277,
+      "source_sha256": "e26544d469ba3db5cc9b771a00131f48fe15d80109eef7fa2176b1af5abd7b58",
+      "transform": "MASK_PATHS",
+      "public_bytes": 42432,
+      "public_sha256": "a1d2ef206014a4987c65cfdf322953d65ee0d2c4a6f5b32423adcd85ba159610"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/envelope.json": {
+      "source_bytes": 16637,
+      "source_sha256": "1ab08e548f1e0af0f67b8cafcd35dd65a82d9c10e401d1ae690d221a5e31af19",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16712,
+      "public_sha256": "d6faa1ee87c92bb3320120f3074944d551d7816fc3af6ccffcb7f894cbe9f8d6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 174,
+      "source_sha256": "9d6926969360de619e69b9fad77320b5e3b10d3213eff4fc43c2900ec34e726d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/process-tree.jsonl": {
+      "source_bytes": 272296,
+      "source_sha256": "66948627920988ec6651c570a5af78b95322a0e4fd4dadc9d8e2a30442a8723d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 274316,
+      "public_sha256": "a9e22219c0956b4a58111766f616e5662f74dd6bb835067a8ad85f2254dd6e20"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/interrupted/stdout.raw": {
+      "source_bytes": 10186,
+      "source_sha256": "9607464352152d8021a0bfd63219034a74d87e58c465f37cb8597da32442d1c5",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10191,
+      "public_sha256": "0df70aac46a4d13bf178cd71b601c77610953c662f675613bed91e685306e5c4"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/dataset-files.json": {
+      "source_bytes": 4297,
+      "source_sha256": "b32428d1ea65c1903cdd21a6b87f3b53a6271fd5c1a6ab56ec9cc2550a1f97b3"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/independent-eval/result.json": {
+      "source_bytes": 15926,
+      "source_sha256": "e7e3ff155f24a3d55c159d0b6f7b4c051c5d80f7adcb6459d8e67af995da90e3",
+      "transform": "MASK_PATHS",
+      "public_bytes": 15961,
+      "public_sha256": "84e4b534bccf5f8638c039a14f7056642c28139dcf665e10bd1ba9bd290f48fe"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1089,
+      "source_sha256": "1071e1f281b72ad53a83c6e14be546a77c783966209c00787abc2a5de58d97f7"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/result.json": {
+      "source_bytes": 121766,
+      "source_sha256": "fe44c7779858d36416dc44fb570dc6c60fddd197fd105b411a9411d84bc324d9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 121931,
+      "public_sha256": "0f771f1429a8f4776d0aefe007fb8d87aeeae87bb9dd722aad785e7f2a062cd1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/train-detail.json": {
+      "source_bytes": 111540,
+      "source_sha256": "f8c22a6f8149c9a4968fa58f8ede873a2cc2348dc5ab0eb95fd96d4ed0399ccc",
+      "transform": "MASK_PATHS",
+      "public_bytes": 111660,
+      "public_sha256": "322d100ec805cffd52691465a94269f33cffb5d5053b1193368b443f76d27133"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/case/training-events.jsonl": {
+      "source_bytes": 73281,
+      "source_sha256": "283d29033040a84d0d011691a09e1f63a6751da84b7445a9165077d237b2645f",
+      "transform": "MASK_PATHS",
+      "public_bytes": 73431,
+      "public_sha256": "8233c23c0e1220cf9c3d262c525a1c42783032c664c633d39b4826f98e60e805"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/envelope.json": {
+      "source_bytes": 16125,
+      "source_sha256": "d7944383ade60a2a6c213ff23f4459dd2552a4682c1b1f28315c916203824e76",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16180,
+      "public_sha256": "3e66d798dd5b3a7dcebc8574d97c40f1056547e2f1a50c1a765dc3eaddaef212"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/process-tree.jsonl": {
+      "source_bytes": 564660,
+      "source_sha256": "d0c77872ea46a05d5320dc95f6df544feb4353c32ec71a3cf3ceecd5306adfcc",
+      "transform": "MASK_PATHS",
+      "public_bytes": 567770,
+      "public_sha256": "cf05829d0ddb0abe3d27bc258417e35db6913892b8be34f87cdc40b4c8132de4"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/resumed/stdout.raw": {
+      "source_bytes": 10440,
+      "source_sha256": "504492c45ff508734ecfb461406814ea0075c0a6c469c70c2ce60e8eb3fa36a4"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb/supervisor-result.json": {
+      "source_bytes": 38086,
+      "source_sha256": "bb6939ce0206301b4e6eed4339873eb94a770bb9f4d82fadfa7f4d4c60c3388d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38221,
+      "public_sha256": "7d8fa43db646f2c3aa3b7ec79fa97602276029b1ba0dfa03b4734d9cdb3fa046"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb.audit.json": {
+      "source_bytes": 71555,
+      "source_sha256": "a43d63a197d1f639573fb9969564250437643081efb93b4158ba7443de27ea4b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 71560,
+      "public_sha256": "9b6f29124a14f7832602d2e06807ecea50423e4e7095c63a4829593658ff90cb"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb.audit.stdout.raw": {
+      "source_bytes": 136,
+      "source_sha256": "d242f727af651b78354c51089254458ccf271fc343f3280e062e776ae60fd234"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb.coordinator-case.json": {
+      "source_bytes": 8281,
+      "source_sha256": "e3628014674f23953bb5e03143b625b6544ace7bab5d6dfb38be5deff719159f",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8291,
+      "public_sha256": "b4cbd2584522d24023e638b714133585634cd0c4445acd1cac39dff4cce2adac"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-obb.stdout.raw": {
+      "source_bytes": 119,
+      "source_sha256": "aff9fa5140976cb9291e6b5fbb8353badc308ffe921cb5f369d889bb59984b1c"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/dataset-files.json": {
+      "source_bytes": 4227,
+      "source_sha256": "d33eb7f6561e250f20da76cb4593d289f7fcb31a0e9b7ffe51cecfdf4053079d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 475,
+      "source_sha256": "4b9fa23f29727cf9a44cba4dfe6b3599e1b095e2d1b5a15b9dbad200bd54d413"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/result.json": {
+      "source_bytes": 9980,
+      "source_sha256": "17350afbf4daec5eba0851d0420e620c5c1974a2464f104de6ce78f57024199d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10025,
+      "public_sha256": "bcfb40456f60f318c0b86d58230afd6537a9be878382770e5db5f5ac3d8248ef"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2102,
+      "source_sha256": "538a8feaace4dca4414538f42c5810250688a944e7377248bf2dfcd2fbd24fb8"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 1302,
+      "source_sha256": "d819421068a4e0881612471f3e8d183230a7ad1a09ae9072f273b9e46e2898f8"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/training-events.jsonl": {
+      "source_bytes": 43028,
+      "source_sha256": "81292860e8cb04b752551dec42fe15d4c4ab76942702b35c0b9f135c1d1c8496",
+      "transform": "MASK_PATHS",
+      "public_bytes": 43183,
+      "public_sha256": "e7e2590f59752b16f235da36b69bddeeecd23db4ec14caa469a43766c865e62d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/envelope.json": {
+      "source_bytes": 16723,
+      "source_sha256": "89ae54579af4af33fbb78063a7c07cd894465e4e0e5322ae85ce5da18afeffae",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16798,
+      "public_sha256": "0f995feeb244a009c484e30eac676843b444d0ead03cf3bc07790cb45d190793"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 171,
+      "source_sha256": "7b62103f7a9dfcb7421aa4bcb0aa394bbd3f6aa045e063538e4bec8f46c53927"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/process-tree.jsonl": {
+      "source_bytes": 284449,
+      "source_sha256": "44677fa486f10f9bb0cd44832568a9c40346b830903f0dedbc50809863abe478",
+      "transform": "MASK_PATHS",
+      "public_bytes": 286539,
+      "public_sha256": "c30353ff540ed01e4d00077f43aac860f06f6be54cfe676d27b314daf86c113a"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/stdout.raw": {
+      "source_bytes": 10443,
+      "source_sha256": "ca79f2b59e9c05468dd789ee56206c1609cd7cf91e309c827eb797d5068b85f0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10448,
+      "public_sha256": "8531da3b7eb2aae7d80887db5269c16aaeb0a37b0ab2caafe20fd2a2a7006972"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/dataset-files.json": {
+      "source_bytes": 4227,
+      "source_sha256": "d33eb7f6561e250f20da76cb4593d289f7fcb31a0e9b7ffe51cecfdf4053079d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/independent-eval/result.json": {
+      "source_bytes": 16436,
+      "source_sha256": "b4be1f9921e211c34c520311700267f21ca1e8dd2b30d2f94327291f0cb65069",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16471,
+      "public_sha256": "aa155af2a0609ce86689013ebbc122b51f3a0db8893224fc6e1564b9c07ac52e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1226,
+      "source_sha256": "e73bf7cb323ecb59d295502e3ac630ee1daf3dfa2a34f70eea165d7c6808cfdf"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/result.json": {
+      "source_bytes": 134427,
+      "source_sha256": "1a5fca644785cfb2205a6bf784a7a93756fb85de210b4083c1b7b21913e5e1ce",
+      "transform": "MASK_PATHS",
+      "public_bytes": 134592,
+      "public_sha256": "4d9894b686d1e0c9d86f158aead94beee34066695c580f737d5636ef7881ae6c"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/train-detail.json": {
+      "source_bytes": 124147,
+      "source_sha256": "7ca30c6c5ca032cd9ba717324653e7531d58aa9b70cf01cded6c9a0eb698f65d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 124267,
+      "public_sha256": "4b7e8d21d5bb174ee5c321d407380225c22c17637830b86bb34cf9ec581cd4e0"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/training-events.jsonl": {
+      "source_bytes": 81474,
+      "source_sha256": "79122d1ed63ee4b1338a901d84ca630c65dc48fd9437c24122b592d05a94b5b9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 81624,
+      "public_sha256": "85f1e11f33a8069ab5cf6dfe97c9e0cb0645276c4c8d643407a63426106846bd"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/envelope.json": {
+      "source_bytes": 16253,
+      "source_sha256": "4dc96acffc4ddd319b601e046a590fe4fa6b7e6632b1d7dacad2a34f6ea7db5e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16308,
+      "public_sha256": "a80580a5066ec09042c514840a3698ca5aec3a178aa3e8e77ccc2397d32c19a9"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/process-tree.jsonl": {
+      "source_bytes": 567707,
+      "source_sha256": "07f67e49c9c30d51e88bd62ce03b883b3997ba5d06aa808faac4f959a601bb89",
+      "transform": "MASK_PATHS",
+      "public_bytes": 570812,
+      "public_sha256": "46fdc1f8485556d578685366db9e2c9ae3c5234c223735ab88c276f9df8aefc3"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/stdout.raw": {
+      "source_bytes": 10454,
+      "source_sha256": "07d2e79497e8c9fc140a1652497b026579a27099516a059f9a031f31c3c2b3a1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/supervisor-result.json": {
+      "source_bytes": 38307,
+      "source_sha256": "eadd2bd876e2765f0cb3fb27ca8e03fdcc2f65b4e33fccccee88742fedf6a1ca",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38442,
+      "public_sha256": "40f3af7f921fd55e44402ffdc24d7e470102d7ff3719cb8073547efbbb39aa88"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.audit.json": {
+      "source_bytes": 82482,
+      "source_sha256": "7a795621c1bc70b94466a433f5a59550c47efd2d9e4e74a99016a24acbcb4146",
+      "transform": "MASK_PATHS",
+      "public_bytes": 82487,
+      "public_sha256": "ff7d4d5f3eb9660a68c825c073b7003e8e60e67108ae3e4a18a44a617c865391"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.audit.stdout.raw": {
+      "source_bytes": 137,
+      "source_sha256": "80164b7661af8a0351237d4934f8890c986a7aeee244ec359fdb428a3e4e2cfe"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.coordinator-case.json": {
+      "source_bytes": 8322,
+      "source_sha256": "d038caca891ce771f6badb0ac78714f5496c757e5e670497c0ace3c8677610e0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8332,
+      "public_sha256": "f7f194f4aa9f1c4a7a8343bbd3dc1e92e185975ab8fa80cb389c411e71321352"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.stdout.raw": {
+      "source_bytes": 120,
+      "source_sha256": "579b1e3027295bfb62fdb5775ba481179f6309f41688958eb41fd9cdadcea15e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/case/dataset-files.json": {
+      "source_bytes": 4215,
+      "source_sha256": "6f652dfba7cd4bc885117da06b1a5c025cc1a4d3d9838407e5edb8f0c7e8a43e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 473,
+      "source_sha256": "f8ea8129d70e0b616baaf9f39623098977d04cfc66f14ae8a3546fc5e7a27a61"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/case/result.json": {
+      "source_bytes": 9956,
+      "source_sha256": "522e7fc85c00ea0dbcd8baf4a6d84cd146385a39f7e9a7f328cd6620487f3820",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10001,
+      "public_sha256": "002b65a55b4f0057a75e77ff87e0fd3c816813f83a9d4c615b6ae4cad9b4a95a"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2103,
+      "source_sha256": "dee1e0cf1516df7dd4f0fba6dfe0643d924382153244b5a1a00b7c2f0eb0497b"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 1219,
+      "source_sha256": "33afe9f88729ccec451de3dea05ded7162a3896e21511e1c56a60c40e43578ea"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/case/training-events.jsonl": {
+      "source_bytes": 43731,
+      "source_sha256": "eaa7fffb0e3d80f22c7bdd797c9589d0a4c22b96cedcf0c9cb9c8e01269691e2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 43886,
+      "public_sha256": "bf9900a29ebc334cb27bbb289500cccab9f589458d837320d2809e2ffdf9441e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/envelope.json": {
+      "source_bytes": 16670,
+      "source_sha256": "1191888426ab24d10b79769660f8ebdb8d5bf7e0886be79e1e09150af351df45",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16745,
+      "public_sha256": "b3961987b6e35985777d5faf37b3a02b3e45a0e36c7349b72139217e7b6d66c9"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 172,
+      "source_sha256": "fe564251b99e255e4abbdb55f2a9f3c4cfaec307ba5c933617b491efdc93ad72"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/process-tree.jsonl": {
+      "source_bytes": 291110,
+      "source_sha256": "e4c9ec45d78e1fc14ee1c464e4fe6dd5401275c20a0e455e5d5067d508fbcab9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 293260,
+      "public_sha256": "8cfecb1fcaad68686576e7b34b86365ae1ab8124df0d5a9d137f4cedcc04bfb1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/interrupted/stdout.raw": {
+      "source_bytes": 10243,
+      "source_sha256": "fcb2f77f6046622b543c7148dbdea1e89c7c49dbc85a86f3dc5959c6a85615b2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10248,
+      "public_sha256": "f0b5e9b1d0c6d7fc37f6d96ee95d80f520f75000849bb177508b74d2ad76e7f2"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/dataset-files.json": {
+      "source_bytes": 4215,
+      "source_sha256": "6f652dfba7cd4bc885117da06b1a5c025cc1a4d3d9838407e5edb8f0c7e8a43e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/independent-eval/result.json": {
+      "source_bytes": 16377,
+      "source_sha256": "443a8747779b19cf21060b965cd4a133c154dd4713821fc1c60509d2ff369c02",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16412,
+      "public_sha256": "9c0873ff9ee5a34810368f376266ef8c6dd1faefc008bd3e89952c9035f0ba55"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1423,
+      "source_sha256": "3f6099f7bbca1b4ab604cf74674feb0979c83150ed4b309d3ae9ad53a53ec7f6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/result.json": {
+      "source_bytes": 127865,
+      "source_sha256": "d704589b2beb2bed1e892da58d5d98f2025239e2ebe85c5ceb2d43e96409ebdc",
+      "transform": "MASK_PATHS",
+      "public_bytes": 128030,
+      "public_sha256": "41b78b3b0304d7a210e4167449d8ac4e6cbdb0608c607c840d18476e5667e4e9"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/train-detail.json": {
+      "source_bytes": 117616,
+      "source_sha256": "02681450e2b351382bc8fa1216338c45735e088aa1b1ebe2ac5953dfc9a2ff3d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 117736,
+      "public_sha256": "596a64285a27e34ef14d8f3a229cf502ecabb8e8feaf1b9246961727dd0537d7"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/case/training-events.jsonl": {
+      "source_bytes": 77289,
+      "source_sha256": "eb7d1dac3ab0cd70c4db2a120f756aafef09450b76106ac1bd4f7fe28108b5f2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 77439,
+      "public_sha256": "70b9c92901af335639dd523da88358e7fb23b00fe2b301a8c63c3f9afbaa6526"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/envelope.json": {
+      "source_bytes": 16178,
+      "source_sha256": "5b2804580d043358b368d317d92d50cee342cef3488770f2e12cd160da792e83",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16233,
+      "public_sha256": "8d62a30ce4807c27cfd850a38ef08da0cc31cafe12f570cd2408374c5353a576"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/process-tree.jsonl": {
+      "source_bytes": 560267,
+      "source_sha256": "2d09665b45aa881262bb0d1bfa149b40c2926259bca3cc23e6c4b0a0f8a7d103",
+      "transform": "MASK_PATHS",
+      "public_bytes": 563317,
+      "public_sha256": "ab7721f5596229cba4c54b43ab7d091811649aab76f2440c49ace57414316606"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/resumed/stdout.raw": {
+      "source_bytes": 11120,
+      "source_sha256": "0687a9920f9ffb6c41580044d08e0039f1c0157f6e157105290bd811d09fc3ba"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg/supervisor-result.json": {
+      "source_bytes": 38176,
+      "source_sha256": "a090b13393118c80ac854e1dcfe1cb8f102a49f6c28511d8dca75cf5500f5fc5",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38311,
+      "public_sha256": "c4c8f72c7a645a778cfd827ad57c56f4f24fa9eefc011661b3e43f1bab01c667"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg.audit.json": {
+      "source_bytes": 75410,
+      "source_sha256": "c2d65c76733ea59c135005cd2570eca9847cacc432bbc5f1e3d4f0b1c6b9f97e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 75415,
+      "public_sha256": "7ab462342f1adcd695213ec5e1fea00831bfbe1c7d8313fd958f3a605fc9a281"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg.audit.stdout.raw": {
+      "source_bytes": 136,
+      "source_sha256": "13d2ef9ca2da168208cbb206c03535536cc240acc3585c0110e9a1c094b99c26"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg.coordinator-case.json": {
+      "source_bytes": 8292,
+      "source_sha256": "8c9fd40f794a0c8bce29d611bbb87cab2ef6c99c7f5862b80e037693f01431d9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8302,
+      "public_sha256": "24ef731d234bef04702521379fb2c31c2b5174d94c0adafae33e616a98b9cebe"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-seg.stdout.raw": {
+      "source_bytes": 119,
+      "source_sha256": "b7ea102dd3fd5701ced4cc5f1e91430b6b585a9cbe8df2347841dadb84236e90"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/case/dataset-files.json": {
+      "source_bytes": 2312,
+      "source_sha256": "3cd1c41eeb89df4735d709ffffacbff179a60b705edfc99cc4be416b01455d13"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 475,
+      "source_sha256": "6c4840cdc6a6d96349f47a981382b92301c3f350e9a9c8881e4a62961ad45862"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/case/result.json": {
+      "source_bytes": 9976,
+      "source_sha256": "b0cf94bc77740988433f1b4dc149382a96303dfdf80a58f8b10ba6f9d04621e0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10021,
+      "public_sha256": "d9a558ea73fbc774300aa4207fb518c438d84383c4b8fc699c77b617bb9f40b1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2106,
+      "source_sha256": "7c2359073c52ffaf9478244c368852da8b7456bec31b3e34ddf3e6157f4039a1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 655,
+      "source_sha256": "6fa1fd03ec4d87865827d6d1f1e5682ac0b8956494105ac9b69cdbb8017b632f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/case/training-events.jsonl": {
+      "source_bytes": 42578,
+      "source_sha256": "4e0475a114bbe912c550ab54535dd816cb9ae13983a9ec65cbbfe6a0b378c6f0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 42733,
+      "public_sha256": "ba2424a729cd829f14765f980a871798f5226ead398edd263bcb4cceb5024552"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/envelope.json": {
+      "source_bytes": 16721,
+      "source_sha256": "9efaaabaf710668d15be30466c0117b54051e447b384ff6a8f52dc447eaa234e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16796,
+      "public_sha256": "1d586247ca028c8e5a2cf04607fbc857ee381cbf162a269bd8e787fe82ca9c92"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 173,
+      "source_sha256": "d5cb22221fdec1e44e59e3cf7536db8a89cc238fff225110739d37b18780d149"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/process-tree.jsonl": {
+      "source_bytes": 264034,
+      "source_sha256": "e10d50556d059ccad754699166966fda478fa0acaebc8da47f0ec794c3961b0a",
+      "transform": "MASK_PATHS",
+      "public_bytes": 265974,
+      "public_sha256": "74b11d679b2d9d3eafea677c2d3c3882040ae81cf768ee9be3c071ebb7f789e3"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/interrupted/stdout.raw": {
+      "source_bytes": 8549,
+      "source_sha256": "e84435deb053400310c2fa61c672fa3d8c0e774fa63dc9ac04396a45b8050e28",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8554,
+      "public_sha256": "5cbad18f0bfa23a4a3b75b5d52a2fc9a9ac60f82daeefdc032badc9fbb65accd"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/dataset-files.json": {
+      "source_bytes": 2312,
+      "source_sha256": "3cd1c41eeb89df4735d709ffffacbff179a60b705edfc99cc4be416b01455d13"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/independent-eval/result.json": {
+      "source_bytes": 15919,
+      "source_sha256": "445c2822b32f0869cdfe4c0b57dd16fd4e5b2a3c00c874419f55207370bd3a20",
+      "transform": "MASK_PATHS",
+      "public_bytes": 15954,
+      "public_sha256": "8d002ca28ec94ce4db9be46e6150fbc5b8fa674ed977fbebd484786b19d91f6b"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1165,
+      "source_sha256": "687bc9bceee06048c00082623d73c597e26601e898c8ec1dbe468bd38dcc09b8"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/result.json": {
+      "source_bytes": 93827,
+      "source_sha256": "79c5a81ba2864e4e519f4aad63397dc8260893d916d92b0254cfe042123e6b21",
+      "transform": "MASK_PATHS",
+      "public_bytes": 93992,
+      "public_sha256": "9947b2306e8e3de38d2a0a44f0bc553b3ee77be77c6d4c9dca457f19dfa80222"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/train-detail.json": {
+      "source_bytes": 83559,
+      "source_sha256": "4f98bb17f94008cfeed228d189222d9a291e71f2f01d32e1a7755dd8723ebd30",
+      "transform": "MASK_PATHS",
+      "public_bytes": 83679,
+      "public_sha256": "3f73cb8b06cc29b09996a33dd6cc3bf5727ddd48e0312c54d0a9b37bd8e8b12e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/case/training-events.jsonl": {
+      "source_bytes": 55792,
+      "source_sha256": "b0f84cded64641418ae80a66d9c7e880527edc829bf5cca0d83ed42fa2d03079",
+      "transform": "MASK_PATHS",
+      "public_bytes": 55942,
+      "public_sha256": "7e61fa79ad9b9dcccdbf5d72f340de3ef6ecb157ad3830ef391db1214110c8a6"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/envelope.json": {
+      "source_bytes": 16233,
+      "source_sha256": "498a446b16ee2298df5abbbd2bd4f0f5a438dca6eff3973c8b50b589bcaeb0f9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16288,
+      "public_sha256": "17a885a0311bc3159b5def25ce3f96c5e71d0b2b554d920292330e5c4d3e291b"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/process-tree.jsonl": {
+      "source_bytes": 548802,
+      "source_sha256": "c3c2caa9ce86315a9aa047a9e004432fffc4960632a9693b6b69712abd52acb4",
+      "transform": "MASK_PATHS",
+      "public_bytes": 551762,
+      "public_sha256": "40a57a23d480d869f68e4d2d5ca8e980420874f50a5aa6af23515f51df4fb760"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/resumed/stdout.raw": {
+      "source_bytes": 10382,
+      "source_sha256": "c925436b56409af8254c6e2ac94837dd3e5fa427d8145957564ca9a075707bc2"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem/supervisor-result.json": {
+      "source_bytes": 38284,
+      "source_sha256": "de0d53346dc5e5d630dddf1f9f747ac0cd24c851748132d202e7d14250a05ba1",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38419,
+      "public_sha256": "2f55a51f972071b7fcec5117a0d701b088092d1a799cc6876aee1a7d4b72b7bb"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem.audit.json": {
+      "source_bytes": 41666,
+      "source_sha256": "0147e6938ea075ec3aad05cce8ead1b48c1d75d358b1ff752e1f9286a3c9642c",
+      "transform": "MASK_PATHS",
+      "public_bytes": 41671,
+      "public_sha256": "318b540687d5472b490b18be140782a2cf9fbe9c12491a594aef013a12a416e5"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem.audit.stdout.raw": {
+      "source_bytes": 136,
+      "source_sha256": "57317754e45781bd31c978421192b7ee6ff66070033260c0445619e1b7410a1d"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem.coordinator-case.json": {
+      "source_bytes": 8295,
+      "source_sha256": "6545d17ccbc43e91a80d161e2a05b6e8136fe0ae72f51f271d7ac144cb8507f7",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8305,
+      "public_sha256": "caa1c991c6069e36eb458e81aa30eda9b83a61a1121ac0ed41966f4646bbc957"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-sem.stdout.raw": {
+      "source_bytes": 119,
+      "source_sha256": "8b9c509b0c6282549232fd6baf232c5432920704502bff065193e46286cdf214"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/case/dataset-files.json": {
+      "source_bytes": 4139,
+      "source_sha256": "38e505824001d43488bee6e35b1f44baa777b5e984ba319635d80d65d20efc3c"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 471,
+      "source_sha256": "9ab67e3b593341a3079bf636577f4b6ed035c4012a40ab73dcdf500219af721f"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/case/result.json": {
+      "source_bytes": 9891,
+      "source_sha256": "30c11c4e793a80ee054835f7b36ce735dca8a92870fe616d949c82d82b7f7658",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9936,
+      "public_sha256": "dfdcb956606d9906ec85acd985376edc55dfd91cfa489227aa4e94611aa33bed"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2082,
+      "source_sha256": "e4a269ad2d07ecc104522504cf778016cf838388b91fff078fec0755175bedfb"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 805,
+      "source_sha256": "8c0eaf1103892ef5c8ba36f68d0075353e9f044b96f3fe1c7be67c79025fdef1"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/case/training-events.jsonl": {
+      "source_bytes": 42706,
+      "source_sha256": "e6283853ae3c026d67403958878703066f5f15c9f0de1110c370f56913e0db1d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 42861,
+      "public_sha256": "a77a1fcb5ad3a681400947a4d9a1075b8870aa7cd18306b924b5975b67439c50"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/envelope.json": {
+      "source_bytes": 16533,
+      "source_sha256": "98ba21e05ae78ebf5b382d55999287429a0647d8e91e3dd39316a79abf068642",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16608,
+      "public_sha256": "d3ac96ccc85e9739a6ecf149a6bb26c185d01d1c4b6ee7bacbb2c9fcdc4fd24e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 173,
+      "source_sha256": "dd0e63e9145a3435f8ad6dc00fd60ec8b01186d4f49d5257d9065bb3c173b466"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/process-tree.jsonl": {
+      "source_bytes": 339915,
+      "source_sha256": "1a0b5086fc035cc0b6e65be71adbdaa9f1a608361713e68787f8ead58b372ba2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 342465,
+      "public_sha256": "0c83dd56879c8e029c6b0303be2d2ed5ccf0bbc3ae02a64a98eed3956f013443"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/interrupted/stdout.raw": {
+      "source_bytes": 9505,
+      "source_sha256": "f71228839dcd8f1292375b4de06240a65c6df09aa4c8150b2f5edc3aaf3e2953",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9510,
+      "public_sha256": "9e35045895fd12f401dc70cdeab5ed8a762b836b04acfa1e6223058a7abd7479"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/dataset-files.json": {
+      "source_bytes": 4139,
+      "source_sha256": "38e505824001d43488bee6e35b1f44baa777b5e984ba319635d80d65d20efc3c"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/independent-eval/result.json": {
+      "source_bytes": 15882,
+      "source_sha256": "63e1a6b1f2d9076211a010e2aafe8e04450accd02a6a4847f65f443479819cc6",
+      "transform": "MASK_PATHS",
+      "public_bytes": 15917,
+      "public_sha256": "e4f842df2039261674ef4bab9c27b3fcb72a4e21c94fef05829e002313c046d3"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1239,
+      "source_sha256": "197d04187055512dbc5355b65b063be1596818820ead600563771350e7ecf479"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/result.json": {
+      "source_bytes": 143423,
+      "source_sha256": "6409b4aa762c016455a6024ed77b1f5b341275ce20bd2afd727c686524294462",
+      "transform": "MASK_PATHS",
+      "public_bytes": 143588,
+      "public_sha256": "23cde77b754ee2997b4505e7937d3ee887cc3a9bc8341bf0a0f240867d2f666e"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/train-detail.json": {
+      "source_bytes": 133260,
+      "source_sha256": "07ca4c5bed1cd7b0ced732da0b4c4f5e055cee12eb63e3498cab326310ba2b3e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 133380,
+      "public_sha256": "c1118a24f2ef4df935ffafa785bf2c4de5f62785efc4ffa77f868e23f4464623"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/case/training-events.jsonl": {
+      "source_bytes": 86421,
+      "source_sha256": "299e00b7719d88e989e6a0a1e1376f79bf784b0c71dec1440e338bccc53c8e98",
+      "transform": "MASK_PATHS",
+      "public_bytes": 86571,
+      "public_sha256": "53bed1bacedc56da33a58f6357a992a9badcce5147ace4eaf24820dd618c74c4"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/envelope.json": {
+      "source_bytes": 16004,
+      "source_sha256": "ba51fd5ae8d3b63a6882b4e779c5a39a468220973a93ebf71b57ced37cb4f958",
+      "transform": "MASK_PATHS",
+      "public_bytes": 16059,
+      "public_sha256": "700186db83fb48192971d3271e7dbf22390a7ced4bab6cf0ce28d314dc85ba2a"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/process-tree.jsonl": {
+      "source_bytes": 642967,
+      "source_sha256": "9455eff20db1c5cd85e698ba9e4138c4c61d75cc9bd792ec384276cb2ac1e489",
+      "transform": "MASK_PATHS",
+      "public_bytes": 646637,
+      "public_sha256": "d3c138ba2ef03d3065707889b8fce7be333275c6ab8b9c577a95fa9a316da762"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/resumed/stdout.raw": {
+      "source_bytes": 10231,
+      "source_sha256": "412651e2311c703f18715232944fee14add5b0c5f22d89f16cb79e4e043ad9fb"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x/supervisor-result.json": {
+      "source_bytes": 37853,
+      "source_sha256": "bebf2b6607904a9c890e5bec0cc549ddda4a6b1e8f9088cd271f0d1522e7e9f3",
+      "transform": "MASK_PATHS",
+      "public_bytes": 37988,
+      "public_sha256": "eb262f502322183f8c48aa1cf31faaadda0bda088c67521498f01eacbb3ad751"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x.audit.json": {
+      "source_bytes": 90336,
+      "source_sha256": "73a28a11464b535aba3f3c2eb5b6a6ee4e9dd50dc0cb4c7a6f7febdfcfab5897",
+      "transform": "MASK_PATHS",
+      "public_bytes": 90341,
+      "public_sha256": "7980ab59345b2acd78c92496bed80d628f28a641cd95e7a1bc3883236bc8f0fd"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x.audit.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x.audit.stdout.raw": {
+      "source_bytes": 132,
+      "source_sha256": "62618a2adf261001cc62668a4ec75b12c0387d2140006aaa895315ac18f00d77"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x.coordinator-case.json": {
+      "source_bytes": 8161,
+      "source_sha256": "9cecaace9a457243d760b1c5373030ebce61e2f3e2f65006393a141dc3073784",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8171,
+      "public_sha256": "6a921fdf1511e44318087dd8cd6a7dc50c303666c591a384e78e8dce40d98fba"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26x.stdout.raw": {
+      "source_bytes": 115,
+      "source_sha256": "e46eadcc9c267ffc80660b212e4bce497d49e94d11653285af8ea37aa3f94d5a"
+    },
+    "outputs/rdna4-execution-20261127/remaining-resume-matrix-001-resume-matrix-recovered.json": {
+      "source_bytes": 66932,
+      "source_sha256": "85f9280c658ee1e12c304424fbdff242bd200bb123e9d22e32e484534c3f8b1c",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67002,
+      "public_sha256": "f9731bb1c62edcd6edbfcfb71e9e6ef895ae1a543a0d1e4dbda97595bd6f96c6"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/detect-resume-001-spec.json": {
+      "source_bytes": 963,
+      "source_sha256": "4d04899fa2b90d0e97d137dc865820e2e01ee3d4377774858b087a07c73ffdf9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 973,
+      "public_sha256": "2b8858c54b7f3de66134a7b0c4b367d87b57733321d7efe77bef73bfe82bf8ca"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/dataset-files.json": {
+      "source_bytes": 4139,
+      "source_sha256": "38e505824001d43488bee6e35b1f44baa777b5e984ba319635d80d65d20efc3c"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/interrupt-ready.json": {
+      "source_bytes": 450,
+      "source_sha256": "b9c2f0b541ddaf63e2015a5d7c05bd75eaad6795e0be997f662446fafa9bfe07"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/result.json": {
+      "source_bytes": 8512,
+      "source_sha256": "3303d665ce6fdbe3cfb97094318ebb6730b32cf3da5cfc756b6229709e548560",
+      "transform": "MASK_PATHS",
+      "public_bytes": 8547,
+      "public_sha256": "1758b861994f51e6eee5f357cd9f50c282f1d6b186d72e5b2fe01e968b6f3a41"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/runs/train/args.yaml": {
+      "source_bytes": 2010,
+      "source_sha256": "78a43c08c2fbda64eac74a0bd8be851394c0de90ae5fd17e24fd44e364c82c30"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/runs/train/results.csv": {
+      "source_bytes": 807,
+      "source_sha256": "53c343cf18995ef6771196ce1fcc3a0874c2ea2941198bba590c23f8f51616f2"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/case/training-events.jsonl": {
+      "source_bytes": 38043,
+      "source_sha256": "12e4c1427f9bdcd4db493d9edf29ec7e9309fbec9b816cc1333ae33659584823",
+      "transform": "MASK_PATHS",
+      "public_bytes": 38148,
+      "public_sha256": "8547928645292e8b4049f009db9572f0cc9193bcd04f9c5de62d35904a2f58cf"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/envelope.json": {
+      "source_bytes": 14967,
+      "source_sha256": "dcf6f67244229dd96d5a96cd754288bb8d91621a89b55efd473b686469966e00",
+      "transform": "MASK_PATHS",
+      "public_bytes": 15032,
+      "public_sha256": "fcd63768e0602f67ba86f298f0159721e9ee2561512e332dd546f36cade16568"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/interrupt-taskkill.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/interrupt-taskkill.stdout.raw": {
+      "source_bytes": 170,
+      "source_sha256": "15043d48ff3fd8aa5bd4d8cd240600629db091d78908311d28895c1dfe5dbcda"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/process-tree.jsonl": {
+      "source_bytes": 273904,
+      "source_sha256": "847781b9c91068b276c70e0571044490cd071c3890492889b8706cb2eee4f093",
+      "transform": "MASK_PATHS",
+      "public_bytes": 276024,
+      "public_sha256": "3ddeb13a2aafa766d9ca6a7dfc6ac31294b054c6d22bc683b390e9fb49e8dbc6"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/interrupted/stdout.raw": {
+      "source_bytes": 9313,
+      "source_sha256": "77963a6c2eaabd535e60249bea08bc05b793f6041b45ddc66b75bc5e09b8732b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9318,
+      "public_sha256": "21f100b25d74909ff02d85cad5446a73dfad4e23f241d8d9d6c32fbaae95af61"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resume-audit.json": {
+      "source_bytes": 65453,
+      "source_sha256": "1b5b04cf2e48042315c271240a9c719136c008e9d4a3d6982b6fcdee88806647",
+      "transform": "MASK_PATHS",
+      "public_bytes": 65458,
+      "public_sha256": "7900609933c76843ce13b7a8b09e1d2cdac59b6b4fef773bd131e2622443ad1a"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/dataset-files.json": {
+      "source_bytes": 4139,
+      "source_sha256": "38e505824001d43488bee6e35b1f44baa777b5e984ba319635d80d65d20efc3c"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/independent-eval/result.json": {
+      "source_bytes": 14307,
+      "source_sha256": "aac9276a65f16e2e9e8e96153c7982f52df4b07a9e0758b2779bb04a090c6793",
+      "transform": "MASK_PATHS",
+      "public_bytes": 14332,
+      "public_sha256": "6df587d3b44d3a3a3d706acdf10097c9fafe653f53d040269afb16f95319308a"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/independent-eval.stdout.log": {
+      "source_bytes": 1218,
+      "source_sha256": "37c377c869c804adfd1155ebb8ea80f30824b26df3927b4c14461f45174cb596"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/result.json": {
+      "source_bytes": 108615,
+      "source_sha256": "ebcc06f444f9632506e51d36f9542262b38d7e9e20c6e8b63fd9b1f4228aeb63",
+      "transform": "MASK_PATHS",
+      "public_bytes": 108730,
+      "public_sha256": "66402851a0862d6ec666ba7f7c4bb5e4c78bf2aae96ac21f55ec59cc4d5fabfb"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/train-detail.json": {
+      "source_bytes": 99906,
+      "source_sha256": "a62ca240686f06998aacdaf5ba4e42e25beaffe977088892e6f5778f39d0e40d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 99986,
+      "public_sha256": "d5787373dbe3fc1c5c1f90da02d5f6aacac1d9b7318aab1f2fff4a18f0b93166"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/case/training-events.jsonl": {
+      "source_bytes": 65040,
+      "source_sha256": "2e626305ef254d8a07ac12bf5b491434b8b29917fd765387ad82646377222dc1",
+      "transform": "MASK_PATHS",
+      "public_bytes": 65140,
+      "public_sha256": "16c725e9251b3812ce379d85fa3aa1b0030ac5e203adc5d37f61349ebebb9cca"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/envelope.json": {
+      "source_bytes": 14240,
+      "source_sha256": "179a399a0f5c90d419a812050a8fe94a5b7242857e066a0a835d9dce4d5dd644",
+      "transform": "MASK_PATHS",
+      "public_bytes": 14285,
+      "public_sha256": "39c207bb14009b81608e35af134e3ee20b99f491904b115d9e280ecaf20264b2"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/process-tree.jsonl": {
+      "source_bytes": 564965,
+      "source_sha256": "fe38f9eeca2bf2cf211e2334be8b0c4eea0be68a55a5b5c0090ab4ede838c7c9",
+      "transform": "MASK_PATHS",
+      "public_bytes": 568255,
+      "public_sha256": "029a781a1dd528736f5a63783a3421ecd127b7e64526dd5c543e45ad810ff26e"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/resumed/stdout.raw": {
+      "source_bytes": 9890,
+      "source_sha256": "7445c70c2bf1d68e02f63ab85cc75a9f815b43da093a5c0a0d1fcce9185170c0"
+    },
+    "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/detect-resume-001/supervisor-result.json": {
+      "source_bytes": 34166,
+      "source_sha256": "741cf7a41e24b427482b4bc98f41059e9b0caf929c3b6793117c054ff27cf034",
+      "transform": "MASK_PATHS",
+      "public_bytes": 34281,
+      "public_sha256": "57caff4bbe04f56659f4d0df6ac53fe653e5d325d15f5414c2be340fe078a0ff"
+    },
+    "outputs/rdna4-execution-20261127/training-harness/resume-review/remaining-resume-coordinator-v1/resume-specialty-plan-v1.json": {
+      "source_bytes": 10721,
+      "source_sha256": "0b9cec611ac93ff47e6ea779beb078464c3efbccadcd535aee6a8ea3dc9122a2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10761,
+      "public_sha256": "64803e92b8ce310d9c6489625a0f8a6fdd31592b846a0dcdf0cb4f8a5724a7c1"
+    }
+  },
+  "original_tools": {
+    "tools/audit_training_events_v1.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/resume-review/audit_training_events_v1.py",
+      "bytes": 11112,
+      "sha256": "36d59fc6af0bf8027fbd476bac7587dfbd9a5b10ff9dd06285dbdcb31a29e5aa"
+    },
+    "tools/resume_coordinator_v1.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/resume-review/remaining-resume-coordinator-v1/resume_coordinator_v1.py",
+      "bytes": 14696,
+      "sha256": "ae86639aa28025b6821b215680a091b234443842ed84229b7d7a40bd92b32b96"
+    }
+  }
+}

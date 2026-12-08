@@ -1,0 +1,30 @@
+{
+  "case": {
+    "id": "yolo26n-sem",
+    "task": "semantic",
+    "size": "n",
+    "model": "yolo26n-sem.pt",
+    "dataset": "cityscapes8.yaml",
+    "smoke_imgsz": 512,
+    "training_epochs": 3,
+    "default_batch": 1,
+    "required": true,
+    "status": "NOT_RUN",
+    "source": "https://docs.ultralytics.com/tasks/semantic"
+  },
+  "phase": "train",
+  "preflight": "C:\\r24d08\\receipts\\environment\\physical-preflight.json",
+  "preflight_sha256": "6f08fef74bedbc3f1cbe0734dd5c3f94df11f1ca3b5bdbf211b433fbf3d08290",
+  "wheel_lock_sha256": "12030c2c69e0c1e9b43de5f517ebc27994cdad38971ee6ebb83a6fc8c9088c6e",
+  "device": 0,
+  "epochs": 3,
+  "batch": 1,
+  "workers": 0,
+  "imgsz": 512,
+  "sample_image": "C:\\r24d08\\inputs\\bus.jpg",
+  "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+  "checkpoint": null,
+  "checkpoint_sha256": null,
+  "run_dir": "C:\\r24d08\\cases\\yolo26n-sem\\20261208T073858340016Z-0c1370d1",
+  "created_utc": "2026-12-08T07:38:58.340016+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "model": "yolo26n-depth",
+  "attempt": "20261208T073928963682Z-4921eca5",
+  "role": "best",
+  "checkpoint": {
+    "path": "C:\\r24d08\\cases\\yolo26n-depth\\20261208T073928963682Z-4921eca5\\ultralytics\\train\\weights\\best.pt",
+    "bytes": 10596952,
+    "sha256": "31a382855cebe17e5d6bfc5e9a64a11c9be463871cbbbdcd631890b0a7198f87"
+  },
+  "sample": "C:\\r24d08\\inputs\\bus.jpg",
+  "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+  "imgsz": 384,
+  "gpu": "AMD Radeon RX 9070 XT",
+  "gfx": "gfx1201",
+  "device": "cuda:0",
+  "dtype": "torch.float32",
+  "shape": [
+    1080,
+    810
+  ],
+  "pixels": 874800,
+  "finite": 874800,
+  "nan": 0,
+  "positive_inf": 0,
+  "negative_inf": 0,
+  "finite_min": 2.5749597549438477,
+  "finite_max": 17.213056564331055,
+  "nonconstant": true,
+  "torch": "2.16.0a0+rocm10.3.0a20261116",
+  "ultralytics": "8.4.214",
+  "hip": "7.18.26455",
+  "status": "FINITE"
+}

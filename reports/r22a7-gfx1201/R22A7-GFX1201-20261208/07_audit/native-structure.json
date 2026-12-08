@@ -1,0 +1,469 @@
+{
+  "schema_version": "r22a7-gfx1201-submission-audit-v1",
+  "experiment_type": "community_unofficial_nightly_training_evidence",
+  "verdict": "TRAIN_VALIDATE_RELOAD_PREDICT_MATRIX_35_STRUCTURALLY_COMPLETE",
+  "mandatory_total": 35,
+  "verified_train": 35,
+  "verified_resume": 0,
+  "not_run": [],
+  "rejected": [],
+  "failed_attempts": [],
+  "cases": {
+    "yolo26n": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n/20261204T090740022005Z-483bae5d",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s/20261208T074430230793Z-b3b95e30",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m/20261208T074505391656Z-3bc656e0",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l/20261208T074543055783Z-1cd09084",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x/20261208T074625744983Z-0f0fc496",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26n-seg": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n-seg/20261208T073801671740Z-c33ed3a4",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s-seg": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s-seg/20261208T074743814409Z-34f10e91",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m-seg": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m-seg/20261208T074823585439Z-3b1cd984",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l-seg": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l-seg/20261208T074908204517Z-9c0ae643",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x-seg": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x-seg/20261208T074954951050Z-6f02150a",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26n-sem": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n-sem/20261208T073858340016Z-0c1370d1",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s-sem": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s-sem/20261208T075328792101Z-9dc05125",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m-sem": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m-sem/20261208T075400015726Z-24cf1284",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l-sem": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l-sem/20261208T075433368955Z-3ec8d207",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x-sem": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x-sem/20261208T075509752623Z-1faf6d54",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26n-depth": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n-depth/20261208T073928963682Z-4921eca5",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s-depth": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s-depth/20261208T075616917551Z-40c1be57",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m-depth": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m-depth/20261208T075647971537Z-47e1296b",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l-depth": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l-depth/20261208T075721486833Z-0f6d195b",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x-depth": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x-depth/20261208T075759351823Z-883853c9",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26n-cls": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n-cls/20261208T073957560567Z-474c853b",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s-cls": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s-cls/20261208T075902296008Z-5ee617d6",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m-cls": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m-cls/20261208T075929519435Z-0a2d4154",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l-cls": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l-cls/20261208T075957380698Z-004fdb94",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x-cls": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x-cls/20261208T080027563987Z-9facd616",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26n-pose": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n-pose/20261208T074023529119Z-4506e4f6",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s-pose": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s-pose/20261208T080129037486Z-2581e733",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m-pose": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m-pose/20261208T080207456135Z-37202081",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l-pose": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l-pose/20261208T080247856084Z-e5137cba",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x-pose": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x-pose/20261208T080331234606Z-dc043f3f",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26n-obb": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26n-obb/20261208T074058555220Z-28be8d0a",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26s-obb": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26s-obb/20261208T080449250799Z-0e44a4f7",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26m-obb": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26m-obb/20261208T080524658189Z-58d0843b",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26l-obb": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26l-obb/20261208T080604014698Z-88545057",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    },
+    "yolo26x-obb": {
+      "train": true,
+      "resume": false,
+      "attempt_count": 1,
+      "attempts": [
+        {
+          "path": "cases/yolo26x-obb/20261208T080646100181Z-301236b0",
+          "verdict": "STRUCTURALLY_VERIFIED",
+          "issues": [],
+          "phase": "train"
+        }
+      ]
+    }
+  },
+  "note": "Structural audit of raw byte receipts; not AMD Stable training support or independent AMP numerical certification."
+}
