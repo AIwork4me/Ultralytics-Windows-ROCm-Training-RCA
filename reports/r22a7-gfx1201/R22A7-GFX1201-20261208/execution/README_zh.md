@@ -52,3 +52,26 @@ foreach ($kind in 'best','last') {
 ```
 
 `confirm_inputs.py` 在每个 attempt 的原工作目录和对应 settings 下重放 `YOLO(权重名)`，记录模型实际打开的 ckpt_path，并与官方 SHA 对照。这份旁证补充原 runner 的 `NOT_LOCALLY_IDENTIFIED` 字段。包内保留了原字段。[当期环境及输入收据](../00_preflight/current/)
+
+## 历史专项的复跑环境
+
+复跑八例中断续训或五尺寸官方 depth 配方时，在本报告根目录打开 Windows PowerShell。下面的片段设置两个示例共用的变量。将模型与数据路径指向已按清单核验的本机缓存，为本次复跑选择新的输出目录。历史协调器使用 ordinal 0，命令会先核实设备名与架构。[环境与输入准备](../01_packages/README_zh.md) · [七套数据](../00_preflight/current/datasets.json)
+
+```powershell
+$pack = (Get-Location).Path
+$py = 'C:\r22a7\venv\Scripts\python.exe'
+$models = Join-Path $env:USERPROFILE 'models\ultralytics\v8.4.0'
+$datasets = 'C:\r22a7\datasets'
+$sample = 'C:\r22a7\venv\Lib\site-packages\ultralytics\assets\bus.jpg'
+$replay = 'C:\pr24-historical-replay-001'
+$env:YOLO_CONFIG_DIR = Join-Path $replay 'settings'
+$env:PYTORCH_HIP_ALLOC_CONF = 'pinned_use_hip_host_register:True'
+$env:PYTHONNOUSERSITE = '1'
+$env:PYTHONIOENCODING = 'utf-8'
+$env:YOLO_AUTOINSTALL = 'false'
+$env:YOLO_OFFLINE = 'true'
+& $py -B -c "import torch; p=torch.cuda.get_device_properties(0); assert p.gcnArchName.split(':')[0]=='gfx1201' and '9070 XT' in p.name, p"
+if ($LASTEXITCODE) { throw 'The historical coordinator requires the RX 9070 XT at ordinal 0.' }
+& $py -B -c "import sys; from ultralytics import settings; settings.update(dict(weights_dir=sys.argv[1], datasets_dir=sys.argv[2], runs_dir=sys.argv[3], sync=False))" $models $datasets "$replay\runs"
+if ($LASTEXITCODE) { throw 'Could not configure replay settings.' }
+```

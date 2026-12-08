@@ -141,7 +141,7 @@ def source_chain(packages, sdk_record_path):
     )
     require(
         f"{pin['pin_sha']} merge-base --is-ancestor returned 0"
-        in (G1 / "source/miopen-ancestry.log").read_text(),
+        in (G1 / "source/miopen-ancestry.log").read_text(encoding="utf-8"),
         "Historical git ancestry",
     )
     return dll, pin["pin_sha"]

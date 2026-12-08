@@ -1,4 +1,6 @@
 model_id	attempt	role	source	bytes	sha256	retention	reviewer_access
+yolo26n	detect-pilot-001	best	C:\r22a7\evidence\detect-pilot-001\training\case\runs\train\weights\best.pt	5479109	fd45e2f79673f1fe9d9b36de1d7d89e038d17b3c4e53efb081b43b9bc9c06ae3	2026-12-08 已在 Halo 重读大小与 SHA，保留至审阅及转存完成	待授权发布，历史运行位置见 source，公共下载地址未分配
+yolo26n	detect-pilot-001	last	C:\r22a7\evidence\detect-pilot-001\training\case\runs\train\weights\last.pt	5479109	967d2085b26b2c29a853a923b07046eedfa1efeade1521c3a912f57b480cc76b	2026-12-08 已在 Halo 重读大小与 SHA，保留至审阅及转存完成	待授权发布，历史运行位置见 source，公共下载地址未分配
 yolo26n	detect-pilot-002	input_checkpoint	https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt	5544453	9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef	upstream release policy	public release
 yolo26n	detect-pilot-002	best	C:\r22a7\evidence\detect-pilot-002\training\case\runs\train\weights\best.pt	5479109	e18b471a8ef17b73ebb0d467f9a17b0dde05c438165dd531fff5ad5f1db40f65	未约定对外保留期，当前仅有执行时清单	待授权发布，历史运行位置见 source，公共下载地址未分配
 yolo26n	detect-pilot-002	last	C:\r22a7\evidence\detect-pilot-002\training\case\runs\train\weights\last.pt	5479109	4f00aae158b2c189b5c04f53c7f3aa7f234f62eaed7e081273cee956ff727036	未约定对外保留期，当前仅有执行时清单	待授权发布，历史运行位置见 source，公共下载地址未分配

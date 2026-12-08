@@ -92,9 +92,20 @@
       }
     },
     "preceding_pilot": {
+      "attempt": "detect-pilot-001",
       "status": "FAIL",
       "nbs": 64,
       "effective_updates": 0,
+      "best": {
+        "path": "C:\\r22a7\\evidence\\detect-pilot-001\\training\\case\\runs\\train\\weights\\best.pt",
+        "sha256": "fd45e2f79673f1fe9d9b36de1d7d89e038d17b3c4e53efb081b43b9bc9c06ae3",
+        "bytes": 5479109
+      },
+      "last": {
+        "path": "C:\\r22a7\\evidence\\detect-pilot-001\\training\\case\\runs\\train\\weights\\last.pt",
+        "sha256": "967d2085b26b2c29a853a923b07046eedfa1efeade1521c3a912f57b480cc76b",
+        "bytes": 5479109
+      },
       "error": "ValidationFailure('TRAINING_OBSERVER_FAILED: NO_OBSERVED_EFFECTIVE_OPTIMIZER_UPDATE')",
       "detail": {
         "archive": "05_amp/receipts.zip",

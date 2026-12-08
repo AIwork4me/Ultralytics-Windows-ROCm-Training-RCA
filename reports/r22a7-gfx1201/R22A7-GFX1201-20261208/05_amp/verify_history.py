@@ -60,6 +60,12 @@ def unpack(section, target):
             path = target / relative
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
+    plans = {"04_resume": "resume-specialty-plan-v1.json", "depth-official": "official-depth-plan.json"}
+    if section in plans:
+        name = plans[section]
+        members = [m for m in index["receipts"] if PurePosixPath(m).name == name]
+        require(len(members) == 1 and (target / members[0]).read_bytes() == (folder / "tools" / name).read_bytes(),
+                f"Published replay plan differs from its indexed archive member in {section}")
     return index["receipts"]
 
 
@@ -116,7 +122,12 @@ def measure_amp(temp, index, auditor, entry, original):
         require(measured["status"] == "FAIL" and measured["training_observation"]["effective_sampled_parameter_updates"] == 0
                 and measured["training_observation"]["trainer"]["actual_arguments"]["nbs"] == 64,
                 "Original nbs=64 pilot failure is missing")
-        state["preceding_pilot"] = {"status": "FAIL", "nbs": 64, "effective_updates": 0,
+        retained = {item["path"]: item for item in read(PACK / "05_amp/detect-pilot-001-retained.json")["files"]}
+        for role in ("best_checkpoint", "last_checkpoint"):
+            checkpoint = measured[role]
+            require(retained.get(checkpoint["path"]) == {**checkpoint, "exists": True}, f"Stored pilot weight differs: {role}")
+        state["preceding_pilot"] = {"attempt": "detect-pilot-001", "status": "FAIL", "nbs": 64, "effective_updates": 0,
+                                    "best": measured["best_checkpoint"], "last": measured["last_checkpoint"],
                                     "error": measured["error"], "detail": package_ref(section, index, pilot)}
     if model_id == "yolo26x-depth":
         require("PREDICT_RESULT_NOT_FINITE_TARGET_GPU" in evaluation["error"], "Original depth failure is missing")
@@ -222,8 +233,7 @@ def inventory(rows):
     writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
     writer.writerow(["model_id","attempt","role","source","bytes","sha256","retention","reviewer_access"])
     for model_id, groups in rows.items():
-        for kind in ("amp", "resume", "official_depth"):
-            group = groups.get(kind)
+        for group in (groups["amp"].get("preceding_pilot"), groups["amp"], groups.get("resume"), groups.get("official_depth")):
             if not group:
                 continue
             for role in ("input_checkpoint","interrupted_checkpoint","best","last"):
@@ -241,6 +251,8 @@ def inventory(rows):
                     source = cp["path"]
                     access = "待授权发布，历史运行位置见 source，公共下载地址未分配"
                     retention = "未约定对外保留期，当前仅有执行时清单"
+                    if group["attempt"] == "detect-pilot-001":
+                        retention = "2026-12-08 已在 Halo 重读大小与 SHA，保留至审阅及转存完成"
                 writer.writerow([model_id,group["attempt"],role,source,cp["bytes"],cp["sha256"],retention,access])
     return stream.getvalue().encode()
 

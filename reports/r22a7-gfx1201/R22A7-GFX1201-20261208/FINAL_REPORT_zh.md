@@ -12,7 +12,9 @@ Halo 原生 Windows 11 专业版 build 26300，Adrenalin 26.11.2（显示驱动 
 
 ## 35 个模型的训练、重载和数值
 
-detect-n 沿用 12 月 4 日已验 attempt。12 月 8 日先补另外六个 nano，再逐任务串行跑 s/m/l/x，每个模型各用一个新的 Windows 原版 runner 和训练子进程。实际参数为 3 epochs、batch=1、workers=0、AMP 请求开启、optimizer=auto、seed=0、nbs=64，分辨率取自父矩阵。35 个模型各写满 3 行 epoch，105 行 CSV 共 1,755 个数值字段，其中 0 个非有限值。表中时间来自 envelope，包括训练、保存、重载、val 和 predict。显存为 runner 在训练完成后记录的本进程 PyTorch 分配器峰值。下表最后一列来自历史训练器的逐步参数观测。[原始参数和命令](execution/README_zh.md) · [完整结果及每次尝试](model-results.tsv)
+12 月 4 日首次在线准备源码时连接中断，控制进程在启动原生 runner 前结束。离线检出同一父提交后生成的 detect-n attempt 已沿用。[准备中断原件](00_preflight/detect-n/setup-interrupted/cancelled-setup.json)
+
+12 月 8 日先补另外六个 nano，再逐任务串行跑 s/m/l/x，每个模型各用一个新的 Windows 原版 runner 和训练子进程。实际参数为 3 epochs、batch=1、workers=0、AMP 请求开启、optimizer=auto、seed=0、nbs=64，分辨率取自父矩阵。35 个模型各写满 3 行 epoch，105 行 CSV 共 1,755 个数值字段，其中 0 个非有限值。表中时间来自 envelope，包括训练、保存、重载、val 和 predict。显存为 runner 在训练完成后记录的本进程 PyTorch 分配器峰值。下表最后一列来自历史训练器的逐步参数观测。[原始参数和命令](execution/README_zh.md) · [完整结果及每次尝试](model-results.tsv)
 
 | 模型和原件 | 原版验收 | 训练 CSV | 本轮 depth best / last | 秒 / 分配器 MiB | 历史同 ID 实测 |
 | --- | --- | --- | --- | ---: | --- |

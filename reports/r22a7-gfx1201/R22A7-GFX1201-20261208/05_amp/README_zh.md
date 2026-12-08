@@ -13,7 +13,7 @@
 | 自然溢出后 scale 降低、整组参数保持不变 | 107 |
 | 梯度有限、采样参数改变量为 0 | 5 |
 
-每个 semantic 尺寸均未触发自然溢出。有效更新只要求观测到一个采样参数变化。重载检查关联训练 best SHA、验证器设备和预测张量。detect-n 最早的 nbs=64 pilot 有 0 次有效更新，随后 nbs=1 训练得到 best，原验证回调读取 DetectionValidator.model 报错。同 SHA 的独立验证回调复测通过。x-depth 原始通用 3 轮训练的 best 在 cuda:0 的 1080×810 预测出现非有限值，保留其失败返回与命令。两者的原始失败均可从逐模型条目找到。[detect-n](models/yolo26n.json) · [x-depth](models/yolo26x-depth.json)
+每个 semantic 尺寸均未触发自然溢出。有效更新只要求观测到一个采样参数变化。重载检查关联训练 best SHA、验证器设备和预测张量。detect-n 最早的 nbs=64 pilot 有 0 次有效更新，随后 nbs=1 训练得到 best，原验证回调读取 DetectionValidator.model 报错。同 SHA 的独立验证回调复测通过。x-depth 原始通用 3 轮训练的 best 在 cuda:0 的 1080×810 预测出现非有限值，保留其失败返回与命令。两者的原始失败均可从逐模型条目找到。零更新用例的 best 和 last 已在 Halo 按执行时 SHA 再次核对。[两份权重的复读结果](detect-pilot-001-retained.json)[detect-n](models/yolo26n.json) · [x-depth](models/yolo26x-depth.json)
 
 ## 离线复核
 
@@ -25,4 +25,4 @@ python3 -B 05_amp/verify_history.py
 
 三个目录的 receipts.zip 保留原工作区目录层次。archive-index.json 为每个成员列出原文件相对于 WSL 项目根目录的位置、原字节数和原 SHA256。MASK_PATHS 成员仅将 Windows 用户资料夹的账户名替换为 REDACTED，将本地 WSL 项目绝对路径替换为 <WSL_PROJECT>，同时列出派生副本的字节数和 SHA。原日志内引用的摘要保留实测值，可与索引中的原件摘要对照。原件保存在受限的 WSL 项目归档中，对外访问截至本地交付时尚待授权。ZIP 和派生记录均独立于严格验收器的 cases 目录。[AMP 附件索引](archive-index.json) · [训练收据](receipts.zip) · [历史收集脚本](tools/collect_history.py)
 
-公开模型以 Ultralytics v8.4.0 release 的大小与 SHA256 对照训练实载输入。训练得到的 checkpoint 和中断副本保留执行时的路径、字节数和 SHA，外部审阅者可从转存清单查看授权状态和保留期。张量数值来自每个相应进程的实测记录。[官方权重摘录](public-weights.json) · [144 行 checkpoint 转存清单](checkpoint-inventory.tsv) · [公开 release](https://github.com/ultralytics/assets/releases/tag/v8.4.0)
+公开模型以 Ultralytics v8.4.0 release 的大小与 SHA256 对照训练实载输入。训练得到的 checkpoint 和中断副本保留执行时的路径、字节数和 SHA，外部审阅者可从转存清单查看授权状态和保留期。张量数值来自每个相应进程的实测记录。[官方权重摘录](public-weights.json) · [146 行 checkpoint 转存清单](checkpoint-inventory.tsv) · [公开 release](https://github.com/ultralytics/assets/releases/tag/v8.4.0)

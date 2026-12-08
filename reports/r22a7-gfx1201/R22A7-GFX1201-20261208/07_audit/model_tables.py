@@ -7,6 +7,7 @@ import io
 import json
 import math
 from pathlib import Path
+import subprocess
 
 PACK = Path(__file__).resolve().parents[1]
 REPO = PACK.parents[2]
@@ -92,8 +93,11 @@ def build():
             published = PACK / member["path"]
             require(published.stat().st_size == member["bytes"] and digest(published) == member["sha256"],
                     f"Transferred bytes differ in {member['path']}")
+    source_commit = plan["source_commit"]
     for relative, expected in plan["source_files"].items():
-        require(digest(REPO / relative) == expected, f"Frozen source differs in {relative}")
+        blob = subprocess.check_output(["git", "cat-file", "blob", f"{source_commit}:{relative}"], cwd=REPO)
+        require(hashlib.sha256(blob).hexdigest() == expected, f"Frozen Git source differs in {relative}")
+    subprocess.run(["git", "diff", "--quiet", source_commit, "--", *plan["source_files"]], cwd=REPO, check=True)
     replay = {}
     for f in sorted(env.glob("input-reload-*.json")):
         for item in read(f)["rows"]:
