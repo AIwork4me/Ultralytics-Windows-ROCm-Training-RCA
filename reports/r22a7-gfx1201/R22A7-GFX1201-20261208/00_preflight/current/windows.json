@@ -1,0 +1,19 @@
+{
+    "release":  null,
+    "windows":  "Microsoft Windows 11 专业版",
+    "video":  [
+                  {
+                      "Name":  "AMD Radeon(TM) 8060S Graphics",
+                      "DriverVersion":  "32.0.32029.2010"
+                  },
+                  {
+                      "Name":  "AMD Radeon RX 9070 XT",
+                      "DriverVersion":  "32.0.32029.2010"
+                  }
+              ],
+    "cpu":  "AMD RYZEN AI MAX+ PRO 395 w/ Radeon 8060S",
+    "build":  "26300",
+    "adrenalin":  "32.0.32029.2010",
+    "timestamp_utc":  "2026-12-08T07:38:21.7236974Z",
+    "ram_bytes":  136661307392
+}

@@ -1,0 +1,86 @@
+{
+  "name": "no-optimizer",
+  "started_utc": "2026-12-08T08:20:35.034546+00:00",
+  "pid": 6120,
+  "ppid": 15140,
+  "stage": "return",
+  "training_events": [
+    {
+      "hook": "on_train_start",
+      "start_epoch": 0,
+      "resume": false,
+      "device": "cuda:0",
+      "epochs": 3,
+      "optimizer": "AdamW",
+      "actual_amp": true,
+      "save_dir": "C:\\r24d08\\controls-001\\no-optimizer\\train"
+    }
+  ],
+  "actual_batch_count": 12,
+  "device": {
+    "ordinal": 0,
+    "name": "AMD Radeon RX 9070 XT",
+    "gfx": "gfx1201",
+    "total_bytes": 17095983104,
+    "visible": [
+      "AMD Radeon RX 9070 XT",
+      "AMD Radeon(TM) 8060S Graphics"
+    ]
+  },
+  "runtime": {
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "hip": "7.18.26455",
+    "ultralytics": "8.4.214",
+    "rocm": "10.3.0a20261116",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\r22a7\\venv\\Scripts\\python.exe"
+  },
+  "fixture": {
+    "source": {
+      "path": "C:\\r22a7\\evidence\\detect-resume-001\\interrupted-source.pt",
+      "bytes": 26412741,
+      "sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496"
+    },
+    "original_epoch": 2,
+    "original_optimizer_tensor_states": 366,
+    "mutation": "delete optimizer key only",
+    "input": {
+      "path": "C:\\r24d08\\controls-001\\no-optimizer\\fixture.pt",
+      "bytes": 5507887,
+      "sha256": "bb93cb5a8c7f704bf29d9d9d1468c367f65b510b98baaf482c56e8feb8de0bf8"
+    }
+  },
+  "requested_args": {
+    "data": "coco8.yaml",
+    "epochs": 3,
+    "batch": 1,
+    "imgsz": 320,
+    "device": 0,
+    "workers": 0,
+    "nbs": 64,
+    "seed": 0,
+    "amp": true,
+    "plots": false,
+    "verbose": false,
+    "cache": false,
+    "save": true,
+    "project": "C:\\r24d08\\controls-001\\no-optimizer",
+    "name": "train",
+    "save_dir": "C:\\r24d08\\controls-001\\no-optimizer\\train",
+    "resume": true
+  },
+  "checkpoints": [
+    {
+      "path": "C:\\r24d08\\controls-001\\no-optimizer\\train\\weights\\best.pt",
+      "bytes": 5479045,
+      "sha256": "333a315b162d05e5da7f03373a6eabfa3e0bb7d295bd0e00d211b5e6533df3b1"
+    },
+    {
+      "path": "C:\\r24d08\\controls-001\\no-optimizer\\train\\weights\\last.pt",
+      "bytes": 5479045,
+      "sha256": "a9afe847ad96caf12b008d3da49c92c60931e4221ef56ecee73803b87fb6b2e7"
+    }
+  ],
+  "call_returned": true,
+  "finished_utc": "2026-12-08T08:21:00.881890+00:00"
+}

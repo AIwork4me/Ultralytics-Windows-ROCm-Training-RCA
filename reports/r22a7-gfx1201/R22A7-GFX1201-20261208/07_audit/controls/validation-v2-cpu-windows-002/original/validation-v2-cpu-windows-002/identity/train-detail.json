@@ -1,0 +1,53 @@
+{
+  "training_observation": {
+    "trainer": {
+      "train_loader_num_workers": 2
+    },
+    "worker_snapshots": [
+      {
+        "status": "OBSERVED",
+        "utc": "fixture",
+        "python_processes": [
+          {
+            "pid": 2940,
+            "ppid": 9748,
+            "create_time": 1795765712.3417082,
+            "name": "python.exe",
+            "cmdline": [
+              "C:\\r22a7\\python312\\python.exe",
+              "C:\\r22a7\\validation-harness-v2\\process_fixture_v2.py",
+              "--role",
+              "trainer",
+              "--out-dir",
+              "C:\\r22a7\\evidence\\validation-v2-cpu-windows-002\\identity",
+              "--lifetime",
+              "60",
+              "--workers",
+              "2"
+            ]
+          },
+          {
+            "pid": 900001,
+            "ppid": 2940,
+            "create_time": 1795765712.441708,
+            "cmdline": [
+              "python",
+              "-c",
+              "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=2940)"
+            ]
+          },
+          {
+            "pid": 900001,
+            "ppid": 2940,
+            "create_time": 1795765712.441708,
+            "cmdline": [
+              "python",
+              "-c",
+              "from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=2940)"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "member": "validation-v2-cpu-windows-002.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002.json",
+    "original_bytes": 51821,
+    "original_sha256": "3eca61613c9c0022e19a319e86d1219c61a12ab5148e2a6f92f7a6b1d6c845bc",
+    "public": "original/validation-v2-cpu-windows-002.json",
+    "public_bytes": 51821,
+    "public_sha256": "3eca61613c9c0022e19a319e86d1219c61a12ab5148e2a6f92f7a6b1d6c845bc",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/actual-venv/result.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/actual-venv/result.json",
+    "original_bytes": 104,
+    "original_sha256": "2fe7fc3a8af48f8325bb6fae0867d958e59db422bdc00874a30bda2412f02ab5",
+    "public": "original/validation-v2-cpu-windows-002/actual-venv/result.json",
+    "public_bytes": 104,
+    "public_sha256": "2fe7fc3a8af48f8325bb6fae0867d958e59db422bdc00874a30bda2412f02ab5",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-normal/launcher.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-normal/launcher.json",
+    "original_bytes": 117,
+    "original_sha256": "8dd113b1dc9c376887d790836e339b516d94f5f8194401dd7237610d43c6fc01",
+    "public": "original/validation-v2-cpu-windows-002/eval-normal/launcher.json",
+    "public_bytes": 117,
+    "public_sha256": "8dd113b1dc9c376887d790836e339b516d94f5f8194401dd7237610d43c6fc01",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-normal/result.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-normal/result.json",
+    "original_bytes": 104,
+    "original_sha256": "c3d582db3d4316f155c8f1ca9b8422d3169c7fe0310d4af88f2df8a7a3832804",
+    "public": "original/validation-v2-cpu-windows-002/eval-normal/result.json",
+    "public_bytes": 104,
+    "public_sha256": "c3d582db3d4316f155c8f1ca9b8422d3169c7fe0310d4af88f2df8a7a3832804",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-timeout/launcher.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-timeout/launcher.json",
+    "original_bytes": 117,
+    "original_sha256": "ef00957015bb64877e98a3e7be109286f22ace6f145279c89bef4ba3fe5245e5",
+    "public": "original/validation-v2-cpu-windows-002/eval-timeout/launcher.json",
+    "public_bytes": 117,
+    "public_sha256": "ef00957015bb64877e98a3e7be109286f22ace6f145279c89bef4ba3fe5245e5",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-timeout/result.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-timeout/result.json",
+    "original_bytes": 152,
+    "original_sha256": "1b9cf3672a799bcc594e06938e03ffac8cc908d1c86e9ef3b6ac51f4281eac39",
+    "public": "original/validation-v2-cpu-windows-002/eval-timeout/result.json",
+    "public_bytes": 152,
+    "public_sha256": "1b9cf3672a799bcc594e06938e03ffac8cc908d1c86e9ef3b6ac51f4281eac39",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-timeout/worker-0/worker.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-timeout/worker-0/worker.json",
+    "original_bytes": 84,
+    "original_sha256": "8f3aa976584ce5e942ff2f710fd548de68eeae9362432dc138a25af6fc3c38dd",
+    "public": "original/validation-v2-cpu-windows-002/eval-timeout/worker-0/worker.json",
+    "public_bytes": 84,
+    "public_sha256": "8f3aa976584ce5e942ff2f710fd548de68eeae9362432dc138a25af6fc3c38dd",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-timeout-taskkill.stderr.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-timeout-taskkill.stderr.raw",
+    "original_bytes": 0,
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "original/validation-v2-cpu-windows-002/eval-timeout-taskkill.stderr.raw",
+    "public_bytes": 0,
+    "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/eval-timeout-taskkill.stdout.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/eval-timeout-taskkill.stdout.raw",
+    "original_bytes": 510,
+    "original_sha256": "55ebd134e7111970aec7f2dda8ce9f4fc2d40bcac5fbefadeb45dc746830e2aa",
+    "public": "original/validation-v2-cpu-windows-002/eval-timeout-taskkill.stdout.raw",
+    "public_bytes": 510,
+    "public_sha256": "55ebd134e7111970aec7f2dda8ce9f4fc2d40bcac5fbefadeb45dc746830e2aa",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/final-0-taskkill.stderr.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/final-0-taskkill.stderr.raw",
+    "original_bytes": 0,
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "original/validation-v2-cpu-windows-002/final-0-taskkill.stderr.raw",
+    "public_bytes": 0,
+    "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/final-0-taskkill.stdout.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/final-0-taskkill.stdout.raw",
+    "original_bytes": 170,
+    "original_sha256": "88ab943067c96429d3349ceb65f8799c1283857353d112478bc60c8b43511448",
+    "public": "original/validation-v2-cpu-windows-002/final-0-taskkill.stdout.raw",
+    "public_bytes": 170,
+    "public_sha256": "88ab943067c96429d3349ceb65f8799c1283857353d112478bc60c8b43511448",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/identity/launcher.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/identity/launcher.json",
+    "original_bytes": 118,
+    "original_sha256": "40d0ed084ae9283fa338346a30bb77cf1fc9ca4b0b1e07ffdb3a68fbd23199bd",
+    "public": "original/validation-v2-cpu-windows-002/identity/launcher.json",
+    "public_bytes": 118,
+    "public_sha256": "40d0ed084ae9283fa338346a30bb77cf1fc9ca4b0b1e07ffdb3a68fbd23199bd",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/identity/result.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/identity/result.json",
+    "original_bytes": 163,
+    "original_sha256": "dfafd4eb8574a8f3fbea4e456613aa66a6d05c1699a7d19632d4a62f1a367a26",
+    "public": "original/validation-v2-cpu-windows-002/identity/result.json",
+    "public_bytes": 163,
+    "public_sha256": "dfafd4eb8574a8f3fbea4e456613aa66a6d05c1699a7d19632d4a62f1a367a26",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/identity/train-detail.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/identity/train-detail.json",
+    "original_bytes": 1452,
+    "original_sha256": "4546fbd458194e1a9bf628f61e1184c6a989e19528fc008ce9b0b2c140e4b748",
+    "public": "original/validation-v2-cpu-windows-002/identity/train-detail.json",
+    "public_bytes": 1452,
+    "public_sha256": "4546fbd458194e1a9bf628f61e1184c6a989e19528fc008ce9b0b2c140e4b748",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/identity/worker-0/worker.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/identity/worker-0/worker.json",
+    "original_bytes": 84,
+    "original_sha256": "5ac460e9877118f9cf0d40768afeb99fe2cb2aa050b2bf09d57d055bd84c8802",
+    "public": "original/validation-v2-cpu-windows-002/identity/worker-0/worker.json",
+    "public_bytes": 84,
+    "public_sha256": "5ac460e9877118f9cf0d40768afeb99fe2cb2aa050b2bf09d57d055bd84c8802",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/identity/worker-1/worker.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/identity/worker-1/worker.json",
+    "original_bytes": 84,
+    "original_sha256": "0b4ac4f8b5d9014348be62c8f386dd2597ec3c5687cee11c72c0de211b83d192",
+    "public": "original/validation-v2-cpu-windows-002/identity/worker-1/worker.json",
+    "public_bytes": 84,
+    "public_sha256": "0b4ac4f8b5d9014348be62c8f386dd2597ec3c5687cee11c72c0de211b83d192",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/orphan/launcher.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/orphan/launcher.json",
+    "original_bytes": 117,
+    "original_sha256": "6407981c0574f5ac2704c5dc3be6db710e340ebb9d66054c1d99e87c329b862d",
+    "public": "original/validation-v2-cpu-windows-002/orphan/launcher.json",
+    "public_bytes": 117,
+    "public_sha256": "6407981c0574f5ac2704c5dc3be6db710e340ebb9d66054c1d99e87c329b862d",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/orphan/result.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/orphan/result.json",
+    "original_bytes": 152,
+    "original_sha256": "38066ee6d0820d47566d849719a4068156d971c734ef4936176643ceaabf4eb4",
+    "public": "original/validation-v2-cpu-windows-002/orphan/result.json",
+    "public_bytes": 152,
+    "public_sha256": "38066ee6d0820d47566d849719a4068156d971c734ef4936176643ceaabf4eb4",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/orphan/worker-0/worker.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/orphan/worker-0/worker.json",
+    "original_bytes": 84,
+    "original_sha256": "d173b9420f3146d9af659a05554d6cab1cb6dc1184a7b02ea8e5cd9b857db1b6",
+    "public": "original/validation-v2-cpu-windows-002/orphan/worker-0/worker.json",
+    "public_bytes": 84,
+    "public_sha256": "d173b9420f3146d9af659a05554d6cab1cb6dc1184a7b02ea8e5cd9b857db1b6",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/release-launcher",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/release-launcher",
+    "original_bytes": 7,
+    "original_sha256": "a4d451ec23463726f72c43d64c710968f6b602cd653b4de8adee1b556240a829",
+    "public": "original/validation-v2-cpu-windows-002/release-launcher",
+    "public_bytes": 7,
+    "public_sha256": "a4d451ec23463726f72c43d64c710968f6b602cd653b4de8adee1b556240a829",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/test-tree-taskkill.stderr.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/test-tree-taskkill.stderr.raw",
+    "original_bytes": 0,
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "original/validation-v2-cpu-windows-002/test-tree-taskkill.stderr.raw",
+    "public_bytes": 0,
+    "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/test-tree-taskkill.stdout.raw",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/test-tree-taskkill.stdout.raw",
+    "original_bytes": 682,
+    "original_sha256": "2703204297a6c5ee890615abd134138ec5da75074159746bbbbe3951cc323990",
+    "public": "original/validation-v2-cpu-windows-002/test-tree-taskkill.stdout.raw",
+    "public_bytes": 682,
+    "public_sha256": "2703204297a6c5ee890615abd134138ec5da75074159746bbbbe3951cc323990",
+    "profile_replacements": 0
+  },
+  {
+    "member": "validation-v2-cpu-windows-002/unrelated/worker.json",
+    "source": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/validation-v2-cpu-windows-002/unrelated/worker.json",
+    "original_bytes": 84,
+    "original_sha256": "2eaba6aab2cf99691993ff8119ccf641dd9a8f1ac81ff698cf4286e935dfcb87",
+    "public": "original/validation-v2-cpu-windows-002/unrelated/worker.json",
+    "public_bytes": 84,
+    "public_sha256": "2eaba6aab2cf99691993ff8119ccf641dd9a8f1ac81ff698cf4286e935dfcb87",
+    "profile_replacements": 0
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\wr1202\\stage\\mainline-training-native-20261204-004\\source\\scripts\\r22a7_gfx1201\\run_case.py",
+    "run",
+    "--model",
+    "yolo26s-obb",
+    "--phase",
+    "train",
+    "--preflight",
+    "C:\\r24d08\\receipts\\environment\\physical-preflight.json",
+    "--wheel-lock",
+    "C:\\r22a7\\lock-gfx1201-nightly.json",
+    "--sample-image",
+    "C:\\r24d08\\inputs\\bus.jpg",
+    "--out-root",
+    "C:\\r24d08\\cases",
+    "--device",
+    "0",
+    "--batch",
+    "1",
+    "--epochs",
+    "3",
+    "--workers",
+    "0",
+    "--timeout-seconds",
+    "900"
+  ],
+  "cwd": "C:\\r24d08"
+}

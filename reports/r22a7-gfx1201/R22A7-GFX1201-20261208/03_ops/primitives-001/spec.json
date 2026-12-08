@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "C:\\r22a7\\validation\\gpu_primitives.py",
+    "--out",
+    "C:\\r22a7\\evidence\\primitives-001.json"
+  ],
+  "cwd": "C:\\r22a7",
+  "job_dir": "C:\\r22a7\\jobs\\primitives-001",
+  "timeout_seconds": 1200,
+  "environment": {
+    "PYTHONNOUSERSITE": "1"
+  },
+  "path_prepend": [
+    "C:\\r22a7\\tools\\git\\cmd"
+  ]
+}

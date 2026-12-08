@@ -1,0 +1,10 @@
+{
+  "head": "6565026e88ad2fde3da485a4d262568e5eda2569",
+  "files": {
+    "scripts/r22a7_gfx1201/preflight.py": "b13cf126d8986800d43df3e3ebba2d770e3be376ccce559a352ea252fe7ee5d6",
+    "scripts/r22a7_gfx1201/run_case.py": "c737a2a2c8e1aa6e08b8b0254c616f8157d61c8d71da9d2542fb9d1b631b0527",
+    "scripts/r22a7_gfx1201/verify_submission.py": "b0ed237aeec356479f36b7fca20fff0f370ba9fad0e92d1eb053905b3e8b2e80",
+    "validation/gfx1201-rx9070xt/yolo26_model_matrix.json": "b4cd4bcec0d9c8fb9e34abb0d462132fd0c909a3db9474a61e838bed23804e2e"
+  },
+  "source_tree": "C:\\wr1202\\stage\\mainline-training-native-20261204-004\\source"
+}

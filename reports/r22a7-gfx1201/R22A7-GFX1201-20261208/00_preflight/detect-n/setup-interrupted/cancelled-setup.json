@@ -1,0 +1,5 @@
+﻿{
+    "status":  "STOPPED_DURING_SETUP",
+    "reason":  "Using locally verified offline Git and source instead of interrupted external fetch",
+    "controller_pid":  16820
+}

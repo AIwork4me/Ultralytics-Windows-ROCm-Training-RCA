@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\r24d08\stage\run_controls.py", line 188, in child
+    model.train(**train)
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\model.py", line 899, in train
+    self.trainer.train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 264, in train
+    self._do_train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 476, in _do_train
+    self._setup_train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 468, in _setup_train
+    self.resume_training(ckpt)
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 1181, in resume_training
+    assert 0 < start_epoch < self.epochs, (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C:\r24d08\controls-001\bad-epoch\fixture.pt training to 5 epochs is finished, nothing to resume.
+Start a new training without resuming, i.e. 'yolo train model=C:\r24d08\controls-001\bad-epoch\fixture.pt'

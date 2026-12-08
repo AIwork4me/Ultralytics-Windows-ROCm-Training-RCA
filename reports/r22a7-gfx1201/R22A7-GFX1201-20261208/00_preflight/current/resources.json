@@ -1,0 +1,29 @@
+{
+  "gpu_free_total_bytes": [
+    16937582592,
+    17095983104
+  ],
+  "system_memory": {
+    "total": 136661307392,
+    "available": 119179595776,
+    "percent": 12.8,
+    "used": 17481711616,
+    "free": 119179595776
+  },
+  "cpu_count": 32,
+  "cpu_percent": 4.1,
+  "processor": "AMD64 Family 26 Model 112 Stepping 0, AuthenticAMD",
+  "disk_free": 302733209600,
+  "devices": [
+    "AMD Radeon RX 9070 XT",
+    "AMD Radeon(TM) 8060S Graphics"
+  ],
+  "environment": {
+    "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True",
+    "HIP_VISIBLE_DEVICES": null,
+    "CUDA_VISIBLE_DEVICES": null,
+    "GPU_DEVICE_ORDINAL": null,
+    "ROCR_VISIBLE_DEVICES": null,
+    "YOLO_CONFIG_DIR": "C:\\r24d08\\settings"
+  }
+}

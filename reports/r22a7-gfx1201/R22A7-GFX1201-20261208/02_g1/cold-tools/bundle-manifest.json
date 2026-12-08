@@ -1,0 +1,33 @@
+{
+  "schema": "miopen-cold-bundle-v1",
+  "frozen_inputs": "byte-identical validation-v3/common.py,gpu_primitives.py,process_ownership.py",
+  "files": [
+    {
+      "path": "cold_runner.py",
+      "bytes": 12145,
+      "sha256": "7bf3b97b82c67f4e591f4e3f462e8f1db1f0b42672a5a3d8a93aef558855a418"
+    },
+    {
+      "path": "cold_worker.py",
+      "bytes": 4191,
+      "sha256": "1119ea21eb7918cb72404e24f291abf4624a89a95d6f67866fbc5ef8bd9f7e1c"
+    },
+    {
+      "path": "common.py",
+      "bytes": 6459,
+      "sha256": "0c7032c5b35119df07034995412e9cdd7d6b267f7f1f13bee0d65e89d918d99e"
+    },
+    {
+      "path": "gpu_primitives.py",
+      "bytes": 6931,
+      "sha256": "ac33634c49d94e7c9218ccdc7d5c2d7977d21b03ebf4c347814423e844679e7b"
+    },
+    {
+      "path": "process_ownership.py",
+      "bytes": 9759,
+      "sha256": "09b5c920a124390725341ce08de525dd4f4e019c0f463e737495e4a80c2f10dd"
+    }
+  ],
+  "expected_loaded_miopen_sha256": "f9312c3e646f5f871d30abfcb310cc5f7137499511e20e5e4b68d82d49a40cb6",
+  "gpu_executed_in_preparation": false
+}

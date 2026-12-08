@@ -1,0 +1,68 @@
+Traceback (most recent call last):
+  File "C:\r24d08\stage\run_controls.py", line 188, in child
+    model.train(**train)
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\model.py", line 899, in train
+    self.trainer.train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 264, in train
+    self._do_train()
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\engine\trainer.py", line 557, in _do_train
+    loss, self.loss_items = self.model(batch)
+                            ^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\tasks.py", line 162, in forward
+    return self.loss(x, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\tasks.py", line 468, in loss
+    preds = self.forward(batch["img"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\tasks.py", line 163, in forward
+    return self.predict(x, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\tasks.py", line 180, in predict
+    return self._predict_once(x, profile, embed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\tasks.py", line 202, in _predict_once
+    x = m(x)  # run
+        ^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\modules\block.py", line 1503, in forward
+    b = self.m(b)
+        ^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\modules\block.py", line 1392, in forward
+    x = x + self.attn(x) if self.add else self.attn(x)
+            ^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\r22a7\venv\Lib\site-packages\ultralytics\nn\modules\block.py", line 1341, in forward
+    attn = ((q * self.scale).transpose(-2, -1) @ k).softmax(dim=-1)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 80.00 MiB. GPU 0 has a total capacity of 15.92 GiB of which 15.47 GiB is free. 128.00 MiB allowed; Of the allocated memory 38.76 MiB is allocated by PyTorch, and 17.24 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,86 @@
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=1, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=depth8.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=3, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=384, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolo26l-depth.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=train, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=depth, tile=False, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1      1856  ultralytics.nn.modules.conv.Conv             [3, 64, 3, 2]                 
+  1                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  2                  -1  2    173824  ultralytics.nn.modules.block.C3k2            [128, 256, 2, True, 0.25]     
+  3                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  4                  -1  2    691712  ultralytics.nn.modules.block.C3k2            [256, 512, 2, True, 0.25]     
+  5                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+  6                  -1  2   2234368  ultralytics.nn.modules.block.C3k2            [512, 512, 2, True]           
+  7                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+  8                  -1  2   2234368  ultralytics.nn.modules.block.C3k2            [512, 512, 2, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  2   1455616  ultralytics.nn.modules.block.C2PSA           [512, 512, 2]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  2   2496512  ultralytics.nn.modules.block.C3k2            [1024, 512, 2, True]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  2    756736  ultralytics.nn.modules.block.C3k2            [1024, 256, 2, True]          
+ 17                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  2   2365440  ultralytics.nn.modules.block.C3k2            [768, 512, 2, True]           
+ 20                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1974784  ultralytics.nn.modules.block.C3k2            [1024, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1   3125313  ultralytics.nn.modules.head.Depth            [256, [256, 512, 512]]        
+YOLO26l-depth-log summary: 325 layers, 26,503,041 parameters, 26,503,041 gradients, 109.5 GFLOPs
+
+Transferred 912/912 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed 
+[34m[1mtrain: [0mFast image access  (ping: 0.0±0.0 ms, read: 339.8±89.4 MB/s, size: 58.1 KB)
+[K[34m[1mtrain: [0mScanning C:\r22a7\datasets\depth8-png\depth\train.cache... 4 images, 0 missing depth, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 458.2±125.4 MB/s, size: 52.9 KB)
+[K[34m[1mval: [0mScanning C:\r22a7\datasets\depth8-png\depth\val.cache... 4 images, 0 missing depth, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.002, momentum=0.9) with parameter groups 151 weight(decay=0.0), 153 weight(decay=0.0005), 153 bias(decay=0.0)
+Plotting labels to C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train\labels.jpg...
+Using 4 train, 4 val images for fraction=1.0 at imgsz=384
+Using 0 dataloader workers
+Logging results to [1mC:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train[0m
+Starting training for 3 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem  dlog_loss dgrad_loss  Instances       Size
+[K        1/3     0.514G     0.3701    0.04088          1        384: 0% ──────────── 0/4  1.4s[K        1/3     0.791G     0.3742     0.0526          1        384: 25% ━━━───────── 1/4 2.0it/s 1.6s<1.5s[K        1/3      0.91G     0.3241    0.05027          1        384: 50% ━━━━━━────── 2/4 4.0it/s 1.7s<0.5s[K        1/3      0.91G     0.2837    0.04627          1        384: 100% ━━━━━━━━━━━━ 4/4 2.2it/s 1.8s
+[K                 Class     Images     delta1    abs_rel       rmse      silog: 25% ━━━───────── 1/4 1.3s/it 0.4s<3.8s[K                 Class     Images     delta1    abs_rel       rmse      silog: 100% ━━━━━━━━━━━━ 4/4 7.8it/s 0.5s
+             depth_val          4     0.8538     0.1289      0.241       13.7
+
+      Epoch    GPU_mem  dlog_loss dgrad_loss  Instances       Size
+[K        2/3      0.91G      0.458    0.05075          1        384: 25% ━━━───────── 1/4 1.6it/s 0.2s<1.9s[K        2/3      0.91G     0.3862    0.04834          1        384: 50% ━━━━━━────── 2/4 4.0it/s 0.3s<0.5s[K        2/3     0.912G      0.328    0.04489          1        384: 100% ━━━━━━━━━━━━ 4/4 10.6it/s 0.4s
+[K                 Class     Images     delta1    abs_rel       rmse      silog: 75% ━━━━━━━━━─── 3/4 7.1it/s 0.1s<0.1s[K                 Class     Images     delta1    abs_rel       rmse      silog: 100% ━━━━━━━━━━━━ 4/4 23.6it/s 0.2s
+             depth_val          4     0.8538     0.1289      0.241       13.7
+
+      Epoch    GPU_mem  dlog_loss dgrad_loss  Instances       Size
+[K        3/3     0.912G     0.1833    0.04857          1        384: 25% ━━━───────── 1/4 1.7it/s 0.2s<1.7s[K        3/3     0.912G     0.1894    0.05166          1        384: 50% ━━━━━━────── 2/4 3.9it/s 0.3s<0.5s[K        3/3     0.912G     0.2278    0.04879          1        384: 100% ━━━━━━━━━━━━ 4/4 10.5it/s 0.4s
+[K                 Class     Images     delta1    abs_rel       rmse      silog: 75% ━━━━━━━━━─── 3/4 7.1it/s 0.1s<0.1s[K                 Class     Images     delta1    abs_rel       rmse      silog: 100% ━━━━━━━━━━━━ 4/4 23.1it/s 0.2s
+             depth_val          4     0.8538     0.1289      0.241       13.7
+
+3 epochs completed in 0.003 hours.
+Optimizer stripped from C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train\weights\last.pt, 53.5MB
+Optimizer stripped from C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train\weights\best.pt, 53.5MB
+
+Validating C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train\weights\best.pt...
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+YOLO26l-depth-log summary (fused): 174 layers, 26,473,729 parameters, 0 gradients, 111.8 GFLOPs
+[K                 Class     Images     delta1    abs_rel       rmse      silog: 100% ━━━━━━━━━━━━ 4/4 28.4it/s 0.1s
+             depth_val          4     0.8533      0.129     0.2413      13.69
+Speed: 1.8ms preprocess, 17.9ms inference, 0.0ms loss, 0.0ms postprocess per image
+Results saved to [1mC:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train[0m
+Calibrating depth output scale on the validation set...
+Depth calibration selected 'scale-only' (a=1.0000 b=-0.4104); CV held-out δ1 identity=0.1862 current=0.5865 scale-only=0.6274
+Auto-calibration written to best.pt: 'scale-only' a=1.0000 b=-0.4104
+Calibrated val_batch plots written to C:\r24d08\cases\yolo26l-depth\20261208T075721486833Z-0f6d195b\ultralytics\train
+Depth calibration selected 'scale-only' (a=1.0000 b=-0.4104); CV held-out δ1 identity=0.1862 current=0.5865 scale-only=0.6274
+Auto-calibration written to last.pt: 'scale-only' a=1.0000 b=-0.4104
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+YOLO26l-depth-log summary (fused): 174 layers, 26,473,729 parameters, 0 gradients, 108.8 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 329.5±85.4 MB/s, size: 52.9 KB)
+[K[34m[1mval: [0mScanning C:\r22a7\datasets\depth8-png\depth\val.cache... 4 images, 0 missing depth, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[K                 Class     Images     delta1    abs_rel       rmse      silog: 75% ━━━━━━━━━─── 3/4 8.1it/s 0.1s<0.1s[K                 Class     Images     delta1    abs_rel       rmse      silog: 100% ━━━━━━━━━━━━ 4/4 27.1it/s 0.1s
+             depth_val          4     0.8533      0.129     0.2412      13.71
+Speed: 2.3ms preprocess, 20.5ms inference, 0.0ms loss, 0.0ms postprocess per image
+Results saved to [1mC:\r24d08\yolo-runs\depth\val-4[0m

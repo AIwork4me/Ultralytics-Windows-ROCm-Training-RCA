@@ -1,0 +1,90 @@
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=1, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=cityscapes8.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=3, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=512, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolo26x-sem.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=train, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=C:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=C:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=semantic, tile=False, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1      2784  ultralytics.nn.modules.conv.Conv             [3, 96, 3, 2]                 
+  1                  -1  1    166272  ultralytics.nn.modules.conv.Conv             [96, 192, 3, 2]               
+  2                  -1  2    389760  ultralytics.nn.modules.block.C3k2            [192, 384, 2, True, 0.25]     
+  3                  -1  1   1327872  ultralytics.nn.modules.conv.Conv             [384, 384, 3, 2]              
+  4                  -1  2   1553664  ultralytics.nn.modules.block.C3k2            [384, 768, 2, True, 0.25]     
+  5                  -1  1   5309952  ultralytics.nn.modules.conv.Conv             [768, 768, 3, 2]              
+  6                  -1  2   5022720  ultralytics.nn.modules.block.C3k2            [768, 768, 2, True]           
+  7                  -1  1   5309952  ultralytics.nn.modules.conv.Conv             [768, 768, 3, 2]              
+  8                  -1  2   5022720  ultralytics.nn.modules.block.C3k2            [768, 768, 2, True]           
+  9                  -1  1   1476864  ultralytics.nn.modules.block.SPPF            [768, 768, 5, 3, True]        
+ 10                  -1  2   3264768  ultralytics.nn.modules.block.C2PSA           [768, 768, 2]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  2   5612544  ultralytics.nn.modules.block.C3k2            [1536, 768, 2, True]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  2   1700352  ultralytics.nn.modules.block.C3k2            [1536, 384, 2, True]          
+ 17            [16, 13]  1   3997478  ultralytics.nn.modules.head.SemanticSegment  [19, [384, 768]]              
+YOLO26x-sem summary: 251 layers, 40,157,702 parameters, 40,157,702 gradients, 168.7 GFLOPs
+
+Transferred 706/706 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed 
+[34m[1mtrain: [0mFast image access  (ping: 0.0±0.0 ms, read: 2257.2±38.2 MB/s, size: 2113.4 KB)
+[K[34m[1mtrain: [0mScanning C:\r22a7\datasets\cityscapes8\masks\train.cache... 4 images, 0 missing masks, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 2445.6±101.7 MB/s, size: 2137.3 KB)
+[K[34m[1mval: [0mScanning C:\r22a7\datasets\cityscapes8\masks\val.cache... 4 images, 0 missing masks, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.000435, momentum=0.9) with parameter groups 117 weight(decay=0.0), 119 weight(decay=0.0005), 119 bias(decay=0.0)
+Plotting labels to C:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train\labels.jpg...
+Using 4 train, 4 val images for fraction=1.0 at imgsz=512
+Using 0 dataloader workers
+Logging results to [1mC:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train[0m
+Starting training for 3 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem    ce_loss  dice_loss   aux_loss  Instances       Size
+[K        1/3     0.801G      0.151     0.4522    0.06715          1        512: 0% ──────────── 0/4  0.9s[K        1/3      1.38G     0.1472     0.3787     0.0661          1        512: 25% ━━━───────── 1/4 1.9it/s 1.0s<1.5s[K        1/3      1.53G     0.1449     0.3719    0.06389          1        512: 50% ━━━━━━────── 2/4 3.4it/s 1.2s<0.6s[K        1/3      1.53G     0.1366     0.3663    0.06222          1        512: 75% ━━━━━━━━━─── 3/4 4.4it/s 1.3s<0.2s[K        1/3      1.53G     0.1366     0.3663    0.06222          1        512: 100% ━━━━━━━━━━━━ 4/4 3.0it/s 1.3s
+[K                 Class     Images     Pixels       mIoU     PixAcc: 25% ━━━───────── 1/4 1.7s/it 0.5s<5.2s[K                 Class     Images     Pixels       mIoU     PixAcc: 75% ━━━━━━━━━─── 3/4 3.6it/s 0.7s<0.3s[K                 Class     Images     Pixels       mIoU     PixAcc: 100% ━━━━━━━━━━━━ 4/4 5.0it/s 0.8s
+                   all          4     488963      0.603      0.961
+
+      Epoch    GPU_mem    ce_loss  dice_loss   aux_loss  Instances       Size
+[K        2/3      1.55G    0.09415     0.3172    0.04668          1        512: 25% ━━━───────── 1/4 1.9it/s 0.2s<1.6s[K        2/3      1.55G    0.09087     0.3462    0.04551          1        512: 50% ━━━━━━────── 2/4 3.4it/s 0.3s<0.6s[K        2/3      1.55G    0.09672      0.328    0.04899          1        512: 100% ━━━━━━━━━━━━ 4/4 10.6it/s 0.4s
+[K                 Class     Images     Pixels       mIoU     PixAcc: 50% ━━━━━━────── 2/4 3.2it/s 0.2s<0.6s[K                 Class     Images     Pixels       mIoU     PixAcc: 100% ━━━━━━━━━━━━ 4/4 11.0it/s 0.4s
+                   all          4     488963      0.603      0.961
+
+      Epoch    GPU_mem    ce_loss  dice_loss   aux_loss  Instances       Size
+[K        3/3      1.55G     0.1168     0.3243    0.05618          1        512: 25% ━━━───────── 1/4 2.2it/s 0.1s<1.4s[K        3/3      1.55G     0.1361     0.3453    0.06168          1        512: 75% ━━━━━━━━━─── 3/4 4.3it/s 0.4s<0.2s[K        3/3      1.55G     0.1361     0.3453    0.06168          1        512: 100% ━━━━━━━━━━━━ 4/4 11.2it/s 0.4s
+[K                 Class     Images     Pixels       mIoU     PixAcc: 50% ━━━━━━────── 2/4 3.2it/s 0.2s<0.6s[K                 Class     Images     Pixels       mIoU     PixAcc: 100% ━━━━━━━━━━━━ 4/4 10.6it/s 0.4s
+                   all          4     488963      0.603      0.961
+
+3 epochs completed in 0.003 hours.
+Optimizer stripped from C:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train\weights\last.pt, 80.7MB
+Optimizer stripped from C:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train\weights\best.pt, 80.7MB
+
+Validating C:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train\weights\best.pt...
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+YOLO26x-sem summary (fused): 134 layers, 40,126,502 parameters, 0 gradients, 167.8 GFLOPs
+[K                 Class     Images     Pixels       mIoU     PixAcc: 50% ━━━━━━────── 2/4 3.2it/s 0.2s<0.6s[K                 Class     Images     Pixels       mIoU     PixAcc: 100% ━━━━━━━━━━━━ 4/4 11.0it/s 0.4s
+                   all          4     488963      0.603      0.961
+                  road          4     200379      0.992      0.996
+              sidewalk          4      27509      0.908      0.951
+              building          4     104470      0.909      0.935
+                  wall          2        437      0.327      0.863
+                 fence          4       6075      0.796      0.877
+                  pole          4       5955      0.391      0.512
+         traffic light          3        774      0.558      0.704
+          traffic sign          4       6183      0.767      0.859
+            vegetation          4      95522      0.911       0.97
+               terrain          2       2676      0.791      0.884
+                   sky          4      19603      0.931      0.952
+                person          3       1848      0.518      0.743
+                 rider          1         51          0          0
+                   car          4      17266      0.854      0.966
+            motorcycle          2        117          0          0
+               bicycle          1         98          0          0
+Speed: 4.6ms preprocess, 15.3ms inference, 0.0ms loss, 0.7ms postprocess per image
+Results saved to [1mC:\r24d08\cases\yolo26x-sem\20261208T075509752623Z-1faf6d54\ultralytics\train[0m
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+YOLO26x-sem summary (fused): 134 layers, 40,126,502 parameters, 0 gradients, 167.8 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 2475.8±143.7 MB/s, size: 2137.3 KB)
+[K[34m[1mval: [0mScanning C:\r22a7\datasets\cityscapes8\masks\val.cache... 4 images, 0 missing masks, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[K                 Class     Images     Pixels       mIoU     PixAcc: 25% ━━━───────── 1/4 2.1it/s 0.1s<1.4s[K                 Class     Images     Pixels       mIoU     PixAcc: 75% ━━━━━━━━━─── 3/4 4.6it/s 0.3s<0.2s[K                 Class     Images     Pixels       mIoU     PixAcc: 100% ━━━━━━━━━━━━ 4/4 9.4it/s 0.4s
+                   all          4     488963      0.603      0.961
+Speed: 4.2ms preprocess, 22.5ms inference, 0.0ms loss, 2.2ms postprocess per image
+Results saved to [1mC:\r24d08\yolo-runs\semantic\val-5[0m

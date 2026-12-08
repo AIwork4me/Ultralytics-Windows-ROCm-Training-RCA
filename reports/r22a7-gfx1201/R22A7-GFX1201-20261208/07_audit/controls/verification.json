@@ -1,0 +1,221 @@
+{
+  "workers": [
+    {
+      "source": "detect-default-accum-workers8-001",
+      "train_loader_workers": 8,
+      "val_loader_workers": 8,
+      "simultaneous_spawn_peak": 16,
+      "snapshots": 8,
+      "trainer_pid": 3516,
+      "trainer_ppid": 1848,
+      "baseline_count": 4,
+      "post_exit_survivors": 0,
+      "paired_config": {
+        "epochs": 5,
+        "imgsz": 320,
+        "batch": 8,
+        "nbs": 64,
+        "seed": 7731,
+        "amp": true,
+        "cache": false,
+        "plots": false,
+        "val": true,
+        "optimizer": "AdamW",
+        "dataset_files_sha256": "11d23d3058b9383be95923e9dff8c8bf1c1dd4928b57948825390b9521b11974",
+        "dataset_rows": 508,
+        "model_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+        "gpu": "gfx1201",
+        "torch": "2.16.0a0+rocm10.3.0a20261116"
+      }
+    },
+    {
+      "source": "pr24-controls-001",
+      "train_loader_workers": 0,
+      "val_loader_workers": 0,
+      "simultaneous_spawn_peak": 0,
+      "snapshots": 7,
+      "trainer_pid": 14188,
+      "trainer_ppid": 23380,
+      "baseline_count": 4,
+      "post_exit_survivors": 0,
+      "paired_config": {
+        "epochs": 5,
+        "imgsz": 320,
+        "batch": 8,
+        "nbs": 64,
+        "seed": 7731,
+        "amp": true,
+        "cache": false,
+        "plots": false,
+        "val": true,
+        "optimizer": "AdamW",
+        "dataset_files_sha256": "11d23d3058b9383be95923e9dff8c8bf1c1dd4928b57948825390b9521b11974",
+        "dataset_rows": 508,
+        "model_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+        "gpu": "gfx1201",
+        "torch": "2.16.0a0+rocm10.3.0a20261116"
+      }
+    }
+  ],
+  "incomplete_workers": [],
+  "pair_verified": true,
+  "process_contracts": 23,
+  "timeout_owned_processes": 6,
+  "timeout_survivors": 0,
+  "unattempted_legs": [],
+  "attempts": {
+    "pr24-controls-001": {
+      "workers0": {
+        "exit": 0,
+        "seconds": 2.562,
+        "pid": 5340,
+        "stage": "identity",
+        "gpu_batches": 0,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "supervisor_seconds": 128.187,
+        "supervisor_survivors": 0,
+        "status": "SUPERVISED_EXIT_0"
+      },
+      "cold-a": {
+        "exit": 0,
+        "seconds": 150.188,
+        "pid": 4380,
+        "stage": "return",
+        "gpu_batches": 12,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "status": "TRAIN_PASS",
+        "cache_files_before": 0,
+        "cache_files_after": 754
+      },
+      "warm-a": {
+        "exit": 0,
+        "seconds": 48.016,
+        "pid": 11356,
+        "stage": "return",
+        "gpu_batches": 12,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "status": "TRAIN_PASS",
+        "cache_files_before": 754,
+        "cache_files_after": 758,
+        "dataset_file_count": 16,
+        "warm_cache_contents_verified": true
+      },
+      "cold-b": {
+        "exit": 0,
+        "seconds": 150.203,
+        "pid": 26936,
+        "stage": "return",
+        "gpu_batches": 12,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "status": "TRAIN_PASS",
+        "cache_files_before": 0,
+        "cache_files_after": 754
+      },
+      "warm-b": {
+        "exit": 0,
+        "seconds": 47.532,
+        "pid": 6136,
+        "stage": "return",
+        "gpu_batches": 12,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "status": "TRAIN_PASS",
+        "cache_files_before": 754,
+        "cache_files_after": 758,
+        "dataset_file_count": 16,
+        "warm_cache_contents_verified": true
+      },
+      "corrupt": {
+        "exit": 1,
+        "seconds": 2.578,
+        "pid": 14260,
+        "stage": "YOLO(checkpoint)",
+        "gpu_batches": 0,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "original_sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496",
+        "fixture_sha256": "e1ee2039013c5f8568cbb88ebb58422df665d52a633b62edd00de8bab76a6799",
+        "status": "REJECTED_CHECKPOINT"
+      },
+      "no-optimizer": {
+        "exit": 0,
+        "seconds": 27.906,
+        "pid": 6120,
+        "stage": "return",
+        "gpu_batches": 12,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "original_sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496",
+        "fixture_sha256": "bb93cb5a8c7f704bf29d9d9d1468c367f65b510b98baaf482c56e8feb8de0bf8",
+        "status": "RESUME_REQUEST_STARTED_FRESH_TRAINING"
+      },
+      "bad-epoch": {
+        "exit": 1,
+        "seconds": 20.672,
+        "pid": 16468,
+        "stage": "YOLO.train",
+        "gpu_batches": 0,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "original_sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496",
+        "fixture_sha256": "af950f57444d29a1688c4b32027ad1719c61e2f439e1b41d079e9fc55d683dc5",
+        "status": "REJECTED_EPOCH"
+      },
+      "bad-data": {
+        "exit": 1,
+        "seconds": 22.219,
+        "pid": 14164,
+        "stage": "YOLO.train",
+        "gpu_batches": 0,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "status": "REJECTED_DATA"
+      },
+      "empty-data": {
+        "exit": 1,
+        "seconds": 20.156,
+        "pid": 21608,
+        "stage": "YOLO.train",
+        "gpu_batches": 0,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "status": "REJECTED_DATA"
+      },
+      "limited-oom": {
+        "exit": 1,
+        "seconds": 21.204,
+        "pid": 12328,
+        "stage": "YOLO.train",
+        "gpu_batches": 0,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "limit_bytes": 134217728,
+        "error_type": "torch.OutOfMemoryError",
+        "internal_batch1_retry_numbers": [
+          1,
+          2,
+          3
+        ],
+        "allocator_fraction_readback": 0.007850834151128557,
+        "status": "BOUNDED_ALLOCATOR_OOM"
+      },
+      "recovery": {
+        "exit": 0,
+        "seconds": 28.406,
+        "pid": 13548,
+        "stage": "return",
+        "gpu_batches": 12,
+        "known_owned_processes": 2,
+        "post_exit_survivors": 0,
+        "allocator_fraction_readback": 1.0,
+        "status": "UNLIMITED_TRAIN_PASS"
+      }
+    }
+  }
+}

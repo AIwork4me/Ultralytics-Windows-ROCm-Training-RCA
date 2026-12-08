@@ -1,0 +1,30 @@
+{
+  "case": {
+    "id": "yolo26n",
+    "task": "detect",
+    "size": "n",
+    "model": "yolo26n.pt",
+    "dataset": "coco8.yaml",
+    "smoke_imgsz": 320,
+    "training_epochs": 3,
+    "default_batch": 1,
+    "required": true,
+    "status": "NOT_RUN",
+    "source": "https://docs.ultralytics.com/tasks/detect"
+  },
+  "phase": "train",
+  "preflight": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\physical-preflight.json",
+  "preflight_sha256": "06b54abe715940e9e45e920940a4804e160dfbc274b40adb7c434aa9b3034779",
+  "wheel_lock_sha256": "12030c2c69e0c1e9b43de5f517ebc27994cdad38971ee6ebb83a6fc8c9088c6e",
+  "device": 0,
+  "epochs": 3,
+  "batch": 1,
+  "workers": 0,
+  "imgsz": 320,
+  "sample_image": "C:\\g3q001\\bundle-v4b\\assets\\bus.jpg",
+  "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+  "checkpoint": null,
+  "checkpoint_sha256": null,
+  "run_dir": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases\\yolo26n\\20261204T090740022005Z-483bae5d",
+  "created_utc": "2026-12-04T09:07:40.022005+00:00"
+}

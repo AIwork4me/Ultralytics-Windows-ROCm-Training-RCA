@@ -1,0 +1,747 @@
+{
+  "path_basis": "Each ZIP member is named by its original path relative to the private WSL project.",
+  "transform": "MASK_PATHS substitutes the local WSL project root by <WSL_PROJECT> and the Windows user-profile component by REDACTED. All other bytes, including original hashes inside receipts, are retained. Entries without transform retain all original bytes.",
+  "receipts": {
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/matrix.json": {
+      "source_bytes": 9778,
+      "source_sha256": "5c53ba32bd66ab8a857d3d2833119bec19ffa869fec00d3a0d54f43c140b7338",
+      "transform": "MASK_PATHS",
+      "public_bytes": 9803,
+      "public_sha256": "f283889c7ce7c93d09b85fbdd8abe911f0711a533e3c427f1c8c87ef3474ea5d"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/supervisor-result.json": {
+      "source_bytes": 20867,
+      "source_sha256": "ba22adf16f347dac7e697917c7d92c9bd7a84846357945c8007363e92a8ffeee",
+      "transform": "MASK_PATHS",
+      "public_bytes": 20927,
+      "public_sha256": "5b7025b8cab3431c9928b1dad241c3d6086d969bb27c61b53f8d094adfb6e1cf"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/independent-eval/result.json": {
+      "source_bytes": 17364,
+      "source_sha256": "4f37796644701498904f3481fc94e90a44e59a628698d98f89db33e39cdb16ed",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17399,
+      "public_sha256": "52196ad7ad884d2aa4202c9a8dcd8d5df39f3d4414bab9525e272a839fcabc84"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/independent-eval.stdout.log": {
+      "source_bytes": 1101,
+      "source_sha256": "2bf3a928805452e7a37828867b5aba939277d2924d7d9d3f3eb6cdd5fa0e7aff"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/result.json": {
+      "source_bytes": 79037,
+      "source_sha256": "b95172acdc857c31a86b4a22ccbf24acb3e523fdedb8ec54caaba0169538d222",
+      "transform": "MASK_PATHS",
+      "public_bytes": 79247,
+      "public_sha256": "07ec0a7cc664e2566438e110b326b72d55515b5a625091067a4ceb2b096fc5af"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/runs/train/args.yaml": {
+      "source_bytes": 2000,
+      "source_sha256": "eed9298ebb867d601c0c783a8a8ea86fb15dc668779f399a79c73e7c65b886fe",
+      "transform": "MASK_PATHS",
+      "public_bytes": 2005,
+      "public_sha256": "4e8906c3a984f81d815734e74b56d057a1a40dbc26c5b0a9d6e746b3a0979e37"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/runs/train/results.csv": {
+      "source_bytes": 527,
+      "source_sha256": "b38dede134d07b30060bda5cf65240c501e06cec7eb3c453431b01ec4b53699f"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/train-detail.json": {
+      "source_bytes": 67804,
+      "source_sha256": "0442ae3be95a2e1d338b3d0d2a9b9ef58b31fbca5d868890aa9e7abfe25e7e59",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67969,
+      "public_sha256": "b69041f7c2140d7c1a65669c9fe8c2a2e11469286fc7c7f7d19955e81c2882e6"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/case/training-events.jsonl": {
+      "source_bytes": 49528,
+      "source_sha256": "68d4fd00c31d4b72c1b48fde736fb481cf39e40407471bb575e7c4cce5a537a1",
+      "transform": "MASK_PATHS",
+      "public_bytes": 49713,
+      "public_sha256": "b01dead9aa73f35e9d73dd2abeb7e684a126afc0f476838b30d6caaabb4e1489"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/envelope.json": {
+      "source_bytes": 17641,
+      "source_sha256": "211c314b610789ceaa3b770aec06eead12abc5fadc64bbf404f1ad40e16db0eb",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17696,
+      "public_sha256": "6352839ac42b18207cd2934fef99a457e113c5d4ac653d0a8c9509fac7881ff3"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/process-tree.jsonl": {
+      "source_bytes": 635992,
+      "source_sha256": "2c7d5e2c384cfa153fb82e4a8f037909dd782b37dc51174e11e70fd7f7e380d8",
+      "transform": "MASK_PATHS",
+      "public_bytes": 639407,
+      "public_sha256": "439163d03d100bae6024287ea39e364fc5ee6b3e48099579fb732074d5a43358"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune/training/stdout.raw": {
+      "source_bytes": 11148,
+      "source_sha256": "3ac137c394c1096f0198771b38f14396074e190caa53c2972fc7072c1e449f7d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 11153,
+      "public_sha256": "3c85e5b46a407cead493f664efbdb19ebae56cb90acd3479d381ef7b001800a0"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune.coordinator-case.json": {
+      "source_bytes": 1590,
+      "source_sha256": "333de528d3ac08b415bc9627804c225409f331c1673a7265df6108563a483260",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1595,
+      "public_sha256": "032ab263e42db2021fd0bfe106d543aa43248c174c3b13fccb080d500f9ab715"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26l-depth-official-finetune.stdout.raw": {
+      "source_bytes": 150,
+      "source_sha256": "9bb472c126818daeaa59dcb6b23fb940d9d0f53423d8979e53786701292142ad"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/supervisor-result.json": {
+      "source_bytes": 20855,
+      "source_sha256": "8a5bc9be053d718b3c1d979d3c22f2017e3902bfb9a96f6ff9b910d501bfcf22",
+      "transform": "MASK_PATHS",
+      "public_bytes": 20915,
+      "public_sha256": "6f4d1ed727ce64cd61cb1ba144db3e48c6e0abca1a44c5d10907becdfb911ef5"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/independent-eval/result.json": {
+      "source_bytes": 17377,
+      "source_sha256": "f3a79c25eeab9b6bc4a447d1e851aa204febffe3c5b105579b63d67e903d7b51",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17412,
+      "public_sha256": "03f5e974ae9d460e34a75ea8000aef01c2390d8ced7e49ae49bc92e2b32e9e33"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/independent-eval.stdout.log": {
+      "source_bytes": 1100,
+      "source_sha256": "5b756f088326459de889b5072e87a7142319fca3c41ebb70cac02e740e6b1501"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/result.json": {
+      "source_bytes": 78983,
+      "source_sha256": "a266075adc9aef862dd6f472d02571df4937e0b932b00278b96c1afda073c1c0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 79193,
+      "public_sha256": "59fbf0207d32aeceae7ff0ebed7079636a8ac6c0eed7963d7c11e1b3873df884"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/runs/train/args.yaml": {
+      "source_bytes": 2000,
+      "source_sha256": "3c81692fafeeae4997285b0b684b559a30510bc6363e7a017a9a79ffe0f75394",
+      "transform": "MASK_PATHS",
+      "public_bytes": 2005,
+      "public_sha256": "3ab385e0315d91d5f4b99b02ab5bcc13eff9fdcb9d4972abfa161fc3f4e92b37"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/runs/train/results.csv": {
+      "source_bytes": 530,
+      "source_sha256": "fe6e856c66f4fdd1e63ea8f928c7eb2bf9ef1cc5a71027c09798bf1d4026eb82"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/train-detail.json": {
+      "source_bytes": 67759,
+      "source_sha256": "2372f3f88ed92871de66564060b8fc73fb84056bff613d124a59cadbf73dfef2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67924,
+      "public_sha256": "efe705ee6c507b274ee605afc98dbcd35b12d885f8040d2dfee8ff56e155b2c4"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/case/training-events.jsonl": {
+      "source_bytes": 49450,
+      "source_sha256": "a4c192f2850fa6dfd4ad888834fd16f45f32d0fb92364b9a2c65c334ab6caaf1",
+      "transform": "MASK_PATHS",
+      "public_bytes": 49635,
+      "public_sha256": "9e59eafb06c3d9508e9fd776eb1e4ffc7f415a447294a70d086ffaa74ae0936f"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/envelope.json": {
+      "source_bytes": 17629,
+      "source_sha256": "d8987113134c25f9a5fea3ca88242cab02ed830b033709b177f7992ce29b2c01",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17684,
+      "public_sha256": "8bb21a6ae34eee1859e919db100205d4b13562ea3b49c9d2fcafe2bfee455e50"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/process-tree.jsonl": {
+      "source_bytes": 612336,
+      "source_sha256": "2672f0e6bb3a272098c2747b2cf370470ef8a023d5b755699367c540e721d0c8",
+      "transform": "MASK_PATHS",
+      "public_bytes": 615616,
+      "public_sha256": "460b88b436bab635161060722343f6d7e216b6160001de0baf86816c23ca21ba"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune/training/stdout.raw": {
+      "source_bytes": 10631,
+      "source_sha256": "55609bb1f09c827f79117a568434a96e7697a4f64b2146bde1a9f3e971a874af",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10636,
+      "public_sha256": "fe737d17680d7cffeb7c595e3fb70e9572dc57b051d355af1af3339505a893f6"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune.coordinator-case.json": {
+      "source_bytes": 1590,
+      "source_sha256": "5940c44d32007c0699ccd948cbd02a9fc1df869e8719ca3c4308dae804af28f0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1595,
+      "public_sha256": "927a6de0489b0cff48b75552db2c51657a94a829e21ea795843f9c80d415ea28"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26m-depth-official-finetune.stdout.raw": {
+      "source_bytes": 150,
+      "source_sha256": "d94a98adf27e692be2bcced6c0a39147bfbfb3460ef977695dcb584e5f7cba81"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/supervisor-result.json": {
+      "source_bytes": 20869,
+      "source_sha256": "58723f86b1e7e3a6c3f390a7577d47f92c380b505cd708bb9e6b705bbe0de21a",
+      "transform": "MASK_PATHS",
+      "public_bytes": 20929,
+      "public_sha256": "37a69c2fc6ad50ebc83ed95ded5a7ed0b2f7a3039e9cf6ef180193bc7af1dbf2"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/independent-eval/result.json": {
+      "source_bytes": 17365,
+      "source_sha256": "9898af0e11270d79d3b409786ad9e4db147c5f0a0665c54704fe36c9eafd94b0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17400,
+      "public_sha256": "a7b7957884c99456f4e16accaef97fec566eea6174f6008a3d92ab515cdc247e"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/independent-eval.stdout.log": {
+      "source_bytes": 1099,
+      "source_sha256": "74d31100accce05120ca138cf91a04c697c5b6950351a23a1a2a49f86bb9d636"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/result.json": {
+      "source_bytes": 78967,
+      "source_sha256": "4ccdf7c1d216386dfcb971bbd175f3b01b30d8939183b15c58f2388f96d3e63b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 79177,
+      "public_sha256": "4dca1bee820ad250053a20ffaf8e0d04f0fd3e3b56725ef442b2ccfdca6d9e72"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/runs/train/args.yaml": {
+      "source_bytes": 2000,
+      "source_sha256": "0fd69f1b7a0a1ef1d16cdad5e187c81e981b211ef319f17eca90c9977127ab8c",
+      "transform": "MASK_PATHS",
+      "public_bytes": 2005,
+      "public_sha256": "32537b47192443de53cc44b9309599dec043f112c004b195eb067334d0f6f748"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/runs/train/results.csv": {
+      "source_bytes": 531,
+      "source_sha256": "1e9d8f5c48b4e519b5daad2025937aee6690e12ef4ea54ff5a59bdce567129a0"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/train-detail.json": {
+      "source_bytes": 67731,
+      "source_sha256": "ada2a523592f6a528f403ae84e13b4637969b302d14298ed6eafea556276381d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67896,
+      "public_sha256": "b3c4f9640836554d90ae0f973c0bf4af517f9cb41013e092bbeb08aa1e077cee"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/training-events.jsonl": {
+      "source_bytes": 49414,
+      "source_sha256": "0c1c2458295e8b7bc6649e4de8d412dac6d58f9debda87e1add647ae91f419a3",
+      "transform": "MASK_PATHS",
+      "public_bytes": 49599,
+      "public_sha256": "f9d9cb17c2abf99c73d436dd36bd8b69f4c4760949abac6fab954a0843625889"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/envelope.json": {
+      "source_bytes": 17643,
+      "source_sha256": "382c794d2a59797d64fda5847d1083a50e91fb9950f0f976abf8c2a7381d0b01",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17698,
+      "public_sha256": "a09240115e65b9ad5bda5c8ba612dd51eb47597b2cbb0642ce53c4e60494cfe3"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/process-tree.jsonl": {
+      "source_bytes": 617605,
+      "source_sha256": "cde57072984fdf262008fe83f77ca2d9ededc5368ffa91fd599a1215dfe842aa",
+      "transform": "MASK_PATHS",
+      "public_bytes": 620920,
+      "public_sha256": "b6e85586e22c68b4e3eeb982f09dc0a0bbd5739e1927957b6071821841b04100"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/stdout.raw": {
+      "source_bytes": 10472,
+      "source_sha256": "a22a307241cc065ffa316a22db7d3497e0790341b4cbaad5c904e5f6af735901",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10477,
+      "public_sha256": "0dcc9dfccc023525427f73b3a4cdf388b77cb22a74c5bd0530964db453d36525"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune.coordinator-case.json": {
+      "source_bytes": 1590,
+      "source_sha256": "fa59e7965612004ac7d54ebaf7ecf12ac1e1e56a26b2a0daf21e04e2e5263731",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1595,
+      "public_sha256": "486ea031b7b44c67dcebc82d9f78836f7e2033e3310722586c377e5e884f72f9"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune.stdout.raw": {
+      "source_bytes": 150,
+      "source_sha256": "8525e29a769afcc6f8e9e2c27d29a8104a53eb3bb1163278815160e97cc029c3"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/supervisor-result.json": {
+      "source_bytes": 20859,
+      "source_sha256": "d9854c835b57983f6499ca6092e00d79603c3873b8e74640f90c1e3b2dd0a24a",
+      "transform": "MASK_PATHS",
+      "public_bytes": 20919,
+      "public_sha256": "ea94b84f15be0fe3fbed196805eba278bee4e0ca2f4bb015c10d542fa1f09328"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/independent-eval/result.json": {
+      "source_bytes": 17358,
+      "source_sha256": "967096bd60af7334f4bb627d939d7c085a0247be0d49f6a7c54ad1fd117eda3d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17393,
+      "public_sha256": "c3c3571b97e942df1952b36df4874c8e81ac4dc7f5daef8ea1ceef77baa1c978"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/independent-eval.stdout.log": {
+      "source_bytes": 1100,
+      "source_sha256": "6a75786d4f9093d8c0380e1330432f0e8dad8fa8e4dc4d6a859f961ded28748b"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/result.json": {
+      "source_bytes": 78977,
+      "source_sha256": "243e650b2f5ac2457c646962d404c1046416a3ecbd25870e4772d9504be3c125",
+      "transform": "MASK_PATHS",
+      "public_bytes": 79187,
+      "public_sha256": "2241f7adb54ac9b89819cfcfec3538528091ec2940b39f342bca299418dac326"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/runs/train/args.yaml": {
+      "source_bytes": 2000,
+      "source_sha256": "2c8c83383e86599393e9145880c12c6e5ab4a615fd3fe177c553809df775cd4e",
+      "transform": "MASK_PATHS",
+      "public_bytes": 2005,
+      "public_sha256": "fa648b43a79ad8fc5d6c973f4930b46581553dd727ac548fc2dde36f1c902626"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/runs/train/results.csv": {
+      "source_bytes": 514,
+      "source_sha256": "33c70711806d6a5a9e52e68819bb8cb78506f43691ae426797858c7a2cf5b8c0"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/train-detail.json": {
+      "source_bytes": 67746,
+      "source_sha256": "b1e0895d292be5e49bb027981a0ad68b282cfa7272c2995b023e7147a7623522",
+      "transform": "MASK_PATHS",
+      "public_bytes": 67911,
+      "public_sha256": "78a04f301d1468f94d55ce1b08aecb1f19007df07935cbac68b630432801643f"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/case/training-events.jsonl": {
+      "source_bytes": 49473,
+      "source_sha256": "01a7943cb46a505ecdbe4fc0efb62790b48c421b9289b2becc39ff7745f856e6",
+      "transform": "MASK_PATHS",
+      "public_bytes": 49658,
+      "public_sha256": "3d1d64d0c897679282751cfb23cb8187d50e7dd4760488188e4e5a32ecb1ee7a"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/envelope.json": {
+      "source_bytes": 17633,
+      "source_sha256": "b393f8e6159bfc581475c30b4055b3f00a4cbe0b5da841f3a80b8cda44d2d86f",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17688,
+      "public_sha256": "762dc5605019df5ab3a3279d3936fbde3f20097f78f30e9b45481d0ee52bca1d"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/process-tree.jsonl": {
+      "source_bytes": 597477,
+      "source_sha256": "6088f3fc31b224639c8bf4a4a19c45de0d45ac19a7bffed7a1ee7ba4641e6c39",
+      "transform": "MASK_PATHS",
+      "public_bytes": 600647,
+      "public_sha256": "6891405bfdf576347792d59dbebde37f8acbb40cf22a160afa5c8a28bc307277"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune/training/stdout.raw": {
+      "source_bytes": 10486,
+      "source_sha256": "bf8d44f88cd8f6d167ec92ce8c78c077c4b2e881fe7671b3fe9bb9d272e9d4e2",
+      "transform": "MASK_PATHS",
+      "public_bytes": 10491,
+      "public_sha256": "32f87a9c7a7043f09c85dbdff35d70ffb73f649a7e9eef8b174342735f35c1c9"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune.coordinator-case.json": {
+      "source_bytes": 1590,
+      "source_sha256": "92999433b8d2db81c1fcda6fb5bcf18b994bebaa30494e7404bdf05b891299a4",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1595,
+      "public_sha256": "23a1df1565207f88071baff76a0960f892c60f95fd9e7af5f248c3b1f891267b"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26s-depth-official-finetune.stdout.raw": {
+      "source_bytes": 150,
+      "source_sha256": "0f0d898bd310c412b5e529c06facb0af9d765d29827644a626a839d71337d5ff"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/supervisor-result.json": {
+      "source_bytes": 20859,
+      "source_sha256": "dc940e55abaff751d88a013c35f0604b77982ebabd4ff8f99db03717aaf593be",
+      "transform": "MASK_PATHS",
+      "public_bytes": 20919,
+      "public_sha256": "a8b553abe80664891cbab17b4d71b06234ede42773a5569b851c7e9f7a04616d"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/dataset-files.json": {
+      "source_bytes": 2496,
+      "source_sha256": "4040e51a88415b2f43a26ff208b1ed632b804de20956162d646ff6302097fd40"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/independent-eval/result.json": {
+      "source_bytes": 17377,
+      "source_sha256": "f443a526dc2dd7695037b3c90dc0d5b24367c2db647aba1636700e331b8d106d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17412,
+      "public_sha256": "92fa774b20d9812ce0b30461274a4aafeac8c7ce83952d77ce6343411a5ab6f0"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/independent-eval.stderr.log": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/independent-eval.stdout.log": {
+      "source_bytes": 1102,
+      "source_sha256": "cfea2a3e6562c830a7a05a0b601ed8b994f3730e1e4e1cf29b5c9ea669c76a69"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/result.json": {
+      "source_bytes": 79069,
+      "source_sha256": "627ca99551db02cd70649afd9f67efcb10e76cd0a352923f49fe067d892f15f0",
+      "transform": "MASK_PATHS",
+      "public_bytes": 79279,
+      "public_sha256": "2edccffcfffdb9eb373be2f3a06060e267ade6423a9724f6cc36b590273d18d4"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/runs/train/args.yaml": {
+      "source_bytes": 2000,
+      "source_sha256": "cc0b71e1f7e8131e9067d7474f2eceac59c028039faf495227aaaabd6d995d16",
+      "transform": "MASK_PATHS",
+      "public_bytes": 2005,
+      "public_sha256": "1102e39877e3fcdde5e0114eb0be05d721155f778c9f252af0383380a7e79bdb"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/runs/train/results.csv": {
+      "source_bytes": 531,
+      "source_sha256": "f57eeaa6d010038dc06e12de3e797f10474887b18e47d577d0336c3d5d6b8c17"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/train-detail.json": {
+      "source_bytes": 67840,
+      "source_sha256": "07b51dc16dcf44cdf80c188a532aefb53f3a852a3db81abcd2fff32618480deb",
+      "transform": "MASK_PATHS",
+      "public_bytes": 68005,
+      "public_sha256": "7921eb73f44314bc17005b1b9a8885fabc80c3e660ae2f2f08dc9b6cdd36603c"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/case/training-events.jsonl": {
+      "source_bytes": 49563,
+      "source_sha256": "a364cb18e296b222d2c894dba5fef866230b7311dccf9a2b989bb064dba7d0de",
+      "transform": "MASK_PATHS",
+      "public_bytes": 49748,
+      "public_sha256": "8ddb05bce7da28e19b714b8a0447d7a19344e12e903ddfe9102817a5ef28b546"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/envelope.json": {
+      "source_bytes": 17633,
+      "source_sha256": "87e6ce16671d8933b4294446fcacec928e057ef0a8fc8dfd0996928819742a11",
+      "transform": "MASK_PATHS",
+      "public_bytes": 17688,
+      "public_sha256": "d527561814cc606eca1cf61aea9683c86ba14fc6dda6b8c2025a586afd9cf89e"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/process-tree.jsonl": {
+      "source_bytes": 674602,
+      "source_sha256": "5323736add31fed06102d4dd467be0df4660c6b858afe7378ff7d8a38be89afe",
+      "transform": "MASK_PATHS",
+      "public_bytes": 678272,
+      "public_sha256": "febcc3ec392d6af1f28c42451562dbe2bab971e41c723020b5cbdc3fbdd1e165"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune/training/stdout.raw": {
+      "source_bytes": 11149,
+      "source_sha256": "66872c7e4a9c9497c77c40b94ced1d154097790436e8960d274c2791a2396252",
+      "transform": "MASK_PATHS",
+      "public_bytes": 11154,
+      "public_sha256": "cbe4ef9a2e5726baca212f4e1043e09327d9f8d4bb9ddf19dddcfd18511de7b0"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune.coordinator-case.json": {
+      "source_bytes": 1590,
+      "source_sha256": "00366f043e86da9fe9ccacb45c6a26b9b88835fc2ed60f343c9f8bfe6d123d8d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1595,
+      "public_sha256": "1540f6c0f57592e789442a9be3737d5c6c749be7e8aaeda62c74100499960301"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune.stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26x-depth-official-finetune.stdout.raw": {
+      "source_bytes": 150,
+      "source_sha256": "21c6e2b158dbdd544520b20f037eef6b7c1a7ee73327c8492049814016a2650b"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/jobs/official-pretrained-depth-finetune-001/spec.json": {
+      "source_bytes": 941,
+      "source_sha256": "f8603a4e537353886841328f2dfe4ee76582e58a0171926a7ab10b7ab9bec99d",
+      "transform": "MASK_PATHS",
+      "public_bytes": 946,
+      "public_sha256": "f0566b966c66f625477e3156f0e318c4e3b33d38984bb2101e1101fce09e7fcf"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/jobs/official-pretrained-depth-finetune-001/state.json": {
+      "source_bytes": 1129,
+      "source_sha256": "66f0f0a723806fa678fd60fda0be6459a9308ec6a7408f5b6c8ea89ccc9f0add",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1134,
+      "public_sha256": "19fb9c87fbdf79e688108385faf22edb06d973e696d5be65ca30e5dba5d06f46"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/jobs/official-pretrained-depth-finetune-001/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-complete-001/jobs/official-pretrained-depth-finetune-001/stdout.raw": {
+      "source_bytes": 635,
+      "source_sha256": "f3638523b7bcc8d6790e08b68a89884aef8718d5a910bdadc2e16074f4c2a814"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26l-depth/diagnostic.json": {
+      "source_bytes": 1542104,
+      "source_sha256": "ab6edc4bcd2cc6f6c423507b350aa1acf1a7eccf65cb7abfa50733d0d982f3db",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1542109,
+      "public_sha256": "74d782f35adffef6de653ceb67a9e284b4fb7c0afe47b7f671cfedba657c9587"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26l-depth/raw-nn.json": {
+      "source_bytes": 730,
+      "source_sha256": "ffe6dafe2032ce092e61f69801b7575ed17ce22c3b6914c7f8da2b425c997ed8"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26l-depth/standard-postprocess.json": {
+      "source_bytes": 776,
+      "source_sha256": "d39921213d05e0d3ba950740bc137781e1f74dd8cbc7c9f4a8c8c8543cac0fa2"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26m-depth/diagnostic.json": {
+      "source_bytes": 997979,
+      "source_sha256": "686b875fe663203b19bb3bbe2ecf5677ca36ec1ab3034621f221353f77adce1b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 997984,
+      "public_sha256": "ce43aabc5b2d4a1390e1ba86a1b91e227dd9b7e1d5bc4d79abe1ced5cd05e7e5"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26m-depth/raw-nn.json": {
+      "source_bytes": 731,
+      "source_sha256": "cb4119a669f2071f4f0feddcdb2b0c4e3d8c9f5db7a1b8df5acd542e8be41c0f"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26m-depth/standard-postprocess.json": {
+      "source_bytes": 769,
+      "source_sha256": "0cd38703b1a46ccc9832154c956a656832123d3a3e07ec3810382495aaceee89"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26n-depth/diagnostic.json": {
+      "source_bytes": 932853,
+      "source_sha256": "ff20ef7786af98b1ed8639d951bcbdfbea59451c93daae60f5345eefe0769345",
+      "transform": "MASK_PATHS",
+      "public_bytes": 932858,
+      "public_sha256": "b7708377dbda355717dd6c215905c1d81e6278391dd961c466ab93b869e6f27e"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26n-depth/raw-nn.json": {
+      "source_bytes": 734,
+      "source_sha256": "4597ea3fdb408c7fe7642ab16d233a2a0333d38db1e320397a1ded3ff1299d7b"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26n-depth/standard-postprocess.json": {
+      "source_bytes": 774,
+      "source_sha256": "646b081d86c45c48c16129915008a509f594b55f784ea2f42bbd286e107090a4"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26s-depth/diagnostic.json": {
+      "source_bytes": 896478,
+      "source_sha256": "6eb6732d11deaff1f8c4e5d1424bc64ea1d5eb7a8a65c857c5620ea060db36ed",
+      "transform": "MASK_PATHS",
+      "public_bytes": 896483,
+      "public_sha256": "9c2867647bcb8ce235d500f7d8e21ed1878103277d3b7a84d178fa529aba9e9b"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26s-depth/raw-nn.json": {
+      "source_bytes": 734,
+      "source_sha256": "2d5aca51da4e9de260962b88fb928ff19b7b0db586af2498cf330e3bcfe45bb8"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26s-depth/standard-postprocess.json": {
+      "source_bytes": 778,
+      "source_sha256": "97338d760975957d77c1445e6a0da0207c14bbe842e82904ac5ce20888e852ec"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26x-depth/diagnostic.json": {
+      "source_bytes": 1542862,
+      "source_sha256": "4a6762209bf01257e1901bd1f5ec1f247419415148f9b0de6e6df35b27c5ecf1",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1542867,
+      "public_sha256": "0aee5903f8b38bd11e8d46e1284041ea6b41028b5b24c3cb1bc1262dddd950c3"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26x-depth/raw-nn.json": {
+      "source_bytes": 732,
+      "source_sha256": "45870fad7c32e069335a4abb15f4956f4966b74534ecbc8ee4f36c6f858f8295"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26x-depth/standard-postprocess.json": {
+      "source_bytes": 775,
+      "source_sha256": "72694317e619dc8e8276d0827aba8338ee62f3f83678331f5009d744030ee981"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/checks.json": {
+      "source_bytes": 7237,
+      "source_sha256": "bc1dc3f7607eba87c7fed9ba39756cf4a8e4fdc0c9c296ea84e90534d407de06"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/plan.json": {
+      "source_bytes": 4239,
+      "source_sha256": "4a9bac19a7116b55608d63840d1d2ca445b1fd4ed9f47016f936968f1e38b4c7"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26l-depth/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26l-depth/stdout.raw": {
+      "source_bytes": 531,
+      "source_sha256": "f976d4f2dbe8d9852c3ebe93d82d6370705d83cd2182ee765e684a54cfab4e4f"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26m-depth/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26m-depth/stdout.raw": {
+      "source_bytes": 531,
+      "source_sha256": "494121dd841ef3b63648caab074c2a433ee14f2199dd5b097cf0524c358aa925"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26n-depth/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26n-depth/stdout.raw": {
+      "source_bytes": 531,
+      "source_sha256": "6411654b778d933f446a21d1b2127e4e8866c229d39b1a3485ed844c082f11e3"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26s-depth/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26s-depth/stdout.raw": {
+      "source_bytes": 531,
+      "source_sha256": "c876fb5732cf20a27db66cee196a0863be1c24f0902b9892fa627d8baa9fdc72"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26x-depth/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001-ledger/yolo26x-depth/stdout.raw": {
+      "source_bytes": 531,
+      "source_sha256": "c69609b228ce8b05dc0b1eb65b9b2b395d2bb25b5d0e914c48f15c35a8ae0a15"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/jobs/official-depth-ranges-001/spec.json": {
+      "source_bytes": 626,
+      "source_sha256": "9cde378c1a4bef8459af89c62527a823b14815b08ce1758b9c806e30e6e89196"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/jobs/official-depth-ranges-001/state.json": {
+      "source_bytes": 896,
+      "source_sha256": "a482638777889dc819b9176326a56d06f951771d179659c0080be67d41803b44"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/jobs/official-depth-ranges-001/stderr.raw": {
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/jobs/official-depth-ranges-001/stdout.raw": {
+      "source_bytes": 315,
+      "source_sha256": "f751b5a64fffc5af913769ed4dab8d3df4d72353096e338288721da31eba1ca4"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-root-lifecycle-audit-001.json": {
+      "source_bytes": 5056,
+      "source_sha256": "d48b67658cb335091969a058dbc5608a6a508a7feed15b21ec229595f54d97c2"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-root-lifecycle-audit-002.json": {
+      "source_bytes": 5208,
+      "source_sha256": "d07c6bc3272a7abe2acf3b77a5afa73d3f7be77ee1635c56cb011a48212128f8"
+    },
+    "outputs/rdna4-execution-20261127/official-depth-root-range-audit-001.json": {
+      "source_bytes": 5644,
+      "source_sha256": "29e319b379ed7dc00b0cdbf6dad9d5c0c00ab0de8586e2320121dc67f1a8dbc0"
+    },
+    "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/official-depth-plan.json": {
+      "source_bytes": 3763,
+      "source_sha256": "78557630c64e8f72d3d9ada5a87cb13383c30cc0a92b9bfa08b4d679d438c14b",
+      "transform": "MASK_PATHS",
+      "public_bytes": 3687,
+      "public_sha256": "864f24d12330e22d9f3cc98685bb689872902bedc22fbeab31e89c065c29ccd5"
+    },
+    "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/official-source/PROVENANCE.json": {
+      "source_bytes": 1240,
+      "source_sha256": "11ad7bdf32cb089459dfc06ca94688436c3f55276179a56b7ea84222f9d37106",
+      "transform": "MASK_PATHS",
+      "public_bytes": 1202,
+      "public_sha256": "52945eebc598e14f865b0cb7217a70745015b86547ef28216b4517a1522a4869"
+    }
+  },
+  "original_tools": {
+    "tools/diagnose_depth.py": {
+      "source": "outputs/rdna4-execution-20261127/inference-research/x-depth-rca-v1/diagnose_depth.py",
+      "bytes": 17092,
+      "sha256": "35a028f11c6aa8c50c037fc692ebd8ce65f5adf22eea159e5ecdf2a6b915d2eb"
+    },
+    "tools/diagnostic_common.py": {
+      "source": "outputs/rdna4-execution-20261127/inference-research/x-depth-rca-v1/diagnostic_common.py",
+      "bytes": 6025,
+      "sha256": "8237c42a4a4b559cce775c46d164b7d70aa820a2115ba2958d1969882e4221a9"
+    },
+    "tools/rdna4_serial_inference_checks.py": {
+      "source": "outputs/rdna4-execution-20261127/snapshot-010-compact/rdna4_serial_inference_checks.py",
+      "bytes": 3343,
+      "sha256": "289f8c6e54f497ce0a4bfd9277e80d1957e5bf04ec66bb28a75a40c3d4720815"
+    },
+    "tools/run_official_depth_matrix.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/run_official_depth_matrix.py",
+      "bytes": 10520,
+      "sha256": "4ae4d4af2c02ffdf0d05cf7b4935339a28242fbf45bed20f62baa1474122081f"
+    },
+    "tools/validation-v7/amp_observer.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/amp_observer.py",
+      "bytes": 18005,
+      "sha256": "1971aed1dd535b3b64aed78171d4bf92980986c932a7482d722e1a1c881b5b30"
+    },
+    "tools/validation-v7/common.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/common.py",
+      "bytes": 6459,
+      "sha256": "0c7032c5b35119df07034995412e9cdd7d6b267f7f1f13bee0d65e89d918d99e"
+    },
+    "tools/validation-v7/process_ownership.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/process_ownership.py",
+      "bytes": 9759,
+      "sha256": "09b5c920a124390725341ce08de525dd4f4e019c0f463e737495e4a80c2f10dd"
+    },
+    "tools/validation-v7/standard_path_observer.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/standard_path_observer.py",
+      "bytes": 21654,
+      "sha256": "6c31b800daa982c6f5761c41d76900824b4c3b959c195ed258dac29e07d81cea"
+    },
+    "tools/validation-v7/supervise_case.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/supervise_case.py",
+      "bytes": 6104,
+      "sha256": "c9a32edbd2ca52d102746682dcd3742a14736ed4de7d6823215cb5aaceaeae39"
+    },
+    "tools/validation-v7/supervisor_runtime.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/supervisor_runtime.py",
+      "bytes": 7938,
+      "sha256": "d8c0f0831cb88aac238901da538d23c3e92be83e09b9bce910d849b48b7b9262"
+    },
+    "tools/validation-v7/train_case.py": {
+      "source": "outputs/rdna4-execution-20261127/training-harness/depth-official-finetune-v1/coordinator-v3/combined/validation-v7/train_case.py",
+      "bytes": 16491,
+      "sha256": "48b0ce2480a14a2ba6125331835ba63160b8453c23eef0e69cb5d7db95847f2d"
+    }
+  }
+}

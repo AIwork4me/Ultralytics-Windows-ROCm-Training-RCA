@@ -1,0 +1,295 @@
+{
+  "model_id": "yolo26n-depth",
+  "amp": {
+    "amp_evidence_status": "PASS",
+    "harness_status_actual": "PASS",
+    "training_detail_status_actual": "PASS",
+    "evaluation_status_actual": "PASS",
+    "evaluation_recovery_declared": false,
+    "reload_evaluation_audit_status": "PASS",
+    "fp16_gpu_activation_calls": 96,
+    "optimizer_step_attempts": 12,
+    "effective_sampled_parameter_updates": 7,
+    "natural_overflow_attempts": 5,
+    "verified_overflow_skips": 5,
+    "overflow_path_coverage": "EXERCISED_VERIFIED",
+    "completed_epochs": 3,
+    "actual_batch": 1,
+    "actual_nbs": 1,
+    "finite_loss_batches": 12,
+    "step_events_match_jsonl": true,
+    "best_checkpoint_sha256": "5a06729ca537ebef07207dc94e09eacc5e71cd900d88f5453d81cabdd01b0292",
+    "evaluation_sha_matches_best": true,
+    "cleanup_evidence_status": "NO_KNOWN_SURVIVORS",
+    "complete_case_evidence_status": "PASS",
+    "attempt": "nano-amp-matrix-001/yolo26n-depth",
+    "status": "PASS",
+    "optimizer_requested": "auto",
+    "optimizer_resolved": "AdamW",
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "seed": 7731,
+    "nbs": 1,
+    "imgsz": 384,
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n-depth.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n-depth.pt",
+      "sha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "bytes": 12998295,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\nano-amp-matrix-001\\yolo26n-depth\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "5a06729ca537ebef07207dc94e09eacc5e71cd900d88f5453d81cabdd01b0292",
+      "bytes": 10597016
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\nano-amp-matrix-001\\yolo26n-depth\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "a31302593df7b957605f4829a9515e2b8ac24df474f1af86c1fad5b97bc1b762",
+      "bytes": 10597016
+    },
+    "reload_error": null,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "evidence": {
+      "detail": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/case/train-detail.json",
+        "original_sha256": "92b684a4da0370fbb34273d08ea3aed836926a2207ef8b77cc2a887249e26930"
+      },
+      "case_receipt": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/case/result.json",
+        "original_sha256": "b79b8363d6ef3590cac6f0ea131bd804032399db34bc8b790e1085bcf68efcf0"
+      },
+      "supervisor": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/supervisor-result.json",
+        "original_sha256": "986d421d2a78bd6cfe7714d27a0bfbd190f9f45b38c487990e51586a4a8de376"
+      },
+      "evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/case/independent-eval/result.json",
+        "original_sha256": "344bd2f8e7c57be56be7f1630a14c6df6e189fea55f5f8b85910799ca9875fdf"
+      },
+      "original_evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/case/independent-eval/result.json",
+        "original_sha256": "344bd2f8e7c57be56be7f1630a14c6df6e189fea55f5f8b85910799ca9875fdf"
+      },
+      "events": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/case/training-events.jsonl",
+        "original_sha256": "2cfc3ee31432a302f333153ea1806939fa129325ec6113becc1432e224eebd54"
+      },
+      "envelope": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/envelope.json",
+        "original_sha256": "6710df21e7b8964cdeae884a3a0ca77e3487495e479b376072e43a78203e5d69"
+      },
+      "args_yaml": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-depth/training/case/runs/train/args.yaml",
+        "original_sha256": "1f6e5cd483f43c07b5d39d002fb6c4e846dec2fe2bae45f3f2123b1c391a4e50"
+      }
+    }
+  },
+  "resume": {
+    "status": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR",
+    "attempt": "remaining-resume-matrix-001/yolo26n-depth",
+    "interrupted_checkpoint": {
+      "path": "C:\\r22a7\\evidence\\remaining-resume-matrix-001\\yolo26n-depth\\interrupted-source.pt",
+      "sha256": "c40501a21b70bc83afbfa96e5a4e4dd53e236e0d073d4753d19ccfab8868befe",
+      "bytes": 52259243
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\remaining-resume-matrix-001\\yolo26n-depth\\interrupted\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "962127432245c3ccadfd7301f34bed3e3f50c3f10329b3b4bd26b6178722e00e",
+      "bytes": 10597336
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\remaining-resume-matrix-001\\yolo26n-depth\\interrupted\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "89f72b093ae9796c575eca86568409294b8e8b1d5f1938e6545e2bc4cafbc1c7",
+      "bytes": 10597400
+    },
+    "interrupted_trainer_pid": 12932,
+    "resumed_trainer_pid": 12908,
+    "interrupted_exit": 1,
+    "resumed_exit": 0,
+    "saved_epoch_zero_based": 2,
+    "resumed_epoch_zero_based": 3,
+    "effective_updates_before": 7,
+    "effective_updates_after": 8,
+    "optimizer_slots_verified": 265,
+    "scaler_state_restored_equal": true,
+    "ema_tensors_verified": 528,
+    "ema_updates_restored_equal": true,
+    "best_fitness_restored_equal": true,
+    "scheduler": "NOT_SERIALIZED_BY_CHECKPOINT",
+    "evidence": {
+      "interrupt_ready": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/interrupt-ready.json",
+        "original_sha256": "4810cda6bf22581d172bb43d9fbb2f1726f2c472e599d3a61be4ba5ec0701f7f"
+      },
+      "interrupted_envelope": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/envelope.json",
+        "original_sha256": "1cc961b7c674ee9277d9b4f38c418b600218cabf41daaf373d34be6e2b32f2c5"
+      },
+      "interrupted_events": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/interrupted/case/training-events.jsonl",
+        "original_sha256": "c5e60c9afd0dc0fc6d7425fadbd6aba51b830d99f45bb841e544c147fdc175ee"
+      },
+      "resumed_envelope": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/envelope.json",
+        "original_sha256": "d070b13a671d520de1a9c6bdc328241937fa5f8649607b7078854093b678ddd5"
+      },
+      "resumed_events": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/training-events.jsonl",
+        "original_sha256": "f2d53419a0a71c01ea3190d070d12f0e28e6093d702712fd80375e43152c3053"
+      },
+      "detail": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/train-detail.json",
+        "original_sha256": "00cb443b40990583cb3b15b52b3e3370b2966db51a9913a107ff574dbe2f248e"
+      },
+      "reloaded_best": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth/resumed/case/independent-eval/result.json",
+        "original_sha256": "cb7de88d6fb6a128df2d7298645c6d983f74834ea261d033f8454259beaea44b"
+      },
+      "audit": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-depth.audit.json",
+        "original_sha256": "04c27af9e51e8974c29bf883ea3ba0edcc2288833d037644c164fb0760752893"
+      }
+    }
+  },
+  "official_depth": {
+    "status": "PASS",
+    "attempt": "yolo26n-depth-official-finetune",
+    "recipe": {
+      "optimizer": "AdamW",
+      "lr0": 0.0001,
+      "warmup_bias_lr": 0.0001,
+      "seed": 7731,
+      "nbs": 1,
+      "batch": 1,
+      "amp": true,
+      "workers": 0,
+      "imgsz": 384
+    },
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n-depth.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n-depth.pt",
+      "sha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "bytes": 12998295,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\official-pretrained-depth-finetune-001\\yolo26n-depth-official-finetune\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "df9dacbbd285760e3fbe8cba6f8ff649e8bb1b9401bcfc2f08572008187303ad",
+      "bytes": 10597080
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\official-pretrained-depth-finetune-001\\yolo26n-depth-official-finetune\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "7ae12946a4953f1c5dca9b9aa8b482b5f29968f794b91a52c279a092c615048a",
+      "bytes": 10597080
+    },
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "optimizer_attempts": 12,
+    "effective_updates": 6,
+    "fp16_gpu_activation_calls": 96,
+    "finite_loss_batches": 12,
+    "verified_overflow_skips": 6,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "pixels": {
+      "raw_nn": {
+        "name": "output",
+        "shape": [
+          1,
+          1,
+          96,
+          96
+        ],
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "numel": 9216,
+        "finite": true,
+        "finite_count": 9216,
+        "nan_count": 0,
+        "positive_inf_count": 0,
+        "negative_inf_count": 0,
+        "finite_min": 2.5169029235839844,
+        "finite_max": 19.184295654296875,
+        "finite_max_abs": 19.184295654296875,
+        "payload_sha256": "00add88f728d9bec4c6cf0f0bf04f10fba30040e86c3be0a5f5137c310cc84ce",
+        "archival_dtype": "float32",
+        "bfloat16_archive_converted_to_float32": false,
+        "saved_npy": "raw-000.npy",
+        "saved_file_sha256": "be12a5183171bc2c28b0a25eb119c5d092f49fe32bec9de84189339a77e1b5ed"
+      },
+      "standard_postprocess": {
+        "index": 0,
+        "orig_shape": [
+          1080,
+          810
+        ],
+        "shape": [
+          1080,
+          810
+        ],
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "numel": 874800,
+        "finite": true,
+        "finite_count": 874800,
+        "nan_count": 0,
+        "positive_inf_count": 0,
+        "negative_inf_count": 0,
+        "finite_min": 2.5169029235839844,
+        "finite_max": 19.1823673248291,
+        "finite_max_abs": 19.1823673248291,
+        "payload_sha256": "0a3597ac036b868e384cf22d22d2128df33beaf651bbe99d9250c3e94c469e05",
+        "archival_dtype": "float32",
+        "bfloat16_archive_converted_to_float32": false,
+        "saved_npy": "standard-depth-00.npy",
+        "saved_file_sha256": "f46e0263113474efe7acfc60a6f7efbdd818061473289f4c07e293adc4ab0c09"
+      }
+    },
+    "evidence": {
+      "detail": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/train-detail.json",
+        "original_sha256": "ada2a523592f6a528f403ae84e13b4637969b302d14298ed6eafea556276381d"
+      },
+      "events": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/training-events.jsonl",
+        "original_sha256": "0c1c2458295e8b7bc6649e4de8d412dac6d58f9debda87e1add647ae91f419a3"
+      },
+      "reload": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-complete-001/evidence/official-pretrained-depth-finetune-001/yolo26n-depth-official-finetune/training/case/independent-eval/result.json",
+        "original_sha256": "9898af0e11270d79d3b409786ad9e4db147c5f0a0665c54704fe36c9eafd94b0"
+      },
+      "diagnostic": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26n-depth/diagnostic.json",
+        "original_sha256": "ff20ef7786af98b1ed8639d951bcbdfbea59451c93daae60f5345eefe0769345"
+      },
+      "pixels_raw": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26n-depth/raw-nn.json",
+        "original_sha256": "4597ea3fdb408c7fe7642ab16d233a2a0333d38db1e320397a1ded3ff1299d7b"
+      },
+      "pixels_postprocessed": {
+        "archive": "depth-official/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/official-depth-ranges-complete-001/evidence/official-depth-ranges-001/yolo26n-depth/standard-postprocess.json",
+        "original_sha256": "646b081d86c45c48c16129915008a509f594b55f784ea2f42bbd286e107090a4"
+      }
+    }
+  }
+}

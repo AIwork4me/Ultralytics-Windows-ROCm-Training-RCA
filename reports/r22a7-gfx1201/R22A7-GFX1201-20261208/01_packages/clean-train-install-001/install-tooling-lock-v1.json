@@ -1,0 +1,23 @@
+{
+  "scope": "INSTALL_TOOLING_ONLY_VENV",
+  "artifacts": [
+    {
+      "name": "pip",
+      "version": "26.3",
+      "wheel_filename": "pip-26.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "size_bytes": 1950951,
+      "metadata_source": "https://pypi.org/pypi/pip/26.3/json"
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0",
+      "wheel_filename": "wheel-0.48.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "size_bytes": 33320,
+      "metadata_source": "https://pypi.org/pypi/wheel/0.48.0/json"
+    }
+  ]
+}

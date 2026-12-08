@@ -1,0 +1,60 @@
+{
+  "status": "EXITED",
+  "started_utc": "2026-11-27T06:23:57.424760+00:00",
+  "worker_pid": 9664,
+  "worker_python": "C:\\r22a7\\resolver\\Scripts\\python.exe",
+  "command": [
+    "C:\\r22a7\\resolver\\Scripts\\python.exe",
+    "C:\\r22a7\\source\\scripts\\r22a7_gfx1201\\package_tools.py",
+    "resolve",
+    "--discovery",
+    "C:\\r22a7\\wheel_discovery-verified.json",
+    "--out",
+    "C:\\r22a7\\lock-gfx1201-nightly.json",
+    "--python",
+    "C:\\r22a7\\resolver\\Scripts\\python.exe",
+    "--channel",
+    "nightly",
+    "--torch-version",
+    "2.16.0a0+rocm10.3.0a20261116",
+    "--wheels-dir",
+    "C:\\r22a7\\wheels",
+    "--include-ultralytics",
+    "8.4.214",
+    "--set-name",
+    "rdna4-20261116-cp312",
+    "--pin",
+    "torch[device-gfx1201]==2.16.0a0+rocm10.3.0a20261116",
+    "--pin",
+    "torchvision==0.30.0a0+rocm10.3.0a20261116",
+    "--pin",
+    "torchvision[device-gfx1201]==0.30.0a0+rocm10.3.0a20261116",
+    "--pin",
+    "amd-torch-device-gfx1201==2.16.0a0+rocm10.3.0a20261116",
+    "--pin",
+    "amd-torchvision-device-gfx1201==0.30.0a0+rocm10.3.0a20261116",
+    "--pin",
+    "rocm==10.3.0a20261116",
+    "--pin",
+    "rocm-sdk-core==10.3.0a20261116",
+    "--pin",
+    "rocm-sdk-libraries==10.3.0a20261116",
+    "--pin",
+    "rocm-sdk-device-gfx1201==10.3.0a20261116"
+  ],
+  "cwd": "C:\\r22a7\\source",
+  "child_pid": 3980,
+  "exit_code": 0,
+  "finished_utc": "2026-11-27T06:34:11.323446+00:00",
+  "elapsed_seconds": 613.907,
+  "streams": {
+    "stdout.raw": {
+      "bytes": 3127,
+      "sha256": "cae817afcc76b56211398ae731c8fefdc386519040e5eadd1c2c44e6ec2aa76d"
+    },
+    "stderr.raw": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

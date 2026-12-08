@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\wr1202\\stage\\mainline-training-native-20261204-004\\source\\scripts\\r22a7_gfx1201\\preflight.py",
+    "--wheel-lock",
+    "C:\\r22a7\\lock-gfx1201-nightly.json",
+    "--device-index",
+    "0",
+    "--out",
+    "C:\\r24d08\\receipts\\environment\\physical-preflight.json"
+  ],
+  "cwd": "C:\\r24d08"
+}

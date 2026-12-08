@@ -1,0 +1,31 @@
+{
+  "status": "EXITED",
+  "started_utc": "2026-11-27T06:37:57.706629+00:00",
+  "worker_pid": 5320,
+  "worker_python": "C:\\r22a7\\resolver\\Scripts\\python.exe",
+  "command": [
+    "powershell.exe",
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-Command",
+    "& 'C:\\r22a7\\resolver\\Scripts\\python.exe' 'C:\\r22a7\\validation\\lock_check.py' 'C:\\r22a7\\lock-gfx1201-nightly.json' --verify-files --out 'C:\\r22a7\\logs\\lock-audit-files.json';if($LASTEXITCODE -ne 0){exit $LASTEXITCODE};& 'C:\\r22a7\\source\\windows-golden-path\\scripts\\install_official.ps1' -LockJson 'C:\\r22a7\\lock-gfx1201-nightly.json' -VenvDir 'C:\\r22a7\\venv' -BasePython 'C:\\r22a7\\python312\\python.exe' -LogDir 'C:\\r22a7\\logs\\training-install-001';exit $LASTEXITCODE"
+  ],
+  "cwd": "C:\\r22a7\\source",
+  "child_pid": 9680,
+  "exit_code": 0,
+  "finished_utc": "2026-11-27T06:40:04.764913+00:00",
+  "elapsed_seconds": 127.062,
+  "streams": {
+    "stdout.raw": {
+      "bytes": 548,
+      "sha256": "d120ad66a2005f71b2366d90d2b401119ad6fa534541761f804f16d7b7b03887"
+    },
+    "stderr.raw": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

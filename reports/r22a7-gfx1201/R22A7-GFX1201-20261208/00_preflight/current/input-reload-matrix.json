@@ -1,0 +1,960 @@
+{
+  "scope": "Input identity replay from each captured case cwd using its settings; constructor only",
+  "profile_path_format": "%USERPROFILE% is substituted at collection",
+  "python": "C:\\r22a7\\venv\\Scripts\\python.exe",
+  "ultralytics": "8.4.214",
+  "rows": [
+    {
+      "model": "yolo26l",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l\\20261208T074543055783Z-1cd09084\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 53170789,
+          "sha256": "11be046c4c72b0f419f1a3c556fa13c8effb778ef27b42d28b923e95d443ac8e",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l\\20261208T074543055783Z-1cd09084\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 53170789,
+          "sha256": "090a5777c8d2d5dccccac6f5fbac88c2749ce03dd14fdc22e361e5090a7fd4b9",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074543055783Z-1cd09084",
+      "config_sha256": "314cdef9d47fc6ad33ab83014b50423c54fd07c19cb63a1f73755760dc4dd281",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l\\20261208T074543055783Z-1cd09084",
+      "model_name": "yolo26l.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l.pt",
+      "bytes": 53211173,
+      "sha256": "9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l.pt"
+    },
+    {
+      "model": "yolo26l-cls",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l-cls\\20261208T075957380698Z-004fdb94\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 25950968,
+          "sha256": "3053c9967a689fedf90de102a1796f687cc6487ccdcb7e6e9787592840d336f7",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l-cls\\20261208T075957380698Z-004fdb94\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 25950968,
+          "sha256": "e493007e7c0b4e0a68797330ee945e389a7b099468b546708a23fb7f147e7204",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075957380698Z-004fdb94",
+      "config_sha256": "96c8f990fd5f334dcfa1f00fe72882954a83cb9c266f178225e8d7be15a361b3",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l-cls\\20261208T075957380698Z-004fdb94",
+      "model_name": "yolo26l-cls.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l-cls.pt",
+      "bytes": 28535928,
+      "sha256": "7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-cls.pt"
+    },
+    {
+      "model": "yolo26l-depth",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l-depth\\20261208T075721486833Z-0f6d195b\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 53471896,
+          "sha256": "e171ec2ee91fa713c275f7bd86b75ebdd72c09090973b070bd49d7e2ddb2d9d8",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l-depth\\20261208T075721486833Z-0f6d195b\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 53471896,
+          "sha256": "282cefbac599b8686e43c132592bdd1995f4a28545e277832c8ead3f7f3110a7",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075721486833Z-0f6d195b",
+      "config_sha256": "a7a3fa38fe7e084638ff951d3058fd9b14a75f04afd5069d9f526cb8b2c8dc8d",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l-depth\\20261208T075721486833Z-0f6d195b",
+      "model_name": "yolo26l-depth.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l-depth.pt",
+      "bytes": 55899735,
+      "sha256": "8d6210f3d17c7633cd3fbf02436265d9006cd72a67f4b43c08e762397aa3ad7e",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-depth.pt"
+    },
+    {
+      "model": "yolo26l-obb",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l-obb\\20261208T080604014698Z-88545057\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 56401621,
+          "sha256": "d9e191fa138910aba839e7f9abb1340674dceb3d8b5033d6fea0b867f1418ea1",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l-obb\\20261208T080604014698Z-88545057\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 56401621,
+          "sha256": "ebe6fd792a35879af1dfb9d527ddaa97ccdffa5a91cc8576ce109c3c63cc341e",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080604014698Z-88545057",
+      "config_sha256": "ac0923f513cef2a19c6119c298076d3813a9f83c790177050c3cd189cedbc3ea",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l-obb\\20261208T080604014698Z-88545057",
+      "model_name": "yolo26l-obb.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l-obb.pt",
+      "bytes": 57263057,
+      "sha256": "8674b0c24bf68aab5eb45009e0ac3808ce432237edf8cb5c50ae2191cb263a2b",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-obb.pt"
+    },
+    {
+      "model": "yolo26l-pose",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l-pose\\20261208T080247856084Z-e5137cba\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 57899321,
+          "sha256": "783b96b8499f9d54be62419fccb1922d301bfbec549373b6f80e37ce5ddc2922",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l-pose\\20261208T080247856084Z-e5137cba\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 57899321,
+          "sha256": "b85a6ed35fa2e656a4cb31d9ed57a1b75e49925d9b25ebf91571e2dca0f9f793",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080247856084Z-e5137cba",
+      "config_sha256": "93b1edfdc2ac946c7fd5b4671bef84e811ceeb9bdcc52655a9addca2584536f6",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l-pose\\20261208T080247856084Z-e5137cba",
+      "model_name": "yolo26l-pose.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l-pose.pt",
+      "bytes": 57995961,
+      "sha256": "ad33da8a29ea5772318c4c980844e47b56792d2b63815ad4e8e09c078c7d1abf",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-pose.pt"
+    },
+    {
+      "model": "yolo26l-seg",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l-seg\\20261208T074908204517Z-9c0ae643\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 63663109,
+          "sha256": "c22c6b94b19385be49e898102446a53a8a5041c2db6583573974bf5d5f269c47",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l-seg\\20261208T074908204517Z-9c0ae643\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 63663109,
+          "sha256": "35dcc3b911f2b9a0f83946b00c0ed3a0ba79c73fff5ed9fa82240f27512a06b7",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074908204517Z-9c0ae643",
+      "config_sha256": "1c73f1b6d350917e29c20a3f307d5c13e3f120056cccb7a062b5dd80c19a2d87",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l-seg\\20261208T074908204517Z-9c0ae643",
+      "model_name": "yolo26l-seg.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l-seg.pt",
+      "bytes": 63700037,
+      "sha256": "636024306410afa1732692322fba57d22ea2b1c2f07613fcee131a93d7dd380c",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-seg.pt"
+    },
+    {
+      "model": "yolo26l-sem",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26l-sem\\20261208T075433368955Z-3ec8d207\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 36089625,
+          "sha256": "28b3142f70052bb5127992e2a894e119a71e1087aa4494eaabaaf98fd4282cad",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26l-sem\\20261208T075433368955Z-3ec8d207\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 36089625,
+          "sha256": "8f93abc384f7a4e298109b980c53e3addf2cb7987e10c9d6076be70d414747aa",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075433368955Z-3ec8d207",
+      "config_sha256": "50924a15ed9b5104b8baa7e762ad70bdfeac9af7999b45d2004d636ccc4aec49",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26l-sem\\20261208T075433368955Z-3ec8d207",
+      "model_name": "yolo26l-sem.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26l-sem.pt",
+      "bytes": 36167967,
+      "sha256": "e4dfbd78b4bd54cbcb984aef035248af7e2559d227dc8fbf41b4f1864bc2cd21",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-sem.pt"
+    },
+    {
+      "model": "yolo26m",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m\\20261208T074505391656Z-3bc656e0\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 44217369,
+          "sha256": "a2a20279cbdb804e076d4eb4aae8304fc759bd5463cf1523caf8d2f5e4fb7fd2",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m\\20261208T074505391656Z-3bc656e0\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 44217369,
+          "sha256": "6f71e18e1ec81c6aebc15b7416cdcbe3360fb02c0ae2403eb66eed9c9d2adcca",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074505391656Z-3bc656e0",
+      "config_sha256": "c918852b5414deaf42eeac0e952d0a98aec08b3c17f5f1a037d67630e7df269f",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m\\20261208T074505391656Z-3bc656e0",
+      "model_name": "yolo26m.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m.pt",
+      "bytes": 44255705,
+      "sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m.pt"
+    },
+    {
+      "model": "yolo26m-cls",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m-cls\\20261208T075929519435Z-0a2d4154\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 20897494,
+          "sha256": "bb3fda19fc0e734b0df38055f98b7c0e9f15155dac1a0bfe7cf991dbfaff399b",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m-cls\\20261208T075929519435Z-0a2d4154\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 20897494,
+          "sha256": "e29e97622cb784dd60f2858fc5bf396c2833feb56c7213764968b4f2ade74d30",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075929519435Z-0a2d4154",
+      "config_sha256": "ab907c30cad38b8eb7c0d74f56ac73dff646309ff9bb43c7a6a6e18b7a0aeb17",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m-cls\\20261208T075929519435Z-0a2d4154",
+      "model_name": "yolo26m-cls.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m-cls.pt",
+      "bytes": 23477398,
+      "sha256": "9f6546f33a70d910e2cd6dcca5265c4617b5670b19a1f287c39e99258bade01a",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-cls.pt"
+    },
+    {
+      "model": "yolo26m-depth",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m-depth\\20261208T075647971537Z-47e1296b\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 44518636,
+          "sha256": "05348521d802e4a29b11761976ff686d36c4618dfd93a8a48be04502a2097585",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m-depth\\20261208T075647971537Z-47e1296b\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 44518636,
+          "sha256": "b44ba5b46d90a3e20ea9bf36d5400222283598a9b4c0de625c3d369f282b01a3",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075647971537Z-47e1296b",
+      "config_sha256": "ae6364d439f07005da008df3a3105539b50b4848d1b6594addbda950709b322e",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m-depth\\20261208T075647971537Z-47e1296b",
+      "model_name": "yolo26m-depth.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m-depth.pt",
+      "bytes": 46926343,
+      "sha256": "c0ff310571f0f159436e95a2a4fa3f8c40e1fbf36fac66a211347bd189990165",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-depth.pt"
+    },
+    {
+      "model": "yolo26m-obb",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m-obb\\20261208T080524658189Z-58d0843b\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 47448053,
+          "sha256": "52af207badb9846b404a1cf4694953b6cdd3cd6871d351490d3494dac5a5f923",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m-obb\\20261208T080524658189Z-58d0843b\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 47448053,
+          "sha256": "c28cd414ef955b6b6678f014a9e1575cac1da438d4413d3ec455b5724231fb8c",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080524658189Z-58d0843b",
+      "config_sha256": "9103cf255806bd4ab6d9fb11929506bc11898999913f95de70ff194066c0d3e3",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m-obb\\20261208T080524658189Z-58d0843b",
+      "model_name": "yolo26m-obb.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m-obb.pt",
+      "bytes": 48363653,
+      "sha256": "23e0630f66857cf4b87535f6e705b065f1e8a33603640b8e61ace85b75312903",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-obb.pt"
+    },
+    {
+      "model": "yolo26m-pose",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m-pose\\20261208T080207456135Z-37202081\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 48945602,
+          "sha256": "698f7d7cb7f95999f4f8c39dafab2e733d7b15ad2b8909f5489bbd24a9d5c73e",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m-pose\\20261208T080207456135Z-37202081\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 48945602,
+          "sha256": "ee95259880a25b04d783f4b50546c7119c3d7c5de0627d397a28eb9372f75f02",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080207456135Z-37202081",
+      "config_sha256": "834709ccf101fe3cfbfe350c67386658ad9f95372cd79435b907b31354a68558",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m-pose\\20261208T080207456135Z-37202081",
+      "model_name": "yolo26m-pose.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m-pose.pt",
+      "bytes": 49036866,
+      "sha256": "2fbf16367022256a226035695c5c389384c6706e8bb8ab8fcd0e7976f05443c4",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-pose.pt"
+    },
+    {
+      "model": "yolo26m-seg",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m-seg\\20261208T074823585439Z-3b1cd984\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 54709425,
+          "sha256": "4c018054ceaa423228d7a6e0d9c245d349b0b691035cebd5bd080961a1971f3f",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m-seg\\20261208T074823585439Z-3b1cd984\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 54709425,
+          "sha256": "128bf5da1e406805cf8411aef125a67ef69e0301cb52fe5721dba7dbbb62d89f",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074823585439Z-3b1cd984",
+      "config_sha256": "299b2c1cfe27696e7a60c81f7fae49778f5704b4fc509774b886ddfbe77137e4",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m-seg\\20261208T074823585439Z-3b1cd984",
+      "model_name": "yolo26m-seg.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m-seg.pt",
+      "bytes": 54750385,
+      "sha256": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-seg.pt"
+    },
+    {
+      "model": "yolo26m-sem",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26m-sem\\20261208T075400015726Z-24cf1284\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 28863643,
+          "sha256": "4b4ffd15326bce0a7a8c7be01ce30ce1968a830767385c334df9ca67e7111bfa",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26m-sem\\20261208T075400015726Z-24cf1284\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 28863643,
+          "sha256": "1259facc20f5c951bffbbbbb7fef2d35625fde92f82b721573b2782d14531beb",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075400015726Z-24cf1284",
+      "config_sha256": "1dcc0b8f12e43f0aaa1184d3ecad39e5db3de2230d842865493458ecbec8b3aa",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26m-sem\\20261208T075400015726Z-24cf1284",
+      "model_name": "yolo26m-sem.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26m-sem.pt",
+      "bytes": 28924971,
+      "sha256": "3de52574cf1b18e38d32d9e51fc57135abc4f8dda37ff13ccbf44dcf99986233",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-sem.pt"
+    },
+    {
+      "model": "yolo26n-cls",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26n-cls\\20261208T073957560567Z-474c853b\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 3205954,
+          "sha256": "375a912055b97fd25d7332c92ed8621f64da6b2db75c8be31f8395375cdb6af1",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26n-cls\\20261208T073957560567Z-474c853b\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 3205954,
+          "sha256": "c2f32f908d7eb3db8ac1cc15c70b10d1a7373e89703cc43b69480ed9faf639e1",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T073957560567Z-474c853b",
+      "config_sha256": "32043ffc4fb0a1b7d8ef6345ead99e322fb2be9788adafe8a89269361163773c",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26n-cls\\20261208T073957560567Z-474c853b",
+      "model_name": "yolo26n-cls.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26n-cls.pt",
+      "bytes": 5786434,
+      "sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-cls.pt"
+    },
+    {
+      "model": "yolo26n-depth",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26n-depth\\20261208T073928963682Z-4921eca5\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 10596952,
+          "sha256": "31a382855cebe17e5d6bfc5e9a64a11c9be463871cbbbdcd631890b0a7198f87",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26n-depth\\20261208T073928963682Z-4921eca5\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 10596952,
+          "sha256": "215ed37ad619d9e2af00e5213f257fa86de83ace741dec64777f5eab921ec4ee",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T073928963682Z-4921eca5",
+      "config_sha256": "c646df07f8204fa7ac1501a1adab7e05f64c883ec9dabc550936005f602f913b",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26n-depth\\20261208T073928963682Z-4921eca5",
+      "model_name": "yolo26n-depth.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26n-depth.pt",
+      "bytes": 12998295,
+      "sha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-depth.pt"
+    },
+    {
+      "model": "yolo26n-obb",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26n-obb\\20261208T074058555220Z-28be8d0a\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 5672033,
+          "sha256": "d7131d1018cd36d073090f71968bf29360759e36cbd35ccdfe936c5e0cd2b238",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26n-obb\\20261208T074058555220Z-28be8d0a\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 5672033,
+          "sha256": "73ea41d14949079cf0baf93e14c285e051662c4f88f0d2e18a8ed7452a1158ab",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074058555220Z-28be8d0a",
+      "config_sha256": "cf2d3530177f8c52c64a419822c8644c949fdb7b2bb6b661b8850b7066ba4620",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26n-obb\\20261208T074058555220Z-28be8d0a",
+      "model_name": "yolo26n-obb.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26n-obb.pt",
+      "bytes": 5907357,
+      "sha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.pt"
+    },
+    {
+      "model": "yolo26n-pose",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26n-pose\\20261208T074023529119Z-4506e4f6\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 7765166,
+          "sha256": "a68445b9dfc33befdca131129bfdfd4c53d8cf61d5d7f28262123ab1d2b8cab0",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26n-pose\\20261208T074023529119Z-4506e4f6\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 7765166,
+          "sha256": "7af803c6e4b1c01210b67232231140a8758acf4180c2e172a3bed0317ad20227",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074023529119Z-4506e4f6",
+      "config_sha256": "f0800185abc6da8370a7afc70ce9bd15b6c56e069e55f2a9184bd44d9a30f75c",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26n-pose\\20261208T074023529119Z-4506e4f6",
+      "model_name": "yolo26n-pose.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26n-pose.pt",
+      "bytes": 7878574,
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt"
+    },
+    {
+      "model": "yolo26n-seg",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26n-seg\\20261208T073801671740Z-c33ed3a4\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 6640413,
+          "sha256": "edc0931d2bc2ac4c47a80108726c6510f8071507b823d33207e92e41de9f3f5c",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26n-seg\\20261208T073801671740Z-c33ed3a4\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 6640413,
+          "sha256": "1f782a07d53733c535c4c21054bd9d45d49d093098493b4cc77067b128e6de67",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T073801671740Z-c33ed3a4",
+      "config_sha256": "94a4125d331938e56e1d8932b0c74b8c89a3ecaf78c67236d80e5be089a7dd8a",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26n-seg\\20261208T073801671740Z-c33ed3a4",
+      "model_name": "yolo26n-seg.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26n-seg.pt",
+      "bytes": 6719965,
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt"
+    },
+    {
+      "model": "yolo26n-sem",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26n-sem\\20261208T073858340016Z-0c1370d1\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 3435207,
+          "sha256": "46d71542916e9a8bef1a121fa58ff2ccae13e7ab61189d3d06e616a7375424e4",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26n-sem\\20261208T073858340016Z-0c1370d1\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 3435207,
+          "sha256": "a9c1c901d6c981805f930e275df226570068983137cc39a0ac8daf631db9bb05",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T073858340016Z-0c1370d1",
+      "config_sha256": "b59a86050838d45e1fda4550c577507755659dbb399a72e2921cf1f9628c2998",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26n-sem\\20261208T073858340016Z-0c1370d1",
+      "model_name": "yolo26n-sem.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26n-sem.pt",
+      "bytes": 3487283,
+      "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt"
+    },
+    {
+      "model": "yolo26s",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s\\20261208T074430230793Z-b3b95e30\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 20385989,
+          "sha256": "727c9d90ddeffa9589f1be2b56d03ebe2274502a7be49b42bd8e5c4ecd7ff0d1",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s\\20261208T074430230793Z-b3b95e30\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 20385989,
+          "sha256": "589a1db2251f8f9e3798ebec4dfa322cb113c5f32a88e2a33ce8f59441e6debc",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074430230793Z-b3b95e30",
+      "config_sha256": "9458fd852f6b3832c9f7cb9b8f23ded424d0abfbe49f9a16f359d031aa6ccf81",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s\\20261208T074430230793Z-b3b95e30",
+      "model_name": "yolo26s.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s.pt",
+      "bytes": 20422725,
+      "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt"
+    },
+    {
+      "model": "yolo26s-cls",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s-cls\\20261208T075902296008Z-5ee617d6\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 11044610,
+          "sha256": "1bb023a2058e10945778ea6038783f488bf318e19c34753412bd4f0434d3533f",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s-cls\\20261208T075902296008Z-5ee617d6\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 11044610,
+          "sha256": "e8ca16832f99419b53d913a11009886dce069764f671f5661cf892054edfcf91",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075902296008Z-5ee617d6",
+      "config_sha256": "9cc0d4d8b96d592181f670a19070d7ae399fd202cff0ffdc2c2e412e60c2d87a",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s-cls\\20261208T075902296008Z-5ee617d6",
+      "model_name": "yolo26s-cls.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s-cls.pt",
+      "bytes": 13622082,
+      "sha256": "816790029d5df3fef358f03c8144b96339d8824ee25577aeda8be0963e5c5f09",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-cls.pt"
+    },
+    {
+      "model": "yolo26s-depth",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s-depth\\20261208T075616917551Z-40c1be57\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 24361176,
+          "sha256": "19c5d8c7bcef7c641d2dbe8ccb604f35a79181b205dd380a71d47ffdc6dbcb73",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s-depth\\20261208T075616917551Z-40c1be57\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 24361176,
+          "sha256": "5fb6d3cfd510539a4992e6d237a818a7500066ad4e5050a8f83d22a077e6ecd9",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075616917551Z-40c1be57",
+      "config_sha256": "afe5e3812a0fa57397bb8f981ab8ca7431a1d213660f7c0a07307d677b220d28",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s-depth\\20261208T075616917551Z-40c1be57",
+      "model_name": "yolo26s-depth.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s-depth.pt",
+      "bytes": 26764887,
+      "sha256": "0ab8fa24504a5efa8dd8dd46870c25146ebd22508c64f5e29656e17c59bc24dd",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-depth.pt"
+    },
+    {
+      "model": "yolo26s-obb",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s-obb\\20261208T080449250799Z-0e44a4f7\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 21464353,
+          "sha256": "4413eb27385c914ef2ddaa88d73397bb49f1720ee4d7b9dc890276f383ad7068",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s-obb\\20261208T080449250799Z-0e44a4f7\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 21464353,
+          "sha256": "f7fb2574d1b43cc5af9b258cd2ce81e9ccdfe4375eaf533a9bf6e9d13101a4b9",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080449250799Z-0e44a4f7",
+      "config_sha256": "9a73567c93beed5f2e49312fb6cb655a551087f2249415e60cbd55fc5f9f2293",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s-obb\\20261208T080449250799Z-0e44a4f7",
+      "model_name": "yolo26s-obb.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s-obb.pt",
+      "bytes": 21701632,
+      "sha256": "38dbd72ef6804f9bbbea7ad20f486e6ca6e093c8cd9bc857207a846565bd6e0b",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-obb.pt"
+    },
+    {
+      "model": "yolo26s-pose",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s-pose\\20261208T080129037486Z-2581e733\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 24060526,
+          "sha256": "f66bcbfecbeda8e1785d69890bda50dc4b465e40916602fef8262917bff52739",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s-pose\\20261208T080129037486Z-2581e733\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 24060526,
+          "sha256": "cff47d415d1912cc861900f1c537bbbca30923fa9935d047dc15249bf1ac60c8",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080129037486Z-2581e733",
+      "config_sha256": "2c709f44db2a5c47d3d3da5354120c62d6b5a40c28e599ebce93a101d5f96552",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s-pose\\20261208T080129037486Z-2581e733",
+      "model_name": "yolo26s-pose.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s-pose.pt",
+      "bytes": 24151790,
+      "sha256": "a083adb42303728ae14c4bd6bd56d80da46f82fb2564dbd6f31dcc92ea321646",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-pose.pt"
+    },
+    {
+      "model": "yolo26s-seg",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s-seg\\20261208T074743814409Z-34f10e91\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 23433181,
+          "sha256": "d3d81673000a6bf2a6d1b39ad8b92353a83a140fd65b0517b366e5da73f47149",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s-seg\\20261208T074743814409Z-34f10e91\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 23433181,
+          "sha256": "a315e1aa46e0efc6075ba423437562729fe701c32a25ed17c68df0579eabe1db",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074743814409Z-34f10e91",
+      "config_sha256": "b8b4492f7836b6b870d84c936d2d8536232d42396ec6285a2b24eba035c0b8a0",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s-seg\\20261208T074743814409Z-34f10e91",
+      "model_name": "yolo26s-seg.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s-seg.pt",
+      "bytes": 23467933,
+      "sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-seg.pt"
+    },
+    {
+      "model": "yolo26s-sem",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26s-sem\\20261208T075328792101Z-9dc05125\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 13194951,
+          "sha256": "e5d15e6a4f83231c5e7262d652c36b3e2a50dc6e71835639b0c256af19781614",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26s-sem\\20261208T075328792101Z-9dc05125\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 13194951,
+          "sha256": "69f7be49648384241c8be8474157a5f92a1265757694b8e4679fd75884d677ee",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075328792101Z-9dc05125",
+      "config_sha256": "57c5726fe94f543c31972d2e7a1199e25055d12da1afe6caad03565a038261e5",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26s-sem\\20261208T075328792101Z-9dc05125",
+      "model_name": "yolo26s-sem.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26s-sem.pt",
+      "bytes": 13252403,
+      "sha256": "bc3e2152329831303de83e1af91d4b57d547e8794de8bb6edb1f2a622d1d5435",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-sem.pt"
+    },
+    {
+      "model": "yolo26x",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x\\20261208T074625744983Z-0f0fc496\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 118630245,
+          "sha256": "34fec9d1765878e8cfbf2aba1429c31807e4591e12abfa5870e49fd7f75d581a",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x\\20261208T074625744983Z-0f0fc496\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 118630245,
+          "sha256": "4298b352e1dc123bc26085a29e9aea0ccfb011f1d0a2162fc8e5668f91cf898c",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074625744983Z-0f0fc496",
+      "config_sha256": "f286b3aef43a396b7044bc8d23b13f547b092d5b9f55917b000c0a72c57ec9b9",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x\\20261208T074625744983Z-0f0fc496",
+      "model_name": "yolo26x.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x.pt",
+      "bytes": 118667365,
+      "sha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x.pt"
+    },
+    {
+      "model": "yolo26x-cls",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x-cls\\20261208T080027563987Z-9facd616\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 57025208,
+          "sha256": "603603adc853acbd23933fea6faab817288a6d9f26e8d4e86e45952252b30343",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x-cls\\20261208T080027563987Z-9facd616\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 57025208,
+          "sha256": "1a72824f84d3365ac4ef00240856b97f3ca36ceebaebc782474fa8dd7ee73354",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080027563987Z-9facd616",
+      "config_sha256": "0cad64fac3c142a008dba30c065a92efa8b3b1c18029837662c304b0c9a0f7e4",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x-cls\\20261208T080027563987Z-9facd616",
+      "model_name": "yolo26x-cls.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x-cls.pt",
+      "bytes": 59610168,
+      "sha256": "ee88a0c71e9596cdfdbb71892725929cb4489b874d24fb581d20bffe79724386",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-cls.pt"
+    },
+    {
+      "model": "yolo26x-depth",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x-depth\\20261208T075759351823Z-883853c9\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 112205208,
+          "sha256": "0430e1756cc8199d7c437763a1e7601c29fa8472b1a47b66b69f933c65aece02",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x-depth\\20261208T075759351823Z-883853c9\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 112205208,
+          "sha256": "091efd324668b09a0fb448b6c01a9815dca91be1f0ffa7b1682d0d48de8c1736",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075759351823Z-883853c9",
+      "config_sha256": "2d30bbc157112cf03a8e13008a7ac5802461b8f0a8f4dd9f17fc28141a720ee4",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x-depth\\20261208T075759351823Z-883853c9",
+      "model_name": "yolo26x-depth.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x-depth.pt",
+      "bytes": 114629975,
+      "sha256": "a01d5e38f66db8617720d7765ef6228343e75c49b2790fbeb10316c5b8db817c",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-depth.pt"
+    },
+    {
+      "model": "yolo26x-obb",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x-obb\\20261208T080646100181Z-301236b0\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 126004117,
+          "sha256": "832d351986ac0165172601a1046ffddc28319ff5eb563cad225ebfdaf2796955",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x-obb\\20261208T080646100181Z-301236b0\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 126004117,
+          "sha256": "3cd02a9cca8f9efb841ddc9d124313aa6cc3a04eb740861859479c9c3e95eb9d",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080646100181Z-301236b0",
+      "config_sha256": "51e6c16090e7de31c71ac797456b6ca7e670554288b7e4665ba05e9f0d5a04d0",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x-obb\\20261208T080646100181Z-301236b0",
+      "model_name": "yolo26x-obb.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x-obb.pt",
+      "bytes": 126937426,
+      "sha256": "d7b1d805b0ec149890efde89119ef9d60481566ec83166052c04b5d89d9e3cb7",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-obb.pt"
+    },
+    {
+      "model": "yolo26x-pose",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x-pose\\20261208T080331234606Z-dc043f3f\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 126181561,
+          "sha256": "0a2e8f34973e8e39347b129e146b74c0e3c3c7fb72c34ae116704bb4eb1f967a",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x-pose\\20261208T080331234606Z-dc043f3f\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 126181561,
+          "sha256": "66bc795ac463ecc0d765ca712565a5565505ad0282aba595bee44bc38b21d7e5",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T080331234606Z-dc043f3f",
+      "config_sha256": "d51be90fc5ffa4711bd51f6e189399426808ed24d7aa0e60b3434e8dc57748cf",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x-pose\\20261208T080331234606Z-dc043f3f",
+      "model_name": "yolo26x-pose.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x-pose.pt",
+      "bytes": 126242553,
+      "sha256": "08ed9e01d22a6f248b04f2f9992016aca9a32250b9ab57057d886a09d026700d",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-pose.pt"
+    },
+    {
+      "model": "yolo26x-seg",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x-seg\\20261208T074954951050Z-6f02150a\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 142096901,
+          "sha256": "a93fb96b1b040e41a6cd71afbbefdf5801f87f36ec1882c3b806a46a69be6f87",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x-seg\\20261208T074954951050Z-6f02150a\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 142096901,
+          "sha256": "179bd4e6351c303abfc1ba24ee2aecf0aee064c9eeb13045359bd5dd5ac56ad4",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T074954951050Z-6f02150a",
+      "config_sha256": "94cca53b6f78a84fa416c6fd28ed09a71e0ecf6d5d522e13ca109f38ea1c4cb0",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x-seg\\20261208T074954951050Z-6f02150a",
+      "model_name": "yolo26x-seg.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x-seg.pt",
+      "bytes": 142129861,
+      "sha256": "92b3de0065766a17180d6219858717dc9d03cdce8a3ca9576c97fd75aabb64f3",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-seg.pt"
+    },
+    {
+      "model": "yolo26x-sem",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\r24d08\\cases\\yolo26x-sem\\20261208T075509752623Z-1faf6d54\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 80714009,
+          "sha256": "918205a1a31eebe8048a76ce1100fa4241ed529be525aca658841a01dcfdff6f",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\r24d08\\cases\\yolo26x-sem\\20261208T075509752623Z-1faf6d54\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 80714009,
+          "sha256": "943f3f1076480c700cd1aa4a7fa48262dabc0fdbf538404ff1c97cdb471cb147",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261208T075509752623Z-1faf6d54",
+      "config_sha256": "7cfc165ca62738d3062eec3268101efa75712d7d32dc82b28919e98006524ba1",
+      "case_cwd": "C:\\r24d08\\cases\\yolo26x-sem\\20261208T075509752623Z-1faf6d54",
+      "model_name": "yolo26x-sem.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "C:\\r24d08\\inputs\\weights\\yolo26x-sem.pt",
+      "bytes": 80789279,
+      "sha256": "eae8ff0d95bf96863c59c40bade61037870c7a39f2c53a8c49fd1b5022ed331d",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-sem.pt"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+    "observed_utc":  "2026-12-08T08:40:28.4608560Z",
+    "files":  [
+                  {
+                      "path":  "C:\\r22a7\\evidence\\detect-pilot-001\\training\\case\\runs\\train\\weights\\best.pt",
+                      "bytes":  5479109,
+                      "sha256":  "fd45e2f79673f1fe9d9b36de1d7d89e038d17b3c4e53efb081b43b9bc9c06ae3",
+                      "exists":  true
+                  },
+                  {
+                      "path":  "C:\\r22a7\\evidence\\detect-pilot-001\\training\\case\\runs\\train\\weights\\last.pt",
+                      "bytes":  5479109,
+                      "sha256":  "967d2085b26b2c29a853a923b07046eedfa1efeade1521c3a912f57b480cc76b",
+                      "exists":  true
+                  }
+              ]
+}

@@ -1,0 +1,2 @@
+MIOpen: Info [get_device_name] Raw device name: gfx1201
+MIOpen: Info [OpenDynamicLibrary] Loading Composable Kernel dynamic library: C:\r22a7\prefx-stable-102\Lib\site-packages\_rocm_sdk_libraries\bin\MIOpenCKGroupedConv_gfx1201.dll

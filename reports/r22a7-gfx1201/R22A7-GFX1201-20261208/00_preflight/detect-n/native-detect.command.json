@@ -1,0 +1,35 @@
+﻿{
+    "argv":  [
+                 "-B",
+                 "C:\\wr1202\\stage\\mainline-training-native-20261204-004\\source\\scripts\\r22a7_gfx1201\\run_case.py",
+                 "run",
+                 "--model",
+                 "yolo26n",
+                 "--phase",
+                 "train",
+                 "--preflight",
+                 "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\physical-preflight.json",
+                 "--wheel-lock",
+                 "C:\\r22a7\\lock-gfx1201-nightly.json",
+                 "--sample-image",
+                 "C:\\g3q001\\bundle-v4b\\assets\\bus.jpg",
+                 "--out-root",
+                 "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases",
+                 "--device",
+                 "0",
+                 "--batch",
+                 "1",
+                 "--epochs",
+                 "3",
+                 "--workers",
+                 "0",
+                 "--timeout-seconds",
+                 "300"
+             ],
+    "native_env":  {
+                       "PYTORCH_HIP_ALLOC_CONF":  "pinned_use_hip_host_register:True",
+                       "YOLO_CONFIG_DIR":  "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\settings",
+                       "HIP_VISIBLE_DEVICES":  null
+                   },
+    "exe":  "C:\\r22a7\\venv\\Scripts\\python.exe"
+}

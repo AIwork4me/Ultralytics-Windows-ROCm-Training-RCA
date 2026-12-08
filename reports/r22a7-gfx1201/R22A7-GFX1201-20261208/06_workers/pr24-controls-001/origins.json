@@ -1,0 +1,72 @@
+[
+  {
+    "member": "training/case/dataset-files.json",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/case/dataset-files.json",
+    "original_bytes": 128682,
+    "original_sha256": "34c16c86abc23e4f74ca9988c67fa9647a9d6c7a40a8fb119338e36c62a8b6cd",
+    "public": "original/training/case/dataset-files.json",
+    "public_bytes": 128682,
+    "public_sha256": "34c16c86abc23e4f74ca9988c67fa9647a9d6c7a40a8fb119338e36c62a8b6cd",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/case/result.json",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/case/result.json",
+    "original_bytes": 78290,
+    "original_sha256": "8c401bcab4f2c93d4275f06e14a682d2766e1d381e9be5f3d3b230998027f000",
+    "public": "original/training/case/result.json",
+    "public_bytes": 78290,
+    "public_sha256": "8c401bcab4f2c93d4275f06e14a682d2766e1d381e9be5f3d3b230998027f000",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/case/runs/train/args.yaml",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/case/runs/train/args.yaml",
+    "original_bytes": 1885,
+    "original_sha256": "6dea350a3f43a00b2dc0557194656d46c73df3ce65ab3888e903fff689dae9fa",
+    "public": "original/training/case/runs/train/args.yaml",
+    "public_bytes": 1885,
+    "public_sha256": "6dea350a3f43a00b2dc0557194656d46c73df3ce65ab3888e903fff689dae9fa",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/case/runs/train/results.csv",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/case/runs/train/results.csv",
+    "original_bytes": 810,
+    "original_sha256": "cd7eb23faf781c7f1dbeccef644b76a783eb7f60a8f201f3b85a72b820b1539b",
+    "public": "original/training/case/runs/train/results.csv",
+    "public_bytes": 810,
+    "public_sha256": "cd7eb23faf781c7f1dbeccef644b76a783eb7f60a8f201f3b85a72b820b1539b",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/envelope.json",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/envelope.json",
+    "original_bytes": 13171,
+    "original_sha256": "7cf8c6b74d63a983e5d226a2f850070fc84eaa8812805aa77b13924183d207fc",
+    "public": "original/training/envelope.json",
+    "public_bytes": 13171,
+    "public_sha256": "7cf8c6b74d63a983e5d226a2f850070fc84eaa8812805aa77b13924183d207fc",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/stderr.raw",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/stderr.raw",
+    "original_bytes": 0,
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "original/training/stderr.raw",
+    "public_bytes": 0,
+    "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "profile_replacements": 0
+  },
+  {
+    "member": "training/stdout.raw",
+    "source": "pr24-controls-001.zip!workers0/supervised/training/stdout.raw",
+    "original_bytes": 41520,
+    "original_sha256": "b1acf22d977e3e1af75b41cf895cd69ff5e7c5fb2f7de16070e2b4531227cb20",
+    "public": "original/training/stdout.raw",
+    "public_bytes": 41520,
+    "public_sha256": "b1acf22d977e3e1af75b41cf895cd69ff5e7c5fb2f7de16070e2b4531227cb20",
+    "profile_replacements": 0
+  }
+]

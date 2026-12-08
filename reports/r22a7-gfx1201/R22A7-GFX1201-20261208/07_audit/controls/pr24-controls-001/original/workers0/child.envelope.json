@@ -1,0 +1,34 @@
+{
+  "command": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\r24d08\\stage\\run_controls.py",
+    "--child",
+    "C:\\r24d08\\controls-001\\config.json",
+    "workers0"
+  ],
+  "start_utc": "2026-12-08T08:11:34.461272+00:00",
+  "timeout_seconds": 480,
+  "launcher_pid": 18216,
+  "known_owned_processes": [
+    {
+      "ppid": 15812,
+      "create_time": 1796717494.46273,
+      "pid": 18216,
+      "name": "python.exe"
+    },
+    {
+      "ppid": 18216,
+      "create_time": 1796717494.4703884,
+      "pid": 5340,
+      "name": "python.exe"
+    }
+  ],
+  "survivors_before_cleanup": [],
+  "post_exit_survivors": [],
+  "exit_code": 0,
+  "seconds": 2.562,
+  "finish_utc": "2026-12-08T08:11:37.027723+00:00",
+  "stdout_sha256": "9969c98c67bc7445b90b6d6acb45ea5385d4e2c8425dbd0d78f4e6435f1f30c4",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

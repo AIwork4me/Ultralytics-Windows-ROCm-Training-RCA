@@ -1,0 +1,148 @@
+{
+  "status": "SOURCE_OBSERVATIONS_REQUIRE_REVIEW",
+  "utc": "2026-11-27T11:32:12.793086+00:00",
+  "actual_llvm_pin": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/ROCm/llvm-project/bdc35841c97ff51400273b91d7bc05c96e19c2d9/amd/comgr/src/comgr-env.cpp",
+      "actual_llvm_pin": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "path": "C:\\r22a7\\evidence\\prefx-exact-source-001\\amd__comgr__src__comgr-env.cpp",
+      "bytes": 8248,
+      "sha256": "1efa21553d92f58dd150de9e61ed02737059b6717f6cd6b06ec26b95491b58d8",
+      "marker_lines": [
+        {
+          "line": 206,
+          "text": "  StringRef EnvCacheDirectory = COMGR_GETENV(\"AMD_COMGR_CACHE_DIR\");"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ROCm/llvm-project/bdc35841c97ff51400273b91d7bc05c96e19c2d9/clang/lib/Driver/ToolChains/MSVC.cpp",
+      "actual_llvm_pin": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "path": "C:\\r22a7\\evidence\\prefx-exact-source-001\\clang__lib__Driver__ToolChains__MSVC.cpp",
+      "bytes": 48998,
+      "sha256": "1e24c162dc3bc57eace12dcb69dc81f105e4b3d4c5de663db8609105f91afaf1",
+      "marker_lines": [
+        {
+          "line": 561,
+          "text": "      llvm::findVCToolChainViaRegistry(VCToolChainPath, VSLayout);"
+        },
+        {
+          "line": 680,
+          "text": "// vcvarsqueryregistry.bat from Visual Studio 2015 sorts entries in the include"
+        },
+        {
+          "line": 825,
+          "text": "  // Add %INCLUDE%-like directories from the -imsvc flag."
+        },
+        {
+          "line": 841,
+          "text": "  // Add %INCLUDE%-like dirs via /external:env: flags."
+        },
+        {
+          "line": 866,
+          "text": "  // Honor %INCLUDE% and %EXTERNAL_INCLUDE%. It should have essential search"
+        },
+        {
+          "line": 873,
+          "text": "    bool Found = AddSystemIncludesFromEnv(\"INCLUDE\");"
+        },
+        {
+          "line": 874,
+          "text": "    Found |= AddSystemIncludesFromEnv(\"EXTERNAL_INCLUDE\");"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ROCm/llvm-project/bdc35841c97ff51400273b91d7bc05c96e19c2d9/llvm/lib/WindowsDriver/MSVCPaths.cpp",
+      "actual_llvm_pin": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "path": "C:\\r22a7\\evidence\\prefx-exact-source-001\\llvm__lib__WindowsDriver__MSVCPaths.cpp",
+      "bytes": 26148,
+      "sha256": "13f1b0c200374af905b5ed58ef1557a0e0005a930e2c7c62b4a74642211dbc34",
+      "marker_lines": [
+        {
+          "line": 106,
+          "text": "    // The motivation is to prevent unnecessary file and registry access."
+        },
+        {
+          "line": 169,
+          "text": "/// Read registry string."
+        },
+        {
+          "line": 177,
+          "text": "static bool getSystemRegistryString(const char *keyPath, const char *valueName,"
+        },
+        {
+          "line": 419,
+          "text": "  // registry."
+        },
+        {
+          "line": 421,
+          "text": "  // Try the Windows registry."
+        },
+        {
+          "line": 422,
+          "text": "  std::string RegistrySDKVersion;"
+        },
+        {
+          "line": 423,
+          "text": "  if (!getSystemRegistryString("
+        },
+        {
+          "line": 425,
+          "text": "          \"InstallationFolder\", Path, &RegistrySDKVersion))"
+        },
+        {
+          "line": 427,
+          "text": "  if (Path.empty() || RegistrySDKVersion.empty())"
+        },
+        {
+          "line": 433,
+          "text": "  std::sscanf(RegistrySDKVersion.c_str(), \"v%d.\", &Major);"
+        },
+        {
+          "line": 481,
+          "text": "  // registry."
+        },
+        {
+          "line": 483,
+          "text": "  // vcvarsqueryregistry.bat for Visual Studio 2015 queries the registry"
+        },
+        {
+          "line": 485,
+          "text": "  if (!getSystemRegistryString("
+        },
+        {
+          "line": 505,
+          "text": "  // The primary motivation is to prevent unnecessary file and registry access."
+        },
+        {
+          "line": 531,
+          "text": "  if (std::optional<std::string> VCToolsInstallDir ="
+        },
+        {
+          "line": 532,
+          "text": "          sys::Process::GetEnv(\"VCToolsInstallDir\")) {"
+        },
+        {
+          "line": 535,
+          "text": "    Path = std::move(*VCToolsInstallDir);"
+        },
+        {
+          "line": 733,
+          "text": "bool llvm::findVCToolChainViaRegistry(std::string &Path,"
+        },
+        {
+          "line": 736,
+          "text": "  if (getSystemRegistryString(R\"(SOFTWARE\\Microsoft\\VisualStudio\\$VERSION)\","
+        },
+        {
+          "line": 738,
+          "text": "      getSystemRegistryString(R\"(SOFTWARE\\Microsoft\\VCExpress\\$VERSION)\","
+        }
+      ]
+    }
+  ],
+  "manifest_listed_llvm_patches": [],
+  "limitation": "Markers are observations, not proof of branch execution/header exclusion."
+}

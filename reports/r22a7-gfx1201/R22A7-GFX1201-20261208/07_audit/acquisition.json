@@ -1,0 +1,264 @@
+{
+  "shared_lease": "One local advisory file lock per group, held through confirmed Windows process exit",
+  "groups": [
+    {
+      "group": "setup",
+      "admission_utc": "2026-12-08T07:37:11.9647410Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 11552,
+      "worker_pid": 17428,
+      "group_exit": 0,
+      "training_runner_exits": []
+    },
+    {
+      "group": "nano",
+      "admission_utc": "2026-12-08T07:37:59.2649603Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 15712,
+      "worker_pid": 13328,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26n-seg",
+          "exit": 0
+        },
+        {
+          "model": "yolo26n-sem",
+          "exit": 0
+        },
+        {
+          "model": "yolo26n-depth",
+          "exit": 0
+        },
+        {
+          "model": "yolo26n-cls",
+          "exit": 0
+        },
+        {
+          "model": "yolo26n-pose",
+          "exit": 0
+        },
+        {
+          "model": "yolo26n-obb",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s",
+      "admission_utc": "2026-12-08T07:44:27.8421133Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 26436,
+      "worker_pid": 19356,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s-seg",
+      "admission_utc": "2026-12-08T07:47:40.5844768Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 12232,
+      "worker_pid": 28324,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s-seg",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m-seg",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l-seg",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x-seg",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s-sem",
+      "admission_utc": "2026-12-08T07:53:24.6927239Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 28748,
+      "worker_pid": 9576,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s-sem",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m-sem",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l-sem",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x-sem",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s-depth",
+      "admission_utc": "2026-12-08T07:56:13.6460792Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 12768,
+      "worker_pid": 9236,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s-depth",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m-depth",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l-depth",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x-depth",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s-cls",
+      "admission_utc": "2026-12-08T07:58:59.7773865Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 11952,
+      "worker_pid": 7380,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s-cls",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m-cls",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l-cls",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x-cls",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s-pose",
+      "admission_utc": "2026-12-08T08:01:26.7621217Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 29064,
+      "worker_pid": 9784,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s-pose",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m-pose",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l-pose",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x-pose",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "yolo26s-obb",
+      "admission_utc": "2026-12-08T08:04:46.6051389Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 6748,
+      "worker_pid": 9636,
+      "group_exit": 0,
+      "training_runner_exits": [
+        {
+          "model": "yolo26s-obb",
+          "exit": 0
+        },
+        {
+          "model": "yolo26m-obb",
+          "exit": 0
+        },
+        {
+          "model": "yolo26l-obb",
+          "exit": 0
+        },
+        {
+          "model": "yolo26x-obb",
+          "exit": 0
+        }
+      ]
+    },
+    {
+      "group": "depth-pixels",
+      "admission_utc": "2026-12-08T08:07:55.5003787Z",
+      "active_python_yolo_cdb": 0,
+      "windows_controller_pid": 6684,
+      "worker_pid": 15172,
+      "group_exit": 0,
+      "training_runner_exits": []
+    }
+  ],
+  "verified_transport_archives": 45,
+  "transport_checks": {
+    "poll_or_copy_errors_in_scheduler_log": 1,
+    "resolution": "Read the original detached process and SHA sidecar again. Artifacts were copied with their captured hashes.",
+    "affected_model_archive_examples": [
+      "yolo26n-obb-01.zip"
+    ]
+  },
+  "retained_pilot_checkpoints": {
+    "wslexact": {
+      "best.pt": {
+        "bytes": 5479173,
+        "sha256": "d38cedc14a130698d1658002c8c529bc7c6a86d439977817fd58d9afbdce0323",
+        "local_path": "checkpoints/yolo26n/20261204T090740022005Z-483bae5d/best.pt"
+      },
+      "last.pt": {
+        "bytes": 5479173,
+        "sha256": "aad0ad3c3d501ca1f0d503c0abaf5c9c80718c5fc0ef4a114048081dce9fc2fc",
+        "local_path": "checkpoints/yolo26n/20261204T090740022005Z-483bae5d/last.pt"
+      }
+    },
+    "first_copy": "100 s timeout, partial retained",
+    "resume": "SFTP initial path rejected; absolute Windows drive path succeeded for both SHA-bound checkpoints"
+  },
+  "notes": "The separate supervised controls have their own per-process evidence. Matrix time ordering is checked from the original envelopes by model_tables.py."
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "Input identity replay from each captured case cwd using its settings; constructor only",
+  "profile_path_format": "%USERPROFILE% is substituted at collection",
+  "python": "C:\\r22a7\\venv\\Scripts\\python.exe",
+  "ultralytics": "8.4.214",
+  "rows": [
+    {
+      "model": "yolo26n",
+      "retained_training_weights": {
+        "best": {
+          "path": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases\\yolo26n\\20261204T090740022005Z-483bae5d\\ultralytics\\train\\weights\\best.pt",
+          "exists": true,
+          "bytes": 5479173,
+          "sha256": "d38cedc14a130698d1658002c8c529bc7c6a86d439977817fd58d9afbdce0323",
+          "matches_receipt": true
+        },
+        "last": {
+          "path": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases\\yolo26n\\20261204T090740022005Z-483bae5d\\ultralytics\\train\\weights\\last.pt",
+          "exists": true,
+          "bytes": 5479173,
+          "sha256": "aad0ad3c3d501ca1f0d503c0abaf5c9c80718c5fc0ef4a114048081dce9fc2fc",
+          "matches_receipt": true
+        }
+      },
+      "attempt": "20261204T090740022005Z-483bae5d",
+      "config_sha256": "a00741aa553e00166388577ce059e5f8ce10d34b5f2f93294b5905da60b2dba7",
+      "case_cwd": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases\\yolo26n\\20261204T090740022005Z-483bae5d",
+      "model_name": "yolo26n.pt",
+      "case_local_name_exists": false,
+      "loaded_ckpt_path": "%USERPROFILE%\\models\\ultralytics\\v8.4.0\\yolo26n.pt",
+      "bytes": 5544453,
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "release_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt"
+    }
+  ]
+}

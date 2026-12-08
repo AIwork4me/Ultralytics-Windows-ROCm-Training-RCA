@@ -1,0 +1,86 @@
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=1, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=coco8-seg.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=3, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=320, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolo26s-seg.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=train, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=C:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=C:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=segment, tile=False, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  3                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  4                  -1  1    103360  ultralytics.nn.modules.block.C3k2            [128, 256, 1, False, 0.25]    
+  5                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  6                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    477184  ultralytics.nn.modules.block.C3k2            [768, 256, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    136192  ultralytics.nn.modules.block.C3k2            [512, 128, 1, True]           
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 20                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1843712  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1   2489800  ultralytics.nn.modules.head.Segment26        [80, 32, 128, 1, True, [128, 256, 512]]
+YOLO26s-seg summary: 309 layers, 11,505,800 parameters, 11,505,800 gradients, 37.7 GFLOPs
+
+Transferred 844/844 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed 
+[34m[1mtrain: [0mFast image access  (ping: 0.0±0.0 ms, read: 383.6±145.2 MB/s, size: 50.0 KB)
+[K[34m[1mtrain: [0mScanning C:\r22a7\datasets\coco8-seg\labels\train.cache... 4 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 475.1±129.6 MB/s, size: 54.0 KB)
+[K[34m[1mval: [0mScanning C:\r22a7\datasets\coco8-seg\labels\val.cache... 4 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.000119, momentum=0.9) with parameter groups 134 weight(decay=0.0), 154 weight(decay=0.0005), 154 bias(decay=0.0)
+Plotting labels to C:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train\labels.jpg... 
+Using 4 train, 4 val images for fraction=1.0 at imgsz=320
+Using 0 dataloader workers
+Logging results to [1mC:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train[0m
+Starting training for 3 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+[K        1/3     0.227G     0.6954      1.348      1.261    0.01548     0.3904          1        320: 0% ──────────── 0/4  1.8s[K        1/3     0.439G      1.108      2.849      2.654    0.01771     0.5332          8        320: 25% ━━━───────── 1/4 2.2it/s 2.0s<1.4s[K        1/3     0.465G     0.9812       3.29      2.555    0.01676     0.5195          2        320: 50% ━━━━━━────── 2/4 3.6it/s 2.1s<0.5s[K        1/3     0.465G      1.147       3.11      2.829    0.01801     0.4717          2        320: 75% ━━━━━━━━━─── 3/4 4.9it/s 2.2s<0.2s[K        1/3     0.465G      1.147       3.11      2.829    0.01801     0.4717          2        320: 100% ━━━━━━━━━━━━ 4/4 1.8it/s 2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 1/2 1.9it/s 0.2s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 6.7it/s 0.3s
+                   all          4         17      0.546       0.85       0.83      0.661      0.546       0.85      0.832      0.554
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+[K        2/3     0.465G      2.485      5.668      5.863    0.04874     0.9105          8        320: 0% ──────────── 0/4  0.1s[K        2/3     0.465G      1.661      4.803      3.574    0.03025     0.6397          2        320: 25% ━━━───────── 1/4 2.4it/s 0.3s<1.3s[K        2/3     0.465G      1.226      3.509      2.861    0.02342     0.5816          1        320: 50% ━━━━━━────── 2/4 4.0it/s 0.4s<0.5s[K        2/3     0.465G      1.611      3.296      2.987    0.03006     0.5368          2        320: 75% ━━━━━━━━━─── 3/4 5.5it/s 0.5s<0.2s[K        2/3     0.465G      1.611      3.296      2.987    0.03006     0.5368          2        320: 100% ━━━━━━━━━━━━ 4/4 8.1it/s 0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 12.7it/s 0.2s
+                   all          4         17      0.546       0.85       0.83      0.661      0.546       0.85      0.832      0.554
+
+      Epoch    GPU_mem   box_loss   seg_loss   cls_loss    l1_loss   sem_loss  Instances       Size
+[K        3/3     0.465G     0.4354      1.076      3.429    0.01399     0.5204          1        320: 0% ──────────── 0/4  0.1s[K        3/3     0.465G     0.9633      1.301       2.54    0.02036     0.4134          2        320: 25% ━━━───────── 1/4 2.4it/s 0.2s<1.3s[K        3/3     0.465G      0.827      2.039      2.301     0.0173     0.4471          2        320: 50% ━━━━━━────── 2/4 4.0it/s 0.4s<0.5s[K        3/3     0.465G      1.323      2.697      3.323    0.02881     0.5464          8        320: 75% ━━━━━━━━━─── 3/4 5.2it/s 0.5s<0.2s[K        3/3     0.465G      1.323      2.697      3.323    0.02881     0.5464          8        320: 100% ━━━━━━━━━━━━ 4/4 8.0it/s 0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 13.2it/s 0.2s
+                   all          4         17      0.546       0.85       0.83      0.661      0.546       0.85      0.832      0.554
+
+3 epochs completed in 0.002 hours.
+Optimizer stripped from C:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train\weights\last.pt, 23.4MB
+Optimizer stripped from C:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train\weights\best.pt, 23.4MB
+
+Validating C:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train\weights\best.pt...
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+YOLO26s-seg summary (fused): 136 layers, 10,396,300 parameters, 0 gradients, 34.5 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 18.0it/s 0.1s
+                   all          4         17      0.546       0.85       0.83       0.66      0.546       0.85      0.832      0.555
+                person          3         10      0.499        0.6       0.44      0.225      0.499        0.6      0.514      0.146
+                   dog          1          1      0.821          1      0.995      0.796      0.821          1      0.995      0.895
+                 horse          1          2      0.521          1      0.995      0.795      0.521          1      0.995      0.347
+              elephant          1          2      0.307        0.5      0.557      0.254      0.307        0.5      0.495      0.247
+              umbrella          1          1      0.554          1      0.995      0.995      0.554          1      0.995      0.895
+          potted plant          1          1      0.575          1      0.995      0.895      0.575          1      0.995      0.796
+Speed: 1.1ms preprocess, 9.5ms inference, 0.0ms loss, 2.6ms postprocess per image
+Results saved to [1mC:\r24d08\cases\yolo26s-seg\20261208T074743814409Z-34f10e91\ultralytics\train[0m
+Ultralytics 8.4.214  Python-3.12.10 torch-2.16.0a0+rocm10.3.0a20261116 CUDA:0 (AMD Radeon RX 9070 XT, 16304MiB)
+YOLO26s-seg summary (fused): 136 layers, 10,396,300 parameters, 0 gradients, 34.5 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 442.6±93.0 MB/s, size: 54.0 KB)
+[K[34m[1mval: [0mScanning C:\r22a7\datasets\coco8-seg\labels\val.cache... 4 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 4/4  0.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 2/4 3.4it/s 0.2s<0.6s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 4/4 14.0it/s 0.3s
+                   all          4         17       0.88      0.617       0.83      0.661      0.915      0.627      0.834      0.555
+Speed: 2.3ms preprocess, 49.0ms inference, 0.0ms loss, 2.9ms postprocess per image
+Results saved to [1mC:\r24d08\yolo-runs\segment\val-2[0m

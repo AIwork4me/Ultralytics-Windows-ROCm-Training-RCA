@@ -1,0 +1,18 @@
+[
+  {
+    "package": "rocm-sdk-libraries",
+    "relative_file": "_rocm_sdk_libraries/bin/MIOpen.dll",
+    "record_size": 519806464,
+    "record_hash": "<FileHash mode: sha256 value: -TEsPmRvX4cdMKv8sxDMX3E3SZUR4g5eS2jYLUmkDLY>",
+    "sha256": "f9312c3e646f5f871d30abfcb310cc5f7137499511e20e5e4b68d82d49a40cb6",
+    "bytes": 519806464
+  },
+  {
+    "package": "rocm-sdk-core",
+    "relative_file": "_rocm_sdk_core/share/therock/therock_manifest.json",
+    "record_size": 3751,
+    "record_hash": "<FileHash mode: sha256 value: RzyhfuXuXcsOIS9dQMgUkZnICQab51pTkUyvm4IjXNo>",
+    "sha256": "473ca17ee5ee5dcb0e212f5d40c8149199c809069be75a53914caf9b82235cda",
+    "bytes": 3751
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "model_id": "yolo26n-pose",
+  "amp": {
+    "amp_evidence_status": "PASS",
+    "harness_status_actual": "PASS",
+    "training_detail_status_actual": "PASS",
+    "evaluation_status_actual": "PASS",
+    "evaluation_recovery_declared": false,
+    "reload_evaluation_audit_status": "PASS",
+    "fp16_gpu_activation_calls": 96,
+    "optimizer_step_attempts": 12,
+    "effective_sampled_parameter_updates": 7,
+    "natural_overflow_attempts": 5,
+    "verified_overflow_skips": 5,
+    "overflow_path_coverage": "EXERCISED_VERIFIED",
+    "completed_epochs": 3,
+    "actual_batch": 1,
+    "actual_nbs": 1,
+    "finite_loss_batches": 12,
+    "step_events_match_jsonl": true,
+    "best_checkpoint_sha256": "3d3a9096b1c25a74c3fea172afdf85447a95c23c1425c5530127689f557c1bc3",
+    "evaluation_sha_matches_best": true,
+    "cleanup_evidence_status": "NO_KNOWN_SURVIVORS",
+    "complete_case_evidence_status": "PASS",
+    "attempt": "nano-amp-matrix-001/yolo26n-pose",
+    "status": "PASS",
+    "optimizer_requested": "auto",
+    "optimizer_resolved": "AdamW",
+    "optimizer_class": "torch.optim.adamw.AdamW",
+    "seed": 7731,
+    "nbs": 1,
+    "imgsz": 320,
+    "input_checkpoint": {
+      "requested": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n-pose.pt",
+      "resolved_path": "C:\\Users\\REDACTED\\models\\ultralytics\\v8.4.0\\yolo26n-pose.pt",
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "bytes": 7878574,
+      "status": "HASHED_LOCAL_BYTES"
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\nano-amp-matrix-001\\yolo26n-pose\\training\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "3d3a9096b1c25a74c3fea172afdf85447a95c23c1425c5530127689f557c1bc3",
+      "bytes": 7765230
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\nano-amp-matrix-001\\yolo26n-pose\\training\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "200c84069f276e15b4c9f6368158f2a6e85f6759c7090a2359b43a106e0cfa83",
+      "bytes": 7765230
+    },
+    "reload_error": null,
+    "sample_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "evidence": {
+      "detail": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/case/train-detail.json",
+        "original_sha256": "93b9010fbc0699c4fcef1324d504227b388d6780715be7d94a1bda865980afea"
+      },
+      "case_receipt": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/case/result.json",
+        "original_sha256": "6729c607aef41e2dc5185d6d547d05321bfa60c121b09c491da35b0ee775da81"
+      },
+      "supervisor": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/supervisor-result.json",
+        "original_sha256": "ce86946aeb498d512e66b26559d1ad56b8bb4aa3a3796d272710de3682f8acd2"
+      },
+      "evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/case/independent-eval/result.json",
+        "original_sha256": "739b7bde1d7814e8e79ec3f031f3bb5fad98b74ced9ce09cbb5bc3e5bf7f95dd"
+      },
+      "original_evaluation": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/case/independent-eval/result.json",
+        "original_sha256": "739b7bde1d7814e8e79ec3f031f3bb5fad98b74ced9ce09cbb5bc3e5bf7f95dd"
+      },
+      "events": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/case/training-events.jsonl",
+        "original_sha256": "2a465e10cbe725b64e743d42828306024181ffdc7a06b0cb8ab5d0de9c962faa"
+      },
+      "envelope": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/envelope.json",
+        "original_sha256": "86d0045c04a932eec7d08d649a5fa55d0852b738c698351192cd7dadecf47963"
+      },
+      "args_yaml": {
+        "archive": "05_amp/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/snapshot-009-compact/evidence/nano-amp-matrix-001/yolo26n-pose/training/case/runs/train/args.yaml",
+        "original_sha256": "ea85bb5e466383fb065597c29666a3bb384eaa474a3d430b35d290af382a4f8f"
+      }
+    }
+  },
+  "resume": {
+    "status": "PASS_RESUME_CORE_AND_RECONSTRUCTED_LR",
+    "attempt": "remaining-resume-matrix-001/yolo26n-pose",
+    "interrupted_checkpoint": {
+      "path": "C:\\r22a7\\evidence\\remaining-resume-matrix-001\\yolo26n-pose\\interrupted-source.pt",
+      "sha256": "5378bd894909e8fff2bf534a43b69db901b637bd023d6a2d321d35024b63573a",
+      "bytes": 37681166
+    },
+    "best": {
+      "path": "C:\\r22a7\\evidence\\remaining-resume-matrix-001\\yolo26n-pose\\interrupted\\case\\runs\\train\\weights\\best.pt",
+      "sha256": "382135b5ae7d45376d66bc3506dc66414c5852f354add2e8a1cd0083d26ba720",
+      "bytes": 7765678
+    },
+    "last": {
+      "path": "C:\\r22a7\\evidence\\remaining-resume-matrix-001\\yolo26n-pose\\interrupted\\case\\runs\\train\\weights\\last.pt",
+      "sha256": "318ee6c5798a19157fb394e9c8350e26f102c483be7c85bc665e12b6cdffbb60",
+      "bytes": 7765742
+    },
+    "interrupted_trainer_pid": 18976,
+    "resumed_trainer_pid": 16416,
+    "interrupted_exit": 1,
+    "resumed_exit": 0,
+    "saved_epoch_zero_based": 2,
+    "resumed_epoch_zero_based": 3,
+    "effective_updates_before": 6,
+    "effective_updates_after": 8,
+    "optimizer_slots_verified": 498,
+    "scaler_state_restored_equal": true,
+    "ema_tensors_verified": 879,
+    "ema_updates_restored_equal": true,
+    "best_fitness_restored_equal": true,
+    "scheduler": "NOT_SERIALIZED_BY_CHECKPOINT",
+    "evidence": {
+      "interrupt_ready": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/interrupt-ready.json",
+        "original_sha256": "4b9fa23f29727cf9a44cba4dfe6b3599e1b095e2d1b5a15b9dbad200bd54d413"
+      },
+      "interrupted_envelope": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/envelope.json",
+        "original_sha256": "89ae54579af4af33fbb78063a7c07cd894465e4e0e5322ae85ce5da18afeffae"
+      },
+      "interrupted_events": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/interrupted/case/training-events.jsonl",
+        "original_sha256": "81292860e8cb04b752551dec42fe15d4c4ab76942702b35c0b9f135c1d1c8496"
+      },
+      "resumed_envelope": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/envelope.json",
+        "original_sha256": "4dc96acffc4ddd319b601e046a590fe4fa6b7e6632b1d7dacad2a34f6ea7db5e"
+      },
+      "resumed_events": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/training-events.jsonl",
+        "original_sha256": "79122d1ed63ee4b1338a901d84ca630c65dc48fd9437c24122b592d05a94b5b9"
+      },
+      "detail": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/train-detail.json",
+        "original_sha256": "7ca30c6c5ca032cd9ba717324653e7531d58aa9b70cf01cded6c9a0eb698f65d"
+      },
+      "reloaded_best": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose/resumed/case/independent-eval/result.json",
+        "original_sha256": "b4be1f9921e211c34c520311700267f21ca1e8dd2b30d2f94327291f0cb65069"
+      },
+      "audit": {
+        "archive": "04_resume/receipts.zip",
+        "member": "outputs/rdna4-execution-20261127/latest-training-specials-complete-001/evidence/remaining-resume-matrix-001/yolo26n-pose.audit.json",
+        "original_sha256": "7a795621c1bc70b94466a433f5a59550c47efd2d9e4e74a99016a24acbcb4146"
+      }
+    }
+  },
+  "official_depth": null
+}

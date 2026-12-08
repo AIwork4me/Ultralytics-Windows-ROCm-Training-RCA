@@ -1,0 +1,101 @@
+{
+  "schema": "official-pretrained-depth-finetune-v1",
+  "status": "NOT_RUN",
+  "recipe_id": "official-pretrained-depth-finetune-adamw-1e-4",
+  "official_docs": {
+    "official_git_commit": "20da7d2f5d9de4184ba317fc63aaee21161975a0",
+    "official_git_origin": "https://github.com/ultralytics/ultralytics.git",
+    "official_docs_file": "docs/en/tasks/depth.md",
+    "official_docs_sha256": "d8abd60e83050a9748c886cb70fd92931e94d6bbae388cb08665b8f39ad68658",
+    "official_docs_worktree_equals_pinned_git_blob": true,
+    "excerpt_lines": [
+      162,
+      198
+    ],
+    "excerpt_sha256": "c968122a336ce52afc10dc46820f4911782623e460a17537c67ad2c996e8a281",
+    "official_doc_url": "https://github.com/ultralytics/ultralytics/blob/20da7d2f5d9de4184ba317fc63aaee21161975a0/docs/en/tasks/depth.md#L162",
+    "repo_trainer_sha256": "c4048300368c1da355444bb42119ada68b59d547b117b049903aaf060c1f30a8",
+    "stock_ultralytics_version": "8.4.214",
+    "stock_wheel_path": "<WSL_PROJECT>/outputs/rdna4-execution-20261127/inference-research/release-8.4.214/ultralytics-8.4.214-py3-none-any.whl",
+    "stock_wheel_sha256": "d3288d08f903a3ad848f5a66142210b27bbfbfd1ab35eab45bebed0503815037",
+    "stock_trainer_sha256": "00ce7e5538900e70048e966fbaf8c28777e7edf588d07e0089302153a7174a4e",
+    "scope": "Docs guidance and runtime source identities are separately recorded; no framework source is modified."
+  },
+  "source_matrix_path": "<WSL_PROJECT>/repos/training-rca/validation/gfx1201-rx9070xt/yolo26_model_matrix.json",
+  "source_matrix_sha256": "b4cd4bcec0d9c8fb9e34abb0d462132fd0c909a3db9474a61e838bed23804e2e",
+  "recipe": {
+    "optimizer": "AdamW",
+    "lr0": 0.0001,
+    "warmup_bias_lr": 0.0001,
+    "precision": "amp",
+    "batch": 1,
+    "nbs": 1,
+    "workers": 0,
+    "seed": 7731,
+    "epochs": 3
+  },
+  "cases": [
+    {
+      "id": "yolo26n-depth-official-finetune",
+      "source_case_id": "yolo26n-depth",
+      "task": "depth",
+      "size": "n",
+      "model": "yolo26n-depth.pt",
+      "dataset": "depth8.yaml",
+      "smoke_imgsz": 384,
+      "training_epochs": 3,
+      "default_batch": 1,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "yolo26s-depth-official-finetune",
+      "source_case_id": "yolo26s-depth",
+      "task": "depth",
+      "size": "s",
+      "model": "yolo26s-depth.pt",
+      "dataset": "depth8.yaml",
+      "smoke_imgsz": 384,
+      "training_epochs": 3,
+      "default_batch": 1,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "yolo26m-depth-official-finetune",
+      "source_case_id": "yolo26m-depth",
+      "task": "depth",
+      "size": "m",
+      "model": "yolo26m-depth.pt",
+      "dataset": "depth8.yaml",
+      "smoke_imgsz": 384,
+      "training_epochs": 3,
+      "default_batch": 1,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "yolo26l-depth-official-finetune",
+      "source_case_id": "yolo26l-depth",
+      "task": "depth",
+      "size": "l",
+      "model": "yolo26l-depth.pt",
+      "dataset": "depth8.yaml",
+      "smoke_imgsz": 384,
+      "training_epochs": 3,
+      "default_batch": 1,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "yolo26x-depth-official-finetune",
+      "source_case_id": "yolo26x-depth",
+      "task": "depth",
+      "size": "x",
+      "model": "yolo26x-depth.pt",
+      "dataset": "depth8.yaml",
+      "smoke_imgsz": 384,
+      "training_epochs": 3,
+      "default_batch": 1,
+      "status": "NOT_RUN"
+    }
+  ],
+  "scope": "Separate documented pretrained fine-tuning smoke matrix. Original generic auto case PASS/FAIL receipts are never rewritten.",
+  "condition_identity_policy": "New recipe-specific case IDs; source_case_id references the untouched generic auto inventory/result identity."
+}

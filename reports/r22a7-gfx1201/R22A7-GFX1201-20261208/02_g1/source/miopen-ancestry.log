@@ -1,0 +1,5 @@
+f0a5d2664cf3334161f7b82c02dfcd2213988a8a 2026-10-19T17:27:09+08:00 MIOpen: make hipRTC kernel headers self-contained without host STL (#13437)
+8faffed0f978198ccf6fcfbd57e8db6afc83f35f 2026-10-29T17:31:39+01:00 perf(hipblaslt): retune DGEMM TN 8K square grid-point on MI300x. (#14… (#14662)
+25f289067ec511edef52696ed9dc02bb75d77cb2 2026-11-13T15:16:09-07:00 fix(miopen): store multi-block reduce partials in the compute type (#14920)
+8faffed0f978198ccf6fcfbd57e8db6afc83f35f merge-base --is-ancestor returned 1
+25f289067ec511edef52696ed9dc02bb75d77cb2 merge-base --is-ancestor returned 0

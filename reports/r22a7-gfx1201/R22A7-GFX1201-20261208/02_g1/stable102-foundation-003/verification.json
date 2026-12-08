@@ -1,0 +1,573 @@
+{
+  "archive": {
+    "sha256": "f621deb5041b8e74dc8de86b3f982586253e77223481740040f2cdbd9e200566",
+    "verified_members": 35
+  },
+  "pinned": {
+    "default-pinned": {
+      "status": "PASS",
+      "allocator": null,
+      "batches": [
+        {
+          "index": 0,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 1,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 2,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 3,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 4,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 5,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 6,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 7,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        }
+      ],
+      "environment": {
+        "utc": "2026-12-03T12:59:46.383756+00:00",
+        "pid": 28564,
+        "ppid": 8784,
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.12.10",
+        "executable": "C:\\r22a7\\prefx-stable-102\\Scripts\\python.exe",
+        "prefix": "C:\\r22a7\\prefx-stable-102",
+        "base_prefix": "C:\\r22a7\\python312",
+        "torch": "2.15.0+rocm10.2.0",
+        "torch_file": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\torch\\__init__.py",
+        "hip_build": "7.17.26434",
+        "distributions": {
+          "torch": "2.15.0+rocm10.2.0",
+          "torchvision": "0.29.2+rocm10.2.0",
+          "ultralytics": "8.4.214",
+          "rocm": "10.2.0",
+          "rocm-sdk-core": "10.2.0",
+          "rocm-sdk-libraries": "10.2.0",
+          "rocm-sdk-device-gfx1201": "10.2.0",
+          "amd-torch-device-gfx1201": "2.15.0+rocm10.2.0",
+          "amd-torchvision-device-gfx1201": "0.29.2+rocm10.2.0",
+          "psutil": "7.2.2"
+        },
+        "relevant_environment": {
+          "CUDA_VISIBLE_DEVICES": null,
+          "GPU_DEVICE_ORDINAL": null,
+          "HIPRTC_COMPILE_OPTIONS_APPEND": null,
+          "HIP_PATH": null,
+          "HIP_VISIBLE_DEVICES": null,
+          "PYTHONNOUSERSITE": "1",
+          "PYTHONPATH": null,
+          "PYTORCH_ALLOC_CONF": null,
+          "PYTORCH_CUDA_ALLOC_CONF": null,
+          "PYTORCH_HIP_ALLOC_CONF": null,
+          "ROCM_PATH": null,
+          "ROCR_VISIBLE_DEVICES": null
+        }
+      },
+      "devices": [
+        {
+          "ordinal": 0,
+          "name": "AMD Radeon RX 9070 XT",
+          "gcn_arch_name": "gfx1201",
+          "total_memory": 17095983104,
+          "properties": "_CudaDeviceProperties(name='AMD Radeon RX 9070 XT', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, uuid=30303030-3030-3035-3030-303030303030, pci_bus_id=5, pci_device_id=0, pci_domain_id=0, L2_cache_size=8MB)"
+        },
+        {
+          "ordinal": 1,
+          "name": "AMD Radeon(TM) 8060S Graphics",
+          "gcn_arch_name": "gfx1151",
+          "total_memory": 105570893824,
+          "properties": "_CudaDeviceProperties(name='AMD Radeon(TM) 8060S Graphics', major=11, minor=5, gcnArchName='gfx1151', total_memory=100680MB, multi_processor_count=20, uuid=30303030-3031-3935-3030-303030303030, pci_bus_id=195, pci_device_id=0, pci_domain_id=0, L2_cache_size=2MB)"
+        }
+      ],
+      "loaded_rocm_dlls": {
+        "status": "OBSERVED_IN_PROCESS",
+        "modules": [
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\amdhip64_7.dll",
+            "bytes": 17352192,
+            "sha256": "1742ada70fb013062b062f03d7720e7bddcf42c548388d1bb07c32f9ad5f7b16"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm_kpack.dll",
+            "bytes": 182784,
+            "sha256": "7a490af934744f747fa43dc42e31e24def5f2c847d071be0993d53af3c982359"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\hiprtc0717.dll",
+            "bytes": 1376256,
+            "sha256": "e4a8a43189dcedc86d64b6149583b93730f5089ec8ae19dbd13bea103a996713"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\hipblas.dll",
+            "bytes": 809472,
+            "sha256": "f6504867205c74c9af84dd1425e69e8a607abeadba6f8235eddc0bd38641268e"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\rocblas.dll",
+            "bytes": 21086720,
+            "sha256": "554616d00beaf935fd6250edae494147c4fa73a97be570181ef30c850f9c5e40"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\libhipblaslt.dll",
+            "bytes": 2642432,
+            "sha256": "c297fefd964bdf7b5a976ed685100a97b72a59268b2206bd0cc12f03c30ee78c"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\hipfft.dll",
+            "bytes": 175616,
+            "sha256": "24266cd77d699f84a12e87b679d5b5db27e558b48533bc43edad6cebaaf04a55"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\rocfft.dll",
+            "bytes": 27977216,
+            "sha256": "62b21d9901d4be3adcb0eb43868b3915827a1a2e9411829148345a691e2c2215"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\MIOpen.dll",
+            "bytes": 501187072,
+            "sha256": "2a3a026c088a873738b6ebfa8524b2f01b463331bde5f90e6e7f02c2e5fa6859"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm-openblas.dll",
+            "bytes": 11719680,
+            "sha256": "e911ea6a828a2cc24074446ca98eb3c987d961e2b15db60aa41ec1613e1a0936"
+          }
+        ]
+      }
+    },
+    "hostregister-pinned": {
+      "status": "PASS",
+      "allocator": "pinned_use_hip_host_register:True",
+      "batches": [
+        {
+          "index": 0,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 1,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 2,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 3,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 4,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 5,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 6,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        },
+        {
+          "index": 7,
+          "pinned": true,
+          "gpu_copy": "cuda:0"
+        }
+      ],
+      "environment": {
+        "utc": "2026-12-03T12:59:53.387508+00:00",
+        "pid": 21644,
+        "ppid": 28992,
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.12.10",
+        "executable": "C:\\r22a7\\prefx-stable-102\\Scripts\\python.exe",
+        "prefix": "C:\\r22a7\\prefx-stable-102",
+        "base_prefix": "C:\\r22a7\\python312",
+        "torch": "2.15.0+rocm10.2.0",
+        "torch_file": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\torch\\__init__.py",
+        "hip_build": "7.17.26434",
+        "distributions": {
+          "torch": "2.15.0+rocm10.2.0",
+          "torchvision": "0.29.2+rocm10.2.0",
+          "ultralytics": "8.4.214",
+          "rocm": "10.2.0",
+          "rocm-sdk-core": "10.2.0",
+          "rocm-sdk-libraries": "10.2.0",
+          "rocm-sdk-device-gfx1201": "10.2.0",
+          "amd-torch-device-gfx1201": "2.15.0+rocm10.2.0",
+          "amd-torchvision-device-gfx1201": "0.29.2+rocm10.2.0",
+          "psutil": "7.2.2"
+        },
+        "relevant_environment": {
+          "CUDA_VISIBLE_DEVICES": null,
+          "GPU_DEVICE_ORDINAL": null,
+          "HIPRTC_COMPILE_OPTIONS_APPEND": null,
+          "HIP_PATH": null,
+          "HIP_VISIBLE_DEVICES": null,
+          "PYTHONNOUSERSITE": "1",
+          "PYTHONPATH": null,
+          "PYTORCH_ALLOC_CONF": null,
+          "PYTORCH_CUDA_ALLOC_CONF": null,
+          "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True",
+          "ROCM_PATH": null,
+          "ROCR_VISIBLE_DEVICES": null
+        }
+      },
+      "devices": [
+        {
+          "ordinal": 0,
+          "name": "AMD Radeon RX 9070 XT",
+          "gcn_arch_name": "gfx1201",
+          "total_memory": 17095983104,
+          "properties": "_CudaDeviceProperties(name='AMD Radeon RX 9070 XT', major=12, minor=0, gcnArchName='gfx1201', total_memory=16304MB, multi_processor_count=32, uuid=30303030-3030-3035-3030-303030303030, pci_bus_id=5, pci_device_id=0, pci_domain_id=0, L2_cache_size=8MB)"
+        },
+        {
+          "ordinal": 1,
+          "name": "AMD Radeon(TM) 8060S Graphics",
+          "gcn_arch_name": "gfx1151",
+          "total_memory": 105570893824,
+          "properties": "_CudaDeviceProperties(name='AMD Radeon(TM) 8060S Graphics', major=11, minor=5, gcnArchName='gfx1151', total_memory=100680MB, multi_processor_count=20, uuid=30303030-3031-3935-3030-303030303030, pci_bus_id=195, pci_device_id=0, pci_domain_id=0, L2_cache_size=2MB)"
+        }
+      ],
+      "loaded_rocm_dlls": {
+        "status": "OBSERVED_IN_PROCESS",
+        "modules": [
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\amdhip64_7.dll",
+            "bytes": 17352192,
+            "sha256": "1742ada70fb013062b062f03d7720e7bddcf42c548388d1bb07c32f9ad5f7b16"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm_kpack.dll",
+            "bytes": 182784,
+            "sha256": "7a490af934744f747fa43dc42e31e24def5f2c847d071be0993d53af3c982359"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\hiprtc0717.dll",
+            "bytes": 1376256,
+            "sha256": "e4a8a43189dcedc86d64b6149583b93730f5089ec8ae19dbd13bea103a996713"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\hipblas.dll",
+            "bytes": 809472,
+            "sha256": "f6504867205c74c9af84dd1425e69e8a607abeadba6f8235eddc0bd38641268e"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\rocblas.dll",
+            "bytes": 21086720,
+            "sha256": "554616d00beaf935fd6250edae494147c4fa73a97be570181ef30c850f9c5e40"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\libhipblaslt.dll",
+            "bytes": 2642432,
+            "sha256": "c297fefd964bdf7b5a976ed685100a97b72a59268b2206bd0cc12f03c30ee78c"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\hipfft.dll",
+            "bytes": 175616,
+            "sha256": "24266cd77d699f84a12e87b679d5b5db27e558b48533bc43edad6cebaaf04a55"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\rocfft.dll",
+            "bytes": 27977216,
+            "sha256": "62b21d9901d4be3adcb0eb43868b3915827a1a2e9411829148345a691e2c2215"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\MIOpen.dll",
+            "bytes": 501187072,
+            "sha256": "2a3a026c088a873738b6ebfa8524b2f01b463331bde5f90e6e7f02c2e5fa6859"
+          },
+          {
+            "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_core\\bin\\rocm-openblas.dll",
+            "bytes": 11719680,
+            "sha256": "e911ea6a828a2cc24074446ca98eb3c987d961e2b15db60aa41ec1613e1a0936"
+          }
+        ]
+      }
+    }
+  },
+  "cold_status": "PASS",
+  "cold": [
+    {
+      "status": "PASS",
+      "gates": {
+        "fresh_empty_caches": true,
+        "worker_pass": true,
+        "stock_primitives_pass": true,
+        "expected_loaded_miopen": true,
+        "bn_forward_rtc": true,
+        "bn_backward_rtc": true
+      },
+      "rtc_evidence": {
+        "successful_compile_calls": 15,
+        "successful_bn_compile_calls": 6,
+        "bn_forward_compile": true,
+        "bn_backward_compile": true,
+        "successful_bn_call_lines": [
+          {
+            "combined_log_line": 226,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormFwdTrainSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormFwdTrainSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 452,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormBwdSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormBwdSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 1707,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormFwdTrainSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormFwdTrainSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 1935,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormBwdSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormBwdSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 4532,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormFwdTrainSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormFwdTrainSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 4756,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormBwdSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormBwdSpatial.cpp"
+            ]
+          }
+        ],
+        "limitation": "Behavioral host-header isolation; no direct fallback-branch instrumentation."
+      },
+      "miopen": [
+        {
+          "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\MIOpen.dll",
+          "bytes": 501187072,
+          "sha256": "2a3a026c088a873738b6ebfa8524b2f01b463331bde5f90e6e7f02c2e5fa6859"
+        }
+      ],
+      "error": null,
+      "primitive_status": "PASS",
+      "environment": {
+        "utc": "2026-12-03T13:00:23.191157+00:00",
+        "pid": 12672,
+        "ppid": 6268,
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.12.10",
+        "executable": "C:\\r22a7\\prefx-stable-102\\Scripts\\python.exe",
+        "prefix": "C:\\r22a7\\prefx-stable-102",
+        "base_prefix": "C:\\r22a7\\python312",
+        "torch": "2.15.0+rocm10.2.0",
+        "torch_file": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\torch\\__init__.py",
+        "hip_build": "7.17.26434",
+        "distributions": {
+          "torch": "2.15.0+rocm10.2.0",
+          "torchvision": "0.29.2+rocm10.2.0",
+          "ultralytics": "8.4.214",
+          "rocm": "10.2.0",
+          "rocm-sdk-core": "10.2.0",
+          "rocm-sdk-libraries": "10.2.0",
+          "rocm-sdk-device-gfx1201": "10.2.0",
+          "amd-torch-device-gfx1201": "2.15.0+rocm10.2.0",
+          "amd-torchvision-device-gfx1201": "0.29.2+rocm10.2.0",
+          "psutil": "7.2.2"
+        },
+        "relevant_environment": {
+          "CUDA_VISIBLE_DEVICES": null,
+          "GPU_DEVICE_ORDINAL": null,
+          "HIPRTC_COMPILE_OPTIONS_APPEND": null,
+          "HIP_PATH": null,
+          "HIP_VISIBLE_DEVICES": null,
+          "PYTHONNOUSERSITE": "1",
+          "PYTHONPATH": null,
+          "PYTORCH_ALLOC_CONF": null,
+          "PYTORCH_CUDA_ALLOC_CONF": null,
+          "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True",
+          "ROCM_PATH": null,
+          "ROCR_VISIBLE_DEVICES": null,
+          "MIOPEN_CUSTOM_CACHE_DIR": "C:\\wr1202\\runs\\stable102-foundation-003\\cold-bn\\cold-a\\isolation\\miopen-kernels",
+          "MIOPEN_DEBUG_COMGR_LOG_CALLS": "1",
+          "MIOPEN_DEBUG_COMGR_LOG_OPTIONS": "1",
+          "MIOPEN_DEBUG_COMGR_LOG_SOURCE_NAMES": "1",
+          "MIOPEN_DEBUG_LOGGING_QUIETING_DISABLE": "1",
+          "MIOPEN_ENABLE_LOGGING": "1",
+          "MIOPEN_LOG_LEVEL": "6",
+          "MIOPEN_SYSTEM_DB_PATH": "C:\\wr1202\\runs\\stable102-foundation-003\\cold-bn\\cold-a\\isolation\\miopen-system-db",
+          "MIOPEN_USER_DB_PATH": "C:\\wr1202\\runs\\stable102-foundation-003\\cold-bn\\cold-a\\isolation\\miopen-user-db"
+        }
+      },
+      "amp": {
+        "effective_updates": 12,
+        "activation_dtype_calls": {
+          "torch.float16": 12
+        }
+      }
+    },
+    {
+      "status": "PASS",
+      "gates": {
+        "fresh_empty_caches": true,
+        "worker_pass": true,
+        "stock_primitives_pass": true,
+        "expected_loaded_miopen": true,
+        "bn_forward_rtc": true,
+        "bn_backward_rtc": true
+      },
+      "rtc_evidence": {
+        "successful_compile_calls": 15,
+        "successful_bn_compile_calls": 6,
+        "bn_forward_compile": true,
+        "bn_backward_compile": true,
+        "successful_bn_call_lines": [
+          {
+            "combined_log_line": 226,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormFwdTrainSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormFwdTrainSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 452,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormBwdSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormBwdSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 1707,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormFwdTrainSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormFwdTrainSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 1935,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormBwdSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormBwdSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 4521,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormFwdTrainSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormFwdTrainSpatial.cpp"
+            ]
+          },
+          {
+            "combined_log_line": 4745,
+            "text": "MIOpen: Info [Compile] Ok 'hiprtcCompileProgram(prog.get(), c_options.size(), c_options.data())' MIOpenBatchNormBwdSpatial.cpp",
+            "bn_sources": [
+              "MIOpenBatchNormBwdSpatial.cpp"
+            ]
+          }
+        ],
+        "limitation": "Behavioral host-header isolation; no direct fallback-branch instrumentation."
+      },
+      "miopen": [
+        {
+          "path": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\MIOpen.dll",
+          "bytes": 501187072,
+          "sha256": "2a3a026c088a873738b6ebfa8524b2f01b463331bde5f90e6e7f02c2e5fa6859"
+        }
+      ],
+      "error": null,
+      "primitive_status": "PASS",
+      "environment": {
+        "utc": "2026-12-03T13:01:28.438962+00:00",
+        "pid": 11768,
+        "ppid": 27520,
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.12.10",
+        "executable": "C:\\r22a7\\prefx-stable-102\\Scripts\\python.exe",
+        "prefix": "C:\\r22a7\\prefx-stable-102",
+        "base_prefix": "C:\\r22a7\\python312",
+        "torch": "2.15.0+rocm10.2.0",
+        "torch_file": "C:\\r22a7\\prefx-stable-102\\Lib\\site-packages\\torch\\__init__.py",
+        "hip_build": "7.17.26434",
+        "distributions": {
+          "torch": "2.15.0+rocm10.2.0",
+          "torchvision": "0.29.2+rocm10.2.0",
+          "ultralytics": "8.4.214",
+          "rocm": "10.2.0",
+          "rocm-sdk-core": "10.2.0",
+          "rocm-sdk-libraries": "10.2.0",
+          "rocm-sdk-device-gfx1201": "10.2.0",
+          "amd-torch-device-gfx1201": "2.15.0+rocm10.2.0",
+          "amd-torchvision-device-gfx1201": "0.29.2+rocm10.2.0",
+          "psutil": "7.2.2"
+        },
+        "relevant_environment": {
+          "CUDA_VISIBLE_DEVICES": null,
+          "GPU_DEVICE_ORDINAL": null,
+          "HIPRTC_COMPILE_OPTIONS_APPEND": null,
+          "HIP_PATH": null,
+          "HIP_VISIBLE_DEVICES": null,
+          "PYTHONNOUSERSITE": "1",
+          "PYTHONPATH": null,
+          "PYTORCH_ALLOC_CONF": null,
+          "PYTORCH_CUDA_ALLOC_CONF": null,
+          "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True",
+          "ROCM_PATH": null,
+          "ROCR_VISIBLE_DEVICES": null,
+          "MIOPEN_CUSTOM_CACHE_DIR": "C:\\wr1202\\runs\\stable102-foundation-003\\cold-bn\\cold-b\\isolation\\miopen-kernels",
+          "MIOPEN_DEBUG_COMGR_LOG_CALLS": "1",
+          "MIOPEN_DEBUG_COMGR_LOG_OPTIONS": "1",
+          "MIOPEN_DEBUG_COMGR_LOG_SOURCE_NAMES": "1",
+          "MIOPEN_DEBUG_LOGGING_QUIETING_DISABLE": "1",
+          "MIOPEN_ENABLE_LOGGING": "1",
+          "MIOPEN_LOG_LEVEL": "6",
+          "MIOPEN_SYSTEM_DB_PATH": "C:\\wr1202\\runs\\stable102-foundation-003\\cold-bn\\cold-b\\isolation\\miopen-system-db",
+          "MIOPEN_USER_DB_PATH": "C:\\wr1202\\runs\\stable102-foundation-003\\cold-bn\\cold-b\\isolation\\miopen-user-db"
+        }
+      },
+      "amp": {
+        "effective_updates": 12,
+        "activation_dtype_calls": {
+          "torch.float16": 12
+        }
+      }
+    }
+  ]
+}

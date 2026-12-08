@@ -1,0 +1,29 @@
+{
+  "name": "workers0",
+  "started_utc": "2026-12-08T08:11:34.570852+00:00",
+  "pid": 5340,
+  "ppid": 18216,
+  "stage": "identity",
+  "training_events": [],
+  "actual_batch_count": 0,
+  "device": {
+    "ordinal": 0,
+    "name": "AMD Radeon RX 9070 XT",
+    "gfx": "gfx1201",
+    "total_bytes": 17095983104,
+    "visible": [
+      "AMD Radeon RX 9070 XT",
+      "AMD Radeon(TM) 8060S Graphics"
+    ]
+  },
+  "runtime": {
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "hip": "7.18.26455",
+    "ultralytics": "8.4.214",
+    "rocm": "10.3.0a20261116",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\r22a7\\venv\\Scripts\\python.exe"
+  },
+  "identity_only": true,
+  "finished_utc": "2026-12-08T08:11:36.100424+00:00"
+}

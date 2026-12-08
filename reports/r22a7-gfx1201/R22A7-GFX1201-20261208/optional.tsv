@@ -1,0 +1,16 @@
+model_id	task	size	input	dataset	native_train	scope
+yolo26n-sem-ade20k	semantic	n	yolo26n-sem-ade20k.pt	ade20k.yaml	NOT_RUN	可选 ADE20K 专用权重，本轮未排入训练
+yolo26s-sem-ade20k	semantic	s	yolo26s-sem-ade20k.pt	ade20k.yaml	NOT_RUN	可选 ADE20K 专用权重，本轮未排入训练
+yolo26m-sem-ade20k	semantic	m	yolo26m-sem-ade20k.pt	ade20k.yaml	NOT_RUN	可选 ADE20K 专用权重，本轮未排入训练
+yolo26l-sem-ade20k	semantic	l	yolo26l-sem-ade20k.pt	ade20k.yaml	NOT_RUN	可选 ADE20K 专用权重，本轮未排入训练
+yolo26x-sem-ade20k	semantic	x	yolo26x-sem-ade20k.pt	ade20k.yaml	NOT_RUN	可选 ADE20K 专用权重，本轮未排入训练
+yolo26n-p2	detect	n	yolo26n-p2.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26s-p2	detect	s	yolo26s-p2.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26m-p2	detect	m	yolo26m-p2.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26l-p2	detect	l	yolo26l-p2.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26x-p2	detect	x	yolo26x-p2.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26n-p6	detect	n	yolo26n-p6.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26s-p6	detect	s	yolo26s-p6.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26m-p6	detect	m	yolo26m-p6.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26l-p6	detect	l	yolo26l-p6.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练
+yolo26x-p6	detect	x	yolo26x-p6.yaml	coco8.yaml	NOT_RUN	可选 P2/P6 从零训练架构，本轮未排入训练

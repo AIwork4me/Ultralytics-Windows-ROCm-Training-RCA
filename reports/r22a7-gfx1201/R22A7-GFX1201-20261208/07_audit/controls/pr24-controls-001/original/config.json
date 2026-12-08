@@ -1,0 +1,25 @@
+{
+  "root": "C:\\r24d08\\controls-001",
+  "model": "C:\\r24d08\\inputs\\weights\\yolo26n.pt",
+  "sample": "C:\\r24d08\\inputs\\bus.jpg",
+  "source": "C:\\r22a7\\evidence\\detect-resume-001\\interrupted-source.pt",
+  "harness": "C:\\r22a7\\validation-harness-v3",
+  "datasets": "C:\\r22a7\\datasets",
+  "lock_sha256": "12030c2c69e0c1e9b43de5f517ebc27994cdad38971ee6ebb83a6fc8c9088c6e",
+  "expected_source_sha256": "c75c326ae99d533b23c70d7f827ad8ace681adcf40f4078b8a5f4933ba80f496",
+  "entry_sha256": "7a356428377fd87143b568b5b67878da65f05ac09e2b338cad13c8372f6b66ff",
+  "order": [
+    "workers0",
+    "cold-a",
+    "warm-a",
+    "cold-b",
+    "warm-b",
+    "corrupt",
+    "no-optimizer",
+    "bad-epoch",
+    "bad-data",
+    "empty-data",
+    "limited-oom",
+    "recovery"
+  ]
+}

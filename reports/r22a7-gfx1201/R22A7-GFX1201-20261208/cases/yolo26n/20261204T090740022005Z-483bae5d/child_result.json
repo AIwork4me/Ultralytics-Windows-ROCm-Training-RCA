@@ -1,0 +1,43 @@
+{
+  "schema_version": "r22a7-child-result-v1",
+  "status": "PASS",
+  "case_id": "yolo26n",
+  "phase": "train",
+  "started_utc": "2026-12-04T09:07:40.127215+00:00",
+  "gpu_verified_during_training": true,
+  "amp_low_precision_observed": "NOT_INSTRUMENTED",
+  "checkpoints": {
+    "best": {
+      "path": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases\\yolo26n\\20261204T090740022005Z-483bae5d\\ultralytics\\train\\weights\\best.pt",
+      "bytes": 5479173,
+      "sha256": "d38cedc14a130698d1658002c8c529bc7c6a86d439977817fd58d9afbdce0323"
+    },
+    "last": {
+      "path": "C:\\wr1202\\runs\\mainline-training-native-20261204-004\\cases\\yolo26n\\20261204T090740022005Z-483bae5d\\ultralytics\\train\\weights\\last.pt",
+      "bytes": 5479173,
+      "sha256": "aad0ad3c3d501ca1f0d503c0abaf5c9c80718c5fc0ef4a114048081dce9fc2fc"
+    }
+  },
+  "stage_status": {
+    "train": "PASS",
+    "val": "PASS",
+    "reload": "PASS",
+    "predict": "PASS",
+    "resume": "NOT_RUN"
+  },
+  "runtime": {
+    "torch": "2.16.0a0+rocm10.3.0a20261116",
+    "hip": "7.18.26455",
+    "ultralytics": "8.4.214",
+    "gpu_name": "AMD Radeon RX 9070 XT",
+    "gfx": "gfx1201",
+    "gpu_index": 0
+  },
+  "resolved_task": "detect",
+  "official_pretrained_weight_sha256": "NOT_LOCALLY_IDENTIFIED",
+  "gpu_train_batch_events": 12,
+  "epoch_rows": 3,
+  "gpu_process_peak_allocated_bytes": 167133696,
+  "predicted_frames": 1,
+  "finished_utc": "2026-12-04T09:08:52.590202+00:00"
+}

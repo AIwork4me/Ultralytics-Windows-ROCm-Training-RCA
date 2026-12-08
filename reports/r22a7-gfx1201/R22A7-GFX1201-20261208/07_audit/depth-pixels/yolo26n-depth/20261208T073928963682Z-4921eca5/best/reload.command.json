@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "C:\\r22a7\\venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\r24d08\\stage\\capture.py",
+    "depth",
+    "C:\\r24d08\\cases\\yolo26n-depth\\20261208T073928963682Z-4921eca5\\child_result.json",
+    "best",
+    "C:\\r24d08\\inputs\\bus.jpg",
+    "384",
+    "0",
+    "C:\\r24d08\\receipts\\depth\\yolo26n-depth\\20261208T073928963682Z-4921eca5\\best\\pixels.json"
+  ],
+  "cwd": "C:\\r24d08"
+}

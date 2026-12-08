@@ -1,0 +1,29 @@
+{
+  "command": [
+    "C:\\r22a7\\prefx-stable-102\\Scripts\\python.exe",
+    "-I",
+    "-u",
+    "C:\\r22a7\\prefx-bn-control-v1\\run_bn_control.py",
+    "--complete-lock",
+    "C:\\r22a7\\evidence\\prefx-resolve-001\\stable102-complete-lock.json",
+    "--install-receipt",
+    "C:\\r22a7\\evidence\\prefx-install-001\\installation.json",
+    "--source-audit",
+    "C:\\r22a7\\evidence\\prefx-exact-source-001\\source-audit.json",
+    "--device",
+    "0",
+    "--timeout",
+    "180",
+    "--out-dir",
+    "C:\\r22a7\\evidence\\prefx-bn-control-001"
+  ],
+  "cwd": "C:\\r22a7",
+  "job_dir": "C:\\r22a7\\jobs\\prefx-bn-control-001",
+  "timeout_seconds": 600,
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONUTF8": "1",
+    "PYTORCH_HIP_ALLOC_CONF": "pinned_use_hip_host_register:True",
+    "YOLO_AUTOINSTALL": "false"
+  }
+}

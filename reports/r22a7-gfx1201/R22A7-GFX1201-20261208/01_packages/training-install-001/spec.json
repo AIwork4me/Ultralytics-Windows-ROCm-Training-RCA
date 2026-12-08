@@ -1,0 +1,18 @@
+{
+  "command": [
+    "powershell.exe",
+    "-NoLogo",
+    "-NoProfile",
+    "-NonInteractive",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-Command",
+    "& 'C:\\r22a7\\resolver\\Scripts\\python.exe' 'C:\\r22a7\\validation\\lock_check.py' 'C:\\r22a7\\lock-gfx1201-nightly.json' --verify-files --out 'C:\\r22a7\\logs\\lock-audit-files.json';if($LASTEXITCODE -ne 0){exit $LASTEXITCODE};& 'C:\\r22a7\\source\\windows-golden-path\\scripts\\install_official.ps1' -LockJson 'C:\\r22a7\\lock-gfx1201-nightly.json' -VenvDir 'C:\\r22a7\\venv' -BasePython 'C:\\r22a7\\python312\\python.exe' -LogDir 'C:\\r22a7\\logs\\training-install-001';exit $LASTEXITCODE"
+  ],
+  "cwd": "C:\\r22a7\\source",
+  "job_dir": "C:\\r22a7\\jobs\\training-install-001",
+  "timeout_seconds": 2400,
+  "path_prepend": [
+    "C:\\r22a7\\tools\\git\\cmd"
+  ]
+}
